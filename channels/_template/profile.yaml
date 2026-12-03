@@ -12,6 +12,7 @@ video:
   fps: 25
   crossfade: 0.6
   vignette: true
+  crf: 23            # final file quality; 23 = about half the size of 20, looks the same after YouTube re-encodes
 
 image_style: >-
   Describe the art style here (used before every image prompt), 16:9, no text.

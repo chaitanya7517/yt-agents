@@ -115,7 +115,8 @@ def render(episode, profile, audio_path, ass_path, out_path, force=False, chunk=
     fc += (f"{prev}fade=t=in:st=0:d=0.8,fade=t=out:st={total-1.2:.2f}:d=1.2,"
            f"ass='{ass}':fontsdir='{_fontsdir()}':shaping=complex[vout]")
     run(["ffmpeg", "-y", "-v", "error", *inputs, "-i", str(audio_path), "-filter_complex", fc,
-         "-map", "[vout]", "-map", f"{len(groups)}:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+         "-map", "[vout]", "-map", f"{len(groups)}:a", "-c:v", "libx264", "-preset", vid.get("preset", "medium"),
+         "-crf", str(vid.get("crf", 23)), "-maxrate", "6M", "-bufsize", "12M",
          "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", str(out_path)])
     print(f"  final video: {out_path}")
     return out_path
