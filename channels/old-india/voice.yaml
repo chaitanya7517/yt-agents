@@ -1,0 +1,7 @@
+# Same voice for every episode of this channel
+model: "bulbul:v3"     # Ep1 was made in Sarvam Studio with Bulbul v4 Flash; set the matching API model id here
+speaker: aditya
+language: hi-IN
+pace: 0.9
+sample_rate: 24000
+pause: 0.6

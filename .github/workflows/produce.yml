@@ -1,0 +1,41 @@
+name: produce-episode
+# Manual: research -> script -> images -> voice -> video -> thumbnail -> QA. Download the result from the run's artifacts.
+on:
+  workflow_dispatch:
+    inputs:
+      channel: {description: "channel slug", required: true, default: old-india}
+      episode: {description: "episode slug, e.g. ep02-shaadi-1850", required: true}
+      topic: {description: "topic in Hindi or English", required: true}
+      minutes: {description: "target minutes", required: false, default: "8"}
+permissions:
+  contents: write
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install -r requirements.txt
+      - name: Make the episode
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+        run: |
+          python -m ytagents new-episode "${{ inputs.channel }}" "${{ inputs.episode }}" --topic "${{ inputs.topic }}" --minutes "${{ inputs.minutes }}"
+          python -m ytagents make "${{ inputs.channel }}" "${{ inputs.episode }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.episode }}
+          path: |
+            episodes/${{ inputs.channel }}/${{ inputs.episode }}/output/*.mp4
+            episodes/${{ inputs.channel }}/${{ inputs.episode }}/release/
+            episodes/${{ inputs.channel }}/${{ inputs.episode }}/review.md
+            episodes/${{ inputs.channel }}/${{ inputs.episode }}/build/qa_sheet.jpg
+          retention-days: 14
+      - name: Commit episode text files
+        run: |
+          git config user.name "yt-agents bot"; git config user.email "actions@users.noreply.github.com"
+          git add episodes && git commit -m "Produce ${{ inputs.channel }}/${{ inputs.episode }}" && git push || echo "nothing to commit"

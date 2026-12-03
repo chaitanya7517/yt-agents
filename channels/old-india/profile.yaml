@@ -1,0 +1,40 @@
+name: "मिट्टी के किस्से"          # working name - change when the channel name is final
+niche: "Everyday life in old India (1700s-1900s): villages, food, games, weddings, work, festivals"
+language: hi
+audience: "Hindi/Marathi viewers 18-55 who like history, nostalgia and village life; many watch on phones"
+promise: "Walk through one real day of old India, as if you were there"
+made_for_kids: false
+contains_synthetic_media: false   # illustrated scenes, not realistic footage
+
+video:
+  minutes: 8
+  fps: 25
+  crossfade: 0.6
+  vignette: true
+
+image_style: >-
+  3D animated movie style, original characters, vibrant colors, warm volumetric light, cinematic,
+  ultra detailed, 1850s rural Maharashtra (mud houses with red clay tiles, nauvari sarees, white dhoti
+  and pheta turbans, brass and clay pots), historically believable, 16:9, no text.
+use_style_anchor: true
+
+music:
+  sa: 130.81       # synthesized tanpura drone
+  step: 1.15
+  volume: 0.22
+  loudness: -15
+
+subtitles:
+  size: 58
+  accent: "&H0066E0FF"
+
+youtube:
+  channel_id: ""                 # fill after yt-check
+  token_secret: YT_TOKEN_OLD_INDIA
+  category_id: 27
+
+default_tags: [old india, indian history, village life, पुराना भारत, गाँव की ज़िंदगी, maharashtra history, hindi history]
+description_footer: |
+  👍 वीडियो अच्छा लगे तो लाइक, शेयर और सब्सक्राइब ज़रूर करें।
+  #OldIndia #VillageLife #IndianHistory #पुराना_भारत
+intro_chapter: "शुरुआत"

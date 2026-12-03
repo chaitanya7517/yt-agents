@@ -1,0 +1,7 @@
+# Sarvam AI voice for this channel (keep it the same for every episode)
+model: "bulbul:v3"
+speaker: aditya
+language: hi-IN
+pace: 0.9
+sample_rate: 24000
+pause: 0.6        # seconds between paragraphs pieces

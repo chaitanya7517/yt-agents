@@ -1,0 +1,21 @@
+# yt-agents - instructions for Claude
+
+This repo produces and publishes YouTube videos for several channels with a team of agents.
+Owner: Chaitanya (QA/SDET engineer). Helper: Sakshi (new to laptops; talk to her in simple Hindi/Marathi).
+
+## How work is organised
+- `channels/<slug>/` - one folder per channel: profile.yaml, style.md, voice.yaml, references.md, learnings.md, analytics/.
+- `episodes/<channel>/<episode>/episode.json` - single source of truth for one video (paragraphs with timings, chapters, overlays, images, shots, thumbnail, meta).
+- `ytagents/` - Python tools; `python -m ytagents --help` lists every step.
+- `.claude/agents/` - the agents (research, reference-style, script, image, voice, editor, thumbnail, qa, publisher, analytics).
+- `.claude/skills/` - workflows: new-channel, make-episode, publish-episode, weekly-review.
+- `prompts/` - instructions used by the Gemini-powered steps (same rules as the agents).
+
+## Rules
+- Secrets live only in `.env` (local) or GitHub Secrets. Never print, commit or ask for them in chat.
+- A human must run `approve` before `publish`. Always confirm channel + title + privacy before uploading.
+- Each channel's voice, music and art style stay fixed unless the owner changes style.md.
+- Media (images, audio, builds, mp4) are git-ignored; commit only text/json, thumbnails and release metadata.
+- Facts only from research.md; original characters only; no copying reference videos.
+- Long ffmpeg renders: run in the foreground with a long timeout (background jobs can be killed).
+- Devanagari subtitles: keep ASS Spacing = 0 and render with shaping=complex.

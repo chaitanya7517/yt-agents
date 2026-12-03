@@ -1,0 +1,59 @@
+import json
+import subprocess
+import wave
+
+import numpy as np
+import pytest
+
+from ytagents import audio, subtitles, voice
+from ytagents.render import shot_times
+
+
+def test_ts_and_wrap():
+    assert subtitles.ts(75.5) == "0:01:15.50"
+    w = subtitles.wrap("जगह है महाराष्ट्र के दक्कन पठार पर बसा एक छोटा-सा गाँव... सोनगाँव।", 42)
+    assert r"\N" in w and all(len(x) <= 54 for x in w.split(r"\N"))
+
+
+def test_sentences():
+    assert subtitles.sentences("न अलार्म था। फिर भी? हाँ!") == ["न अलार्म था।", "फिर भी?", "हाँ!"]
+
+
+def test_voice_split_never_over_limit():
+    text = "\n".join(["यह एक वाक्य है। " * 40] * 5)
+    pieces = voice.split_text(text, 500)
+    assert all(len(p) <= 500 for p in pieces)
+    assert "".join(pieces).replace("\n", "").replace(" ", "") == text.replace("\n", "").replace(" ", "")
+
+
+def test_shot_times_by_para():
+    ep = {"paragraphs": [{"t0": 0.5, "t1": 3}, {"t0": 3.4, "t1": 9}],
+          "shots": [{"para": 0, "img": "A", "motion": "in"}, {"para": 1, "offset": 1.0, "img": "B", "motion": "out"}]}
+    assert shot_times(ep) == [0.0, 4.4]
+
+
+def _tone_file(path, layout, sr=16000):
+    sig = []
+    for kind, secs in layout:
+        n = int(secs * sr)
+        sig.append(0.5 * np.sin(2 * np.pi * 220 * np.arange(n) / sr) if kind == "s" else np.zeros(n))
+    pcm = (np.concatenate(sig) * 32767).astype(np.int16)
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(pcm.tobytes())
+
+
+def test_align_finds_paragraph_pauses(tmp_path):
+    f = tmp_path / "v.wav"
+    # 3 paragraphs: 4s, 2s, 4s speech with long pauses; short pauses inside paragraphs
+    _tone_file(f, [("q", .2), ("s", 2), ("q", .3), ("s", 2), ("q", .8), ("s", 2), ("q", .8), ("s", 2), ("q", .3), ("s", 2), ("q", .2)])
+    t = audio.align_paragraphs(["क" * 40, "क" * 20, "क" * 40], f)
+    assert abs(t[0][1] - 4.5) < 0.3 and abs(t[1][0] - 5.3) < 0.3 and abs(t[2][0] - 8.1) < 0.3
+
+
+def test_subtitles_build_hides_replaced_para():
+    ep = {"paragraphs": [{"text": "पहला।", "t0": 0, "t1": 1}, {"text": "कैसे?", "t0": 1, "t1": 2}],
+          "overlays": [{"t": 1, "dur": 2, "style": "Big", "text": "कैसे?", "replaces_para": 1}],
+          "chapters": [{"t": 5, "title": "सुबह", "card_text": "अध्याय 1 · सुबह"}]}
+    ass = subtitles.build(ep)
+    assert ass.count(",Default,") == 1 and ",Big," in ass and "अध्याय 1 · सुबह" in ass
+    assert "Spacing" in ass and ",100,100,0,0," in ass  # Spacing stays 0 for Devanagari

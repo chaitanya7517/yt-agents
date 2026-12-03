@@ -1,0 +1,18 @@
+# secrets - NEVER commit
+.env
+*.env
+client_secret*.json
+token*.json
+.yt/
+
+# big or rebuildable media (keep them on your laptop / Google Drive)
+episodes/*/*/images/
+episodes/*/*/audio/
+episodes/*/*/build/
+episodes/*/*/output/
+episodes/*/*/release/*.mp4
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

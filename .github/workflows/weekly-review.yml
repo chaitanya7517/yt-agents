@@ -1,0 +1,33 @@
+name: weekly-review
+# Every Monday 09:07 IST: stats + comments for each channel -> learnings.md (Analytics agent)
+on:
+  schedule: [{cron: "37 3 * * 1"}]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: Review every channel that has a token
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_TOKEN_OLD_INDIA: ${{ secrets.YT_TOKEN_OLD_INDIA }}
+          # add one line per new channel: YT_TOKEN_<NAME>: ${{ secrets.YT_TOKEN_<NAME> }}
+        run: |
+          for d in channels/*/; do
+            c=$(basename "$d"); [ "$c" = "_template" ] && continue
+            var=$(python -c "import yaml;print(yaml.safe_load(open('channels/$c/profile.yaml'))['youtube']['token_secret'])")
+            if [ -n "${!var}" ]; then python -m ytagents review "$c" || echo "review failed for $c"; else echo "skip $c (no $var)"; fi
+          done
+      - name: Commit results
+        run: |
+          git config user.name "yt-agents bot"; git config user.email "actions@users.noreply.github.com"
+          git add channels && git commit -m "Weekly review $(date +%F)" || echo "nothing new"
+          git push

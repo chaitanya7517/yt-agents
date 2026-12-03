@@ -1,0 +1,36 @@
+# Channel profile - every agent reads this. Keep it short and true.
+name: "Channel name"
+niche: "What the channel is about in one line"
+language: hi                 # hi, mr, ...
+audience: "Who watches and why"
+promise: "What every video gives the viewer"
+made_for_kids: false
+contains_synthetic_media: false   # set true if images/voice could look like REAL people/events
+
+video:
+  minutes: 8                 # target length
+  fps: 25
+  crossfade: 0.6
+  vignette: true
+
+image_style: >-
+  Describe the art style here (used before every image prompt), 16:9, no text.
+use_style_anchor: true       # pass the first image as a style reference for the rest
+
+music:
+  # file: assets/music/my_track.wav   # your own / royalty-free track; empty = synthesized tanpura drone
+  volume: 0.22
+  loudness: -15
+
+subtitles:
+  size: 58
+  accent: "&H0066E0FF"       # ASS colour &H00BBGGRR
+
+youtube:
+  channel_id: ""             # UC... (shown by: python -m ytagents yt-check <channel>)
+  token_secret: YT_TOKEN_CHANNEL   # name of the secret holding this channel's refresh token
+  category_id: 27            # 27 Education, 24 Entertainment, 22 People & Blogs
+
+default_tags: []
+description_footer: ""
+intro_chapter: "शुरुआत"
