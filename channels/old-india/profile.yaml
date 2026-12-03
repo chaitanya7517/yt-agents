@@ -20,7 +20,8 @@ image_style: >-
 use_style_anchor: true
 
 music:
-  sa: 130.81       # synthesized tanpura drone
+  enabled: false   # owner, 3 Dec 2026: no background music (the tanpura plucks were distracting) - narration only
+  sa: 130.81       # synthesized tanpura drone (used only if enabled)
   step: 1.15
   volume: 0.22
   loudness: -15

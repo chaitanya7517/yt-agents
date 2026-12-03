@@ -17,13 +17,13 @@
 - 2-3 quick "न ... था, फिर भी ..." lines, then one big word on screen ("कैसे?").
 
 ## Look
-- 3D animated-movie look (owner chose this over the storybook look on 30 Nov 2026). Warm golden light, not too much green grass.
+- 3D animated-movie look (owner confirmed again on 3 Dec 2026 after comparing 2-min clips; Ep1 was published in the older storybook look). Warm golden light, not too much green grass.
 - Original characters only - no known cartoon characters, no real people's faces.
 - Slow Ken Burns motion, new shot every 4-8 s, crossfades, soft vignette.
 
 ## Voice and music
 - Sarvam "Aditya", calm, 0.9 speed, natural pitch (deeper pitch sounded unnatural).
-- Soft tanpura drone under the voice, ducked while speaking.
+- NO background music (owner, 3 Dec 2026: the repeating tanpura sound was distracting). Narration only.
 
 ## Words to use / avoid
 - Use: simple Hindi, local words with meaning (भाकरी, ठेचा, पाटील, बलुतेदारी).

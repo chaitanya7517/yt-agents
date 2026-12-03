@@ -124,6 +124,10 @@ def music(e: Episode):
     m = p.get("music", {})
     voice_wav = e.path("audio", "voice.wav")
     track = e.path("audio", "music.wav")
+    if m.get("enabled") is False:  # owner choice: narration only, no background music
+        audio.voice_only(voice_wav, e.path("audio", "mix.wav"), m.get("loudness", -15))
+        print("  audio ready (voice only, no music)")
+        return
     if m.get("file"):
         track = ROOT / m["file"]
     elif not track.exists():

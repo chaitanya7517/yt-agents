@@ -142,3 +142,11 @@ def mix(voice, music, out_path, music_volume=0.22, loudness=-15):
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(voice), "-stream_loop", "-1", "-i", str(music),
                     "-filter_complex", fc, "-map", "[a]", "-ar", "48000", str(out_path)], check=True)
     return out_path
+
+
+def voice_only(voice, out_path, loudness=-15):
+    """Narration only (no music), loudness-normalised for YouTube."""
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(voice), "-af",
+                    f"aformat=sample_rates=48000:channel_layouts=stereo,loudnorm=I={loudness}:TP=-1.5:LRA=11",
+                    "-ar", "48000", str(out_path)], check=True)
+    return out_path
