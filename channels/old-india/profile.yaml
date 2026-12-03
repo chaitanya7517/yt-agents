@@ -29,7 +29,7 @@ subtitles:
   accent: "&H0066E0FF"
 
 youtube:
-  channel_id: ""                 # fill after yt-check
+  channel_id: "UC0Jl3jtpR57jTfUxn4CUFNQ"   # मिट्टी के किस्से (@MittiKeKisseHindi)
   token_secret: YT_TOKEN_OLD_INDIA
   category_id: 27
 
