@@ -891,5 +891,19 @@
       "hindi history documentary"
     ],
     "privacy": "private"
+  },
+  "series": {
+    "summary": "A full day in an imagined 1850 Deccan village (Songaon): rooster dawn, women at the well, chulha cooking (bhakri, thecha), ploughing with bullocks, the balutedari barter system, the banyan-tree panchayat, children's games, evening bhajan and grandmother's stories under the stars.",
+    "next_poll": {
+      "question": "अगले एपिसोड में क्या देखें?",
+      "options": [
+        "पुराने ज़माने की शादियाँ",
+        "हमारे पूर्वज क्या खाते थे"
+      ]
+    }
+  },
+  "youtube": {
+    "video_id": "9Nw2pY6RCCE",
+    "url": "https://youtu.be/9Nw2pY6RCCE"
   }
 }

@@ -1,0 +1,19 @@
+# Series tracker - updated by the agents (script / publish / poll). Safe to edit by hand.
+# next_poll = the question the LAST episode asked; its winner decides the next topic.
+series: मिट्टी के किस्से - everyday life in old India, one full day/theme per episode
+episodes:
+- number: 1
+  slug: ep01-village-1850
+  title: सन 1850 में गाँव की ज़िंदगी कैसी थी? | महाराष्ट्र के एक गाँव का पूरा दिन
+  summary: 'A full day in an imagined 1850 Deccan village (Songaon): rooster dawn, women at the well, chulha cooking, ploughing, balutedari barter, banyan-tree panchayat, children''s games, bhajan, grandmother''s
+    stories.'
+  youtube:
+    id: 9Nw2pY6RCCE
+    url: https://youtu.be/9Nw2pY6RCCE
+    published: '2026-12-03'
+  next_poll:
+    question: अगले एपिसोड में क्या देखें?
+    options:
+    - पुराने ज़माने की शादियाँ
+    - हमारे पूर्वज क्या खाते थे
+    asked_in: spoken at 7:42 of Ep1

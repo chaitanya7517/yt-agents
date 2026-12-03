@@ -46,10 +46,15 @@ def script(e: Episode, minutes=None):
     minutes = minutes or p.get("video", {}).get("minutes", 8)
     res = e.path("research.md").read_text(encoding="utf-8") if e.path("research.md").exists() else ""
     d = e.load()
-    ans = llm.json_answer(prompt("script"), f"{channel_brief(p)}\n\nTARGET LENGTH: {minutes} minutes "
+    from . import series
+    ans = llm.json_answer(prompt("script"), f"{channel_brief(p)}\n\n{series.brief(e.channel, e.slug)}\n\n"
+                          f"TARGET LENGTH: {minutes} minutes "
                           f"(~{int(minutes*120)} spoken Hindi words)\nTOPIC: {d.get('topic','')}\n\nRESEARCH NOTES:\n{res}")
     d.update({k: ans[k] for k in ("title_ideas", "chapters", "overlays", "images", "shots", "thumbnail",
-                                  "subscribe_badge", "end_card") if k in ans})
+                                  "subscribe_badge", "end_card", "poll_card", "series") if k in ans})
+    series.upsert(e.channel, e.slug, title=(ans.get("title_ideas") or [None])[0],
+                  summary=(ans.get("series") or {}).get("summary"),
+                  next_poll=(ans.get("series") or {}).get("next_poll"))
     d["paragraphs"] = [{"text": t} for t in ans["paragraphs"]]
     e.save(d)
     e.path("script.txt").write_text("\n\n".join(ans["paragraphs"]), encoding="utf-8")
@@ -103,6 +108,10 @@ def align(e: Episode):
     total = audio.duration(e.path("audio", "voice.wav"))
     d.setdefault("end_card", {"text": "लाइक · शेयर · सब्सक्राइब"})
     d["end_card"].setdefault("t", round(total - 8, 2))
+    for key in ("subscribe_badge", "poll_card"):
+        b = d.get(key)
+        if b and "para" in b:
+            b["t"] = d["paragraphs"][b["para"]]["t0"]
     if d.get("subscribe_badge") and "t" not in d["subscribe_badge"]:
         d["subscribe_badge"]["t"] = round(total * 0.55, 2)
     d["duration"] = total
@@ -168,6 +177,10 @@ def meta(e: Episode):
     desc = m.get("description", "").strip()
     if len(lines) >= 3:
         desc += "\n\n⏱️ अध्याय\n" + "\n".join(lines)
+    poll = (d.get("series") or {}).get("next_poll")
+    if poll and poll.get("options"):
+        from .series import poll_text
+        desc += "\n\n🗳️ " + poll_text(poll)
     footer = p.get("description_footer", "").strip()
     if footer:
         desc += "\n\n" + footer
@@ -248,7 +261,20 @@ def approve(e: Episode, who):
 
 # ---------------- publish & analytics ----------------
 
-def publish(e: Episode, privacy=None, video=None):
+def poll_comment(e: Episode):
+    """Post the next-episode poll as a comment (pin it by hand in Studio - the API cannot pin)."""
+    from .series import poll_text
+    from .youtube import YouTube
+    d = e.load()
+    poll = (d.get("series") or {}).get("next_poll")
+    vid = (d.get("youtube") or {}).get("video_id")
+    if not poll or not vid:
+        raise SystemExit("Need series.next_poll in episode.json and a published video.")
+    cid = YouTube(e.profile()).post_comment(vid, "🗳️ " + poll_text(poll))
+    print(f"  poll comment posted ({cid}). Pin it: YouTube Studio -> Comments -> ⋮ -> Pin")
+
+
+def publish(e: Episode, privacy=None, video=None, with_poll=True):
     from .youtube import YouTube
     if not e.path("release", "APPROVED").exists():
         raise SystemExit("Not approved yet. A human must watch it, then run: python -m ytagents approve <channel> <episode> --by <name>")
@@ -270,6 +296,13 @@ def publish(e: Episode, privacy=None, video=None):
     d = e.load()
     d["youtube"] = info
     e.save(d)
+    from .series import record_publish
+    record_publish(e, info, m)
+    if with_poll and (d.get("series") or {}).get("next_poll"):
+        try:
+            poll_comment(e)
+        except SystemExit as err:
+            print(f"  poll comment skipped: {err}")
     print(f"  {info['url']}  privacy={st and st.get('privacyStatus')}")
     if m.get("privacy") == "public" and st and st.get("privacyStatus") != "public" and not m.get("publish_at"):
         print("  WARNING: asked for public but YouTube shows private - your API project may be unaudited.")
@@ -323,7 +356,12 @@ def review_channel(channel):
     from . import llm
     from .config import profile
     rows, comments, summary = stats(channel)
+    from .series import update_votes
+    from .youtube import YouTube
     p = profile(channel)
+    prev = update_votes(channel, YouTube(p))
+    if prev:
+        summary += f"\nPOLL from Ep {prev['number']}: {prev['next_poll']['options']} votes {prev['next_poll'].get('votes')}"
     ans = llm.text(prompt("analytics"), f"{channel_brief(p)}\n\nSTATS:\n{summary}\n\nCOMMENTS:\n"
                    + json.dumps(comments, ensure_ascii=False)[:30000])
     path = channel_dir(channel) / "learnings.md"

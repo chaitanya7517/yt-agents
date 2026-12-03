@@ -86,6 +86,10 @@ def main(argv=None):
     s.add_argument("--client-json", help="path of client_secret_*.json (default: newest in Downloads)")
     s = sub.add_parser("yt-check", help="check the YouTube token works for a channel")
     s.add_argument("channel")
+    s = sub.add_parser("series", help="Series tracker: what was in the last episode, what was promised, poll votes")
+    s.add_argument("channel")
+    s.add_argument("--count-votes", action="store_true", help="read comments on the last episode and count 1/2 votes")
+    ep_cmd("poll-comment", "post the next-episode poll as a comment on the published video")
     s = sub.add_parser("stats", help="Analytics: save views/likes/comments")
     s.add_argument("channel")
     s = sub.add_parser("review", help="Analytics agent: stats + comments -> learnings.md")
@@ -130,6 +134,14 @@ def main(argv=None):
         ch = YouTube(profile(a.channel)).me()
         print(f"OK: connected to '{ch['snippet']['title']}' ({ch['id']}), {ch['statistics'].get('subscriberCount')} subscribers")
         return
+    if a.cmd == "series":
+        from . import series
+        if a.count_votes:
+            from .youtube import YouTube
+            prev = series.update_votes(a.channel, YouTube(profile(a.channel)))
+            print("votes:", prev and prev["next_poll"].get("votes"))
+        print(series.brief(a.channel))
+        return
     if a.cmd == "stats":
         P.stats(a.channel)
         return
@@ -161,7 +173,7 @@ def main(argv=None):
             print(f"== {st}")
             getattr(P, st)(e)
     else:
-        getattr(P, a.cmd)(e)
+        getattr(P, a.cmd.replace("-", "_"))(e)
 
 
 if __name__ == "__main__":

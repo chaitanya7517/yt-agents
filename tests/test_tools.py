@@ -89,3 +89,17 @@ def test_set_profile_value_no_blank_gap(tmp_path, monkeypatch):
     monkeypatch.setattr(config, "CHANNELS", tmp_path)
     config.set_profile_value("d", "youtube.b", "x")
     assert (ch / "profile.yaml").read_text(encoding="utf-8") == 'youtube:\n  a: 1\n  b: "x"\n\nother: 2\n'
+
+
+def test_count_votes_one_per_person():
+    from ytagents.series import count_votes, winner
+    c = [{"author": "a", "text": "1"}, {"author": "a", "text": "2 bhi"}, {"author": "b", "text": "मेरा वोट 2 है"},
+         {"author": "c", "text": "2050 me kya hoga"}, {"author": "d", "text": "option 2!"}, {"author": "e", "text": "nice video"}]
+    v = count_votes(c, 2)
+    assert v == {"1": 1, "2": 2}
+    assert winner({"options": ["शादी", "खाना"], "votes": v}) == "खाना"
+
+
+def test_poll_card_in_subtitles():
+    ass = subtitles.build({"paragraphs": [], "poll_card": {"t": 10, "options": ["शादी", "खाना"]}})
+    assert "1 · शादी" in ass and "2 · खाना" in ass

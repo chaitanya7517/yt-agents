@@ -127,6 +127,13 @@ class YouTube:
         print("  thumbnail set")
         return True
 
+    def post_comment(self, video_id, text):
+        body = {"snippet": {"videoId": video_id, "topLevelComment": {"snippet": {"textOriginal": text}}}}
+        r = requests.post(API + "commentThreads?part=snippet", json=body, headers=self.h(), timeout=60)
+        if r.status_code >= 400:
+            raise SystemExit(f"comment failed {r.status_code}: {r.text[:300]}")
+        return r.json()["id"]
+
     def privacy(self, video_id):
         it = self.get("videos", part="status", id=video_id)["items"]
         return it[0]["status"] if it else None

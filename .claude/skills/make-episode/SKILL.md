@@ -8,6 +8,7 @@ Episode slug: `epNN-short-english-words` (look at `episodes/<channel>/` for the 
 
 | Step | Agent | Command |
 |---|---|---|
+| 0 | — | `python -m ytagents series <ch> --count-votes` → last episode, its poll winner = usually this episode's topic |
 | 1 | research | `python -m ytagents research <ch> <ep> --topic "..."` |
 | 2 | script | `python -m ytagents script <ch> <ep>` -> **owner approves titles + first paragraphs** |
 | 3 | image | `python -m ytagents images <ch> <ep>` then look at every image |
@@ -18,6 +19,9 @@ Episode slug: `epNN-short-english-words` (look at `episodes/<channel>/` for the 
 | 8 | owner | watches `output/<ep>.mp4`, then `approve --by <name>` |
 
 `python -m ytagents status <ch> <ep>` shows progress. `make <ch> <ep> --from <step>` runs everything from a step.
+
+Series rules (style.md): 10-15 s recap of the last episode at the start, one warm "new series - like/share/subscribe" ask mid-video,
+2-option poll for the next episode at the end (poll_card on screen + series.next_poll in episode.json).
 
 Rules: keep the channel's voice, music and art style fixed; follow `learnings.md`; long renders run in the foreground with a long timeout; never publish from this skill.
 Deliver: the video, the chosen thumbnail + the alternatives, title and the QA summary.

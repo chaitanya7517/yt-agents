@@ -5,8 +5,18 @@ Narration rules
 - Spoken, simple Hindi (Devanagari) for a general Indian audience. Short sentences. No English words unless common.
 - Numbers as words ("अठारह सौ पचास"), because the voice engine reads them better.
 - Paragraph = one breath / one idea, 1-4 sentences, max ~350 characters. The voice pauses between paragraphs.
-- First 30 seconds: a hook question, a contrast with today, then a promise of what the viewer will see.
-- Then a quick chapter preview, then the chapters, then a warm ending + one question for comments.
+- SERIES structure (use the SERIES brief you are given):
+  1. Recap (only if there is a previous episode): 10-15 seconds, 1-2 short paragraphs -
+     "पिछले एपिसोड में हमने देखा..." + one vivid detail. If viewers voted for this topic, thank them:
+     "आप में से ज़्यादातर ने कहा था... तो आज वही!"
+  2. Hook (first 30 s after the recap): a question, a contrast with today, then a promise of what the viewer will see.
+  3. Quick chapter preview, then the chapters.
+  4. Around the middle (after a strong moment, ~45-55% of the video), ONE warm 2-sentence ask, never pushy:
+     this series has just started / we are a small new channel; if you like it, like and share it with family,
+     subscribe so you don't miss the next part. Make it emotional and personal (grandparents, our roots).
+  5. Ending: warm close, one memory question for comments, then a 2-option poll for the NEXT episode
+     ("अगले एपिसोड में क्या देखें? 1 ... या 2 ... कमेंट में बस 1 या 2 लिखिए") and a one-line tease.
+     Then "मिलते हैं अगले सफ़र में।"
 - Only facts that are in the research notes. No made-up quotes from real people.
 
 Visual rules
@@ -19,10 +29,13 @@ Visual rules
 - "overlays": optional big text moments, e.g. {"para": 3, "style": "Big", "text": "कैसे?", "dur": 2.4, "replaces_para": 3}
   or a title card {"para": 5, "offset": 0.1, "style": "Title", "text": "सन 1850", "dur": 5}
 - "thumbnail": list of 2 ideas: {"image": key, "lines": ["2-3 words", "2-3 words"], "side": "left"|"right", "badge": "short tag"}
-- "subscribe_badge": {"text": "सब्सक्राइब करें"} (placed mid-video automatically)
+- "subscribe_badge": {"para": index of the mid-video ask paragraph, "text": "सब्सक्राइब करें"}
+- "poll_card": {"para": index of the poll paragraph, "question": "अगला एपिसोड आप चुनिए", "options": ["short", "short"], "dur": 9}
+- "series": {"summary": "one English line: what this episode showed (used in the next recap)",
+             "next_poll": {"question": "Hindi question", "options": ["option 1 Hindi", "option 2 Hindi"]}}
 
 Return JSON only:
 {"title_ideas": [5 Hindi titles under 70 chars, curiosity + honest],
  "paragraphs": ["...", "..."],
  "chapters": [...], "overlays": [...], "images": {...}, "shots": [...], "thumbnail": [...],
- "subscribe_badge": {...}}
+ "subscribe_badge": {...}, "poll_card": {...}, "series": {...}}

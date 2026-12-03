@@ -68,6 +68,12 @@ saved as `episodes/<ch>/<ep>/images/<KEY>.png`.
 
 Or from GitHub: **Actions → produce-episode → Run workflow** (download the video from the run's artifacts).
 
+## Series tracker
+`channels/<slug>/series.yaml` remembers every episode: title, one-line summary, YouTube link and the
+"what next?" poll with vote counts. `python -m ytagents series old-india --count-votes` shows it.
+The Script agent uses it for the 10-15 s recap at the start, the mid-video "new series" ask and the end poll;
+`publish` adds the episode and posts the poll as a comment (pin it in Studio); the weekly review counts the votes.
+
 ## New channel
 ```
 python -m ytagents new-channel bhakti-katha

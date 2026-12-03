@@ -5,6 +5,13 @@
 - Structure: hook (0-30 s) -> title card "सन ____" -> chapter preview montage -> 6-9 chapters -> warm ending + question for comments.
 - Chapter cards "अध्याय N · title" (gold, top). Subscribe badge once, mid-video. End card "लाइक · शेयर · सब्सक्राइब".
 
+## Series flow (owner's rule, 3 Dec 2026)
+- Start: 10-15 s recap of the previous episode ("पिछले एपिसोड में हमने देखा...") - from channels/old-india/series.yaml.
+  If viewers voted for today's topic, thank them.
+- Middle (~half way): one warm, emotional ask - "ये सीरीज़ अभी-अभी शुरू हुई है... अच्छा लगे तो लाइक, परिवार के साथ शेयर और सब्सक्राइब ताकि अगला भाग न छूटे।"
+- End: memory question for comments + 2-option poll for the next episode ("कमेंट में 1 या 2 लिखिए") + poll card on screen + one-line tease.
+- After publishing: the poll is posted as a comment (pin it in Studio); votes are counted in the weekly review and decide the next topic.
+
 ## Hook (first 30 s)
 - Start with a contrast with today ("अगर आज आपसे बिजली, मोबाइल... छीन लिया जाए").
 - 2-3 quick "न ... था, फिर भी ..." lines, then one big word on screen ("कैसे?").
