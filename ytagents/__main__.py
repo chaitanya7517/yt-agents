@@ -14,6 +14,14 @@ from . import pipeline as P
 from .config import CHANNELS, Episode, profile, secret
 
 
+def set_env(path, values):
+    """Add or replace KEY=VALUE lines in .env without printing secrets."""
+    lines = path.read_text(encoding="utf-8").splitlines() if path.exists() else []
+    for k, v in values.items():
+        lines = [l for l in lines if not l.startswith(k + "=")] + [f"{k}={v}"]
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
 def status(e):
     marks = [("research.md", "research"), ("script.txt", "script"), ("audio/voice.wav", "voice"),
              ("audio/mix.wav", "music+mix"), ("build/subs.ass", "subtitles"), (f"output/{e.slug}.mp4", "video"),
@@ -66,9 +74,12 @@ def main(argv=None):
     s.add_argument("--by", required=True)
     s = ep_cmd("publish", "Publisher agent: upload to YouTube")
     s.add_argument("--privacy", choices=["private", "unlisted", "public"])
+    s.add_argument("--video", help="mp4 to upload if it is not in output/ (e.g. a copy in Downloads)")
     ep_cmd("status", "show which steps are done")
     s = sub.add_parser("yt-login", help="one-time: get a YouTube refresh token for a channel")
     s.add_argument("channel")
+    s = sub.add_parser("import-client", help="copy client id/secret from the downloaded client_secret_*.json into .env")
+    s.add_argument("json_path", nargs="?", help="default: newest client_secret_*.json in your Downloads folder")
     s = sub.add_parser("yt-check", help="check the YouTube token works for a channel")
     s.add_argument("channel")
     s = sub.add_parser("stats", help="Analytics: save views/likes/comments")
@@ -84,12 +95,27 @@ def main(argv=None):
         shutil.copytree(CHANNELS / "_template", dst)
         print(f"created {dst} - fill profile.yaml, style.md, voice.yaml, references.md (or ask Claude: /new-channel)")
         return
+    if a.cmd == "import-client":
+        import glob, json, os
+        from .config import ROOT
+        path = a.json_path or max(glob.glob(os.path.expanduser("~/Downloads/client_secret_*.json")), key=os.path.getmtime, default=None)
+        if not path:
+            sys.exit("No client_secret_*.json found in Downloads - pass its path.")
+        j = json.load(open(path))
+        c = j.get("installed") or j.get("web")
+        set_env(ROOT / ".env", {"YT_CLIENT_ID": c["client_id"], "YT_CLIENT_SECRET": c["client_secret"]})
+        print(f"Saved YT_CLIENT_ID and YT_CLIENT_SECRET from {os.path.basename(path)} into .env")
+        return
     if a.cmd == "yt-login":
         from .youtube import login
+        from .config import ROOT
         tok = login(secret("YT_CLIENT_ID"), secret("YT_CLIENT_SECRET"))
+        if not tok:
+            sys.exit("Google gave no refresh token. Remove the app at myaccount.google.com/permissions and run yt-login again.")
         name = profile(a.channel).get("youtube", {}).get("token_secret", "YT_REFRESH_TOKEN")
-        print(f"\nRefresh token for {a.channel} (keep it secret - do NOT paste it in chats):\n\n{name}={tok}\n\n"
-              f"Add that line to .env, and add it in GitHub -> Settings -> Secrets -> Actions as {name}.")
+        set_env(ROOT / ".env", {name: tok})
+        print(f"\nSaved {name} into .env (never paste it in chats).\n"
+              f"For GitHub Actions also add it under Settings -> Secrets -> Actions with the name {name}.")
         return
     if a.cmd == "yt-check":
         from .youtube import YouTube
@@ -118,7 +144,7 @@ def main(argv=None):
     elif a.cmd == "approve":
         P.approve(e, a.by)
     elif a.cmd == "publish":
-        P.publish(e, a.privacy)
+        P.publish(e, a.privacy, a.video)
     elif a.cmd == "status":
         status(e)
     elif a.cmd == "make":

@@ -248,7 +248,7 @@ def approve(e: Episode, who):
 
 # ---------------- publish & analytics ----------------
 
-def publish(e: Episode, privacy=None):
+def publish(e: Episode, privacy=None, video=None):
     from .youtube import YouTube
     if not e.path("release", "APPROVED").exists():
         raise SystemExit("Not approved yet. A human must watch it, then run: python -m ytagents approve <channel> <episode> --by <name>")
@@ -256,7 +256,10 @@ def publish(e: Episode, privacy=None):
     if privacy:
         m["privacy"] = privacy
     yt = YouTube(e.profile())
-    vid = yt.upload(e.path("output", f"{e.slug}.mp4"), m)
+    video = Path(video) if video else e.path("output", f"{e.slug}.mp4")
+    if not video.exists():
+        raise SystemExit(f"Video not found: {video}")
+    vid = yt.upload(video, m)
     thumb = e.path("release", "thumbnail.jpg")
     if thumb.exists():
         yt.set_thumbnail(vid, thumb)

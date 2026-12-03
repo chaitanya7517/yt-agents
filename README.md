@@ -45,8 +45,8 @@ Skills (workflows for Claude): `/new-channel`, `/make-episode`, `/publish-episod
 3. Fill `.env` (never commit it, never paste it in chats):
    - `GEMINI_API_KEY` from https://aistudio.google.com/apikey
    - `SARVAM_API_KEY` from https://dashboard.sarvam.ai
-   - `YT_CLIENT_ID`, `YT_CLIENT_SECRET` from Google Cloud (see `docs/youtube-setup.md`)
-4. Per channel: `python -m ytagents yt-login old-india` → choose the channel → put the printed `YT_TOKEN_OLD_INDIA=...` into `.env`.
+   - YouTube client: `python -m ytagents import-client` (reads the downloaded `client_secret_*.json` from Downloads into `.env`)
+4. Per channel: `python -m ytagents yt-login old-india` → choose the channel → the token is saved into `.env` automatically.
 5. Check: `python -m ytagents yt-check old-india`.
 
 For GitHub Actions add the same names under **Settings → Secrets and variables → Actions**.
