@@ -101,7 +101,7 @@ def set_profile_value(channel, dotted_key, value):
             continue
         if section and in_sec and line and not line.startswith((" ", "\t")):
             break
-        if in_sec and section:
+        if in_sec and section and line.strip():
             sec_end = i + 1
         indent = "  " if section else ""
         m = re.match(rf"^{indent}{key}:\s*([^#]*?)(\s*#.*)?$", line)

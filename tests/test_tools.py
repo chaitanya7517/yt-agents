@@ -80,3 +80,12 @@ def test_secret_from_all_secrets(monkeypatch):
     monkeypatch.delenv("YT_TOKEN_DEMO", raising=False)
     monkeypatch.setattr(config, "load_env", lambda *a: None)
     assert config.secret("YT_TOKEN_DEMO") == "abc"
+
+
+def test_set_profile_value_no_blank_gap(tmp_path, monkeypatch):
+    from ytagents import config
+    ch = tmp_path / "d"; ch.mkdir()
+    (ch / "profile.yaml").write_text("youtube:\n  a: 1\n\nother: 2\n", encoding="utf-8")
+    monkeypatch.setattr(config, "CHANNELS", tmp_path)
+    config.set_profile_value("d", "youtube.b", "x")
+    assert (ch / "profile.yaml").read_text(encoding="utf-8") == 'youtube:\n  a: 1\n  b: "x"\n\nother: 2\n'
