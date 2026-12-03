@@ -33,3 +33,10 @@ Thumbnail: `episodes/old-india/ep01-village-1850/release/thumbnail.jpg` (A). B �
 Custom thumbnail के लिए चैनल का फ़ोन वेरिफ़िकेशन ज़रूरी है: youtube.com/verify
 
 **कभी भी** .env फ़ाइल, client_secret फ़ाइल या token किसी को न भेजें, चैट में भी नहीं।
+
+# नया चैनल जोड़ना (अब एक ही कमांड)
+YouTube पर चैनल बनाने के बाद (Claude ब्राउज़र में फ़ॉर्म भर देगा, आप बस "Create channel" दबाएँ):
+```
+python -m ytagents connect <channel-name>
+```
+ब्राउज़र में अकाउंट और चैनल चुनें, बस। बाकी सब (token, चैनल ID, जाँच) अपने-आप हो जाएगा।

@@ -57,3 +57,26 @@ def test_subtitles_build_hides_replaced_para():
     ass = subtitles.build(ep)
     assert ass.count(",Default,") == 1 and ",Big," in ass and "अध्याय 1 · सुबह" in ass
     assert "Spacing" in ass and ",100,100,0,0," in ass  # Spacing stays 0 for Devanagari
+
+
+def test_set_profile_value_keeps_comments(tmp_path, monkeypatch):
+    from ytagents import config
+    ch = tmp_path / "demo"
+    ch.mkdir()
+    (ch / "profile.yaml").write_text('name: "x"\nyoutube:\n  channel_id: ""   # fill\n  category_id: 27\ndefault_tags: []\n', encoding="utf-8")
+    monkeypatch.setattr(config, "CHANNELS", tmp_path)
+    config.set_profile_value("demo", "youtube.channel_id", "UC123")
+    config.set_profile_value("demo", "youtube.handle", "@demo")
+    txt = (ch / "profile.yaml").read_text(encoding="utf-8")
+    assert 'channel_id: "UC123"   # fill' in txt and '  handle: "@demo"' in txt
+    import yaml
+    d = yaml.safe_load(txt)
+    assert d["youtube"]["handle"] == "@demo" and d["default_tags"] == []
+
+
+def test_secret_from_all_secrets(monkeypatch):
+    from ytagents import config
+    monkeypatch.setenv("ALL_SECRETS", '{"YT_TOKEN_DEMO": "abc"}')
+    monkeypatch.delenv("YT_TOKEN_DEMO", raising=False)
+    monkeypatch.setattr(config, "load_env", lambda *a: None)
+    assert config.secret("YT_TOKEN_DEMO") == "abc"

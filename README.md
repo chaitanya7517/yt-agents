@@ -32,7 +32,8 @@ First channel: **मिट्टी के किस्से** (`channels/old-i
 | Publisher | `.claude/agents/publisher.md` | `publish` (only after `approve`) |
 | Analytics | `.claude/agents/analytics.md` | `stats`, `review` |
 
-Skills (workflows for Claude): `/new-channel`, `/make-episode`, `/publish-episode`, `/weekly-review`.
+Skills (workflows for Claude): `/new-channel`, `/connect-youtube`, `/make-episode`, `/publish-episode`, `/weekly-review`.
+Extra agent: `channel-setup` (creates + connects a YouTube channel).
 
 ## Setup (once, on your laptop)
 1. Install **Python 3.10+**, **ffmpeg** (Windows: `winget install Gyan.FFmpeg`), **git**.
@@ -46,10 +47,10 @@ Skills (workflows for Claude): `/new-channel`, `/make-episode`, `/publish-episod
    - `GEMINI_API_KEY` from https://aistudio.google.com/apikey
    - `SARVAM_API_KEY` from https://dashboard.sarvam.ai
    - YouTube client: `python -m ytagents import-client` (reads the downloaded `client_secret_*.json` from Downloads into `.env`)
-4. Per channel: `python -m ytagents yt-login old-india` → choose the channel → the token is saved into `.env` automatically.
-5. Check: `python -m ytagents yt-check old-india`.
+4. Per channel, one command: `python -m ytagents connect old-india` → pick the account + channel in the browser.
+   It saves the token to `.env`, checks the channel, writes its id/handle into profile.yaml and (if `gh` is logged in) adds the GitHub secret.
 
-For GitHub Actions add the same names under **Settings → Secrets and variables → Actions**.
+For GitHub Actions add the same names under **Settings → Secrets and variables → Actions** (`connect` does the token one for you when the `gh` CLI is logged in). Workflows read all secrets, so a new channel needs no workflow edit.
 
 ## Make a video
 ```

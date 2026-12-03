@@ -15,16 +15,14 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Review every channel that has a token
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          YT_TOKEN_OLD_INDIA: ${{ secrets.YT_TOKEN_OLD_INDIA }}
-          # add one line per new channel: YT_TOKEN_<NAME>: ${{ secrets.YT_TOKEN_<NAME> }}
+          # all repo secrets (GEMINI_API_KEY, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_TOKEN_<CHANNEL>...) - new channels need no edit here
+          ALL_SECRETS: ${{ toJSON(secrets) }}
         run: |
           for d in channels/*/; do
             c=$(basename "$d"); [ "$c" = "_template" ] && continue
-            var=$(python -c "import yaml;print(yaml.safe_load(open('channels/$c/profile.yaml'))['youtube']['token_secret'])")
-            if [ -n "${!var}" ]; then python -m ytagents review "$c" || echo "review failed for $c"; else echo "skip $c (no $var)"; fi
+            if python -c "import sys;from ytagents.config import profile,secret;sys.exit(0 if secret(profile('$c')['youtube']['token_secret'],False) else 1)"; then
+              python -m ytagents review "$c" || echo "review failed for $c"
+            else echo "skip $c (not connected)"; fi
           done
       - name: Commit results
         run: |

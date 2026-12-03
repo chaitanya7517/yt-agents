@@ -80,6 +80,10 @@ def main(argv=None):
     s.add_argument("channel")
     s = sub.add_parser("import-client", help="copy client id/secret from the downloaded client_secret_*.json into .env")
     s.add_argument("json_path", nargs="?", help="default: newest client_secret_*.json in your Downloads folder")
+    s = sub.add_parser("connect", help="ONE command to connect a channel to YouTube (client + login + check + save ids)")
+    s.add_argument("channel")
+    s.add_argument("--force", action="store_true", help="sign in again even if a token works")
+    s.add_argument("--client-json", help="path of client_secret_*.json (default: newest in Downloads)")
     s = sub.add_parser("yt-check", help="check the YouTube token works for a channel")
     s.add_argument("channel")
     s = sub.add_parser("stats", help="Analytics: save views/likes/comments")
@@ -94,6 +98,10 @@ def main(argv=None):
             sys.exit(f"{dst} already exists")
         shutil.copytree(CHANNELS / "_template", dst)
         print(f"created {dst} - fill profile.yaml, style.md, voice.yaml, references.md (or ask Claude: /new-channel)")
+        return
+    if a.cmd == "connect":
+        from .connect import connect
+        connect(a.channel, a.force, a.client_json)
         return
     if a.cmd == "import-client":
         import glob, json, os

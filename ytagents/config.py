@@ -30,6 +30,8 @@ def load_env(path=ROOT / ".env"):
 def secret(name, required=True):
     load_env()
     v = os.environ.get(name)
+    if not v and os.environ.get("ALL_SECRETS"):  # GitHub Actions: env ALL_SECRETS = ${{ toJSON(secrets) }}
+        v = json.loads(os.environ["ALL_SECRETS"]).get(name)
     if required and not v:
         raise SystemExit(f"Missing secret {name}. Put it in .env (local) or GitHub Secrets (Actions). Never commit it.")
     return v
@@ -82,3 +84,35 @@ class Episode:
 
     def profile(self):
         return profile(self.channel)
+
+
+def set_profile_value(channel, dotted_key, value):
+    """Set e.g. youtube.channel_id in channels/<channel>/profile.yaml, keeping comments and layout."""
+    import re
+    path = channel_dir(channel) / "profile.yaml"
+    lines = path.read_text(encoding="utf-8").splitlines()
+    section, key = dotted_key.split(".") if "." in dotted_key else (None, dotted_key)
+    val = json.dumps(value, ensure_ascii=False) if isinstance(value, str) else str(value)
+    in_sec = section is None
+    sec_end = None
+    for i, line in enumerate(lines):
+        if section and re.match(rf"^{section}:\s*(#.*)?$", line):
+            in_sec, sec_end = True, i + 1
+            continue
+        if section and in_sec and line and not line.startswith((" ", "\t")):
+            break
+        if in_sec and section:
+            sec_end = i + 1
+        indent = "  " if section else ""
+        m = re.match(rf"^{indent}{key}:\s*([^#]*?)(\s*#.*)?$", line)
+        if in_sec and m:
+            lines[i] = f"{indent}{key}: {val}{m.group(2) or ''}"
+            path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+            return
+    if section and sec_end is None:
+        lines += [f"{section}:", f"  {key}: {val}"]
+    elif section:
+        lines.insert(sec_end, f"  {key}: {val}")
+    else:
+        lines.append(f"{key}: {val}")
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")

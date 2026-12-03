@@ -21,8 +21,7 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Make the episode
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+          ALL_SECRETS: ${{ toJSON(secrets) }}
         run: |
           python -m ytagents new-episode "${{ inputs.channel }}" "${{ inputs.episode }}" --topic "${{ inputs.topic }}" --minutes "${{ inputs.minutes }}"
           python -m ytagents make "${{ inputs.channel }}" "${{ inputs.episode }}"
