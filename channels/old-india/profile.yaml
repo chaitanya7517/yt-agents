@@ -14,9 +14,10 @@ video:
   crf: 23            # final file quality; 23 = about half the size of 20, looks the same after YouTube re-encodes
 
 image_style: >-
-  3D animated movie style, original characters, vibrant colors, warm volumetric light, cinematic,
-  ultra detailed, 1850s rural Maharashtra (mud houses with red clay tiles, nauvari sarees, white dhoti
-  and pheta turbans, brass and clay pots), historically believable, 16:9, no text.
+  Hand-drawn storybook illustration: fine ink outlines with warm watercolour and gouache washes, sepia and
+  earthy palette (ochre, rust, terracotta, soft gold), gentle paper texture, soft warm light, original
+  characters, 1850s rural Maharashtra (mud houses with red clay tiles, nauvari sarees, white dhoti and pheta
+  turbans, brass and clay pots), historically believable, 16:9, no text. Match channels/old-india/style_refs/.
 use_style_anchor: true
 
 music:

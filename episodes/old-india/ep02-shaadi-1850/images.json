@@ -1,0 +1,32 @@
+{
+  "channel": "old-india",
+  "episode": "ep02-shaadi-1850",
+  "note": "skip=true: already made in the Gemini web chat; Claude downloads those. Antigravity makes the rest.",
+  "images": [
+    {"key": "INVITE", "skip": true, "prompt": "festive village morning, women drawing rangoli and tying mango-leaf torans, wedding news spreading"},
+    {"key": "KANYADAAN", "skip": true, "prompt": "Rama Patil pouring water over the joined hands of Sakhu and Vithoba in the mandap"},
+    {"key": "SAKHAR", "skip": true, "prompt": "sakharpuda: elders exchanging small packets of sugar and coconuts in a courtyard"},
+    {"key": "MANDAP", "skip": true, "prompt": "villagers building a wedding mandap of wooden poles and banana leaves"},
+    {"key": "PREP", "skip": true, "prompt": "women rolling and drying papad on cloth in the sun"},
+    {"key": "HALDI_POUND", "skip": true, "prompt": "women pounding turmeric with a wooden pestle, singing"},
+    {"key": "HALDI_APPLY", "skip": true, "prompt": "women applying haldi to the bride Sakhu, laughter"},
+    {"key": "VARAT", "skip": true, "prompt": "groom's procession arriving on bullock carts with drums and shehnai"},
+    {"key": "SIMANT", "skip": true, "prompt": "simant pujan: bride's family welcoming the groom's party at the village boundary"},
+    {"key": "BRIDE", "skip": true, "prompt": "Sakhu in green saree with mundavalya, her mama beside her"},
+    {"key": "ANTARPAT", "skip": true, "prompt": "plain white silk shawl held between bride and groom, priests chanting"},
+    {"key": "AKSHATA", "skip": true, "prompt": "guests throwing akshata rice, couple exchanging garlands"},
+    {"key": "SAPTAPADI", "skip": true, "prompt": "couple taking seven steps around the sacred fire"},
+    {"key": "KAANPILI", "skip": true, "prompt": "bride's brother playfully twisting the groom's ear, everyone laughing"},
+    {"key": "PANGAT", "skip": true, "prompt": "wedding feast, rows of villagers eating from leaf plates"},
+    {"key": "RUKHVAT", "skip": true, "prompt": "display of brass utensils, sweets and gifts"},
+    {"key": "BIDAI", "skip": true, "prompt": "Sakhu hugging her mother at the farewell, bullock cart waiting"},
+    {"key": "GRIHA", "skip": true, "prompt": "bride tipping a brass rice measure at the groom's doorway"},
+    {"key": "NEWNAME", "skip": true, "prompt": "groom writing the bride's new name in a plate of rice by lamp light"},
+
+    {"key": "TRUTH", "prompt": "A quiet symbolic still life with NO people: on an old wooden floor of a dim mud house, a small cloth doll lies next to a faded marigold wedding garland and a pair of small glass bangles; a single beam of light falls on them. Gentle, thoughtful mood."},
+    {"key": "RAKHMA", "prompt": "An 1880s Maharashtrian woman in a simple saree, seen from BEHIND (no face), sitting at a low wooden desk writing a letter with a dip pen by the light of a brass oil lamp, books stacked beside her, night, determined calm mood."},
+    {"key": "ENDING", "prompt": "Wide view of the 1850s village at dusk after the wedding: small oil lamps glowing on doorsteps, a faded mango-leaf toran on the gate, the empty mandap with a few marigolds on the ground, smoke from chulhas, first stars in a violet-gold sky."},
+    {"key": "BAZAAR", "prompt": "A busy 1850s weekly village market (aathavdi bazaar) under a big banyan tree: farmers selling grain from cloth heaps, a potter with clay pots, a bangle seller, bullock carts, women bargaining, warm late-morning light."},
+    {"key": "FOOD", "prompt": "An 1850s farm family eating a simple meal sitting on the floor of a mud house: jowar bhakri, thecha, onion, dal in clay bowls, brass water lota, oil lamp, warm light."}
+  ]
+}

@@ -19,3 +19,8 @@ Owner: Chaitanya (QA/SDET engineer). Helper: Sakshi (new to laptops; talk to her
 - Facts only from research.md; original characters only; no copying reference videos.
 - Long ffmpeg renders: run in the foreground with a long timeout (background jobs can be killed).
 - Devanagari subtitles: keep ASS Spacing = 0 and render with shaping=complex.
+
+## Images via Antigravity (Gemini)
+- Claude writes `episodes/<ch>/<ep>/images.json` (key + prompt) and pushes. On the laptop, Antigravity (`GEMINI.md`,
+  `/make-images`) creates the missing PNGs in `episodes/<ch>/<ep>/images/` and writes `_done.txt`.
+- Claude reads those PNGs from the laptop folder (device bridge), checks them, then does voice + video.

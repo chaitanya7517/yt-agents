@@ -17,7 +17,8 @@
 - 2-3 quick "न ... था, फिर भी ..." lines, then one big word on screen ("कैसे?").
 
 ## Look
-- 3D animated-movie look (owner confirmed again on 3 Dec 2026 after comparing 2-min clips; Ep1 was published in the older storybook look). Warm golden light, not too much green grass.
+- Hand-drawn storybook look (ink lines + warm watercolour), same as Ep1 - owner chose it again on 3 Dec 2026
+  after seeing 3D. Reference pictures: channels/old-india/style_refs/. Characters: channels/old-india/characters.md.
 - Original characters only - no known cartoon characters, no real people's faces.
 - Slow Ken Burns motion, new shot every 4-8 s, crossfades, soft vignette.
 
