@@ -25,3 +25,6 @@ Series rules (style.md): 10-15 s recap of the last episode at the start, one war
 
 Rules: keep the channel's voice, music and art style fixed; follow `learnings.md`; long renders run in the foreground with a long timeout; never publish from this skill.
 Deliver: the video, the chosen thumbnail + the alternatives, title and the QA summary.
+
+Owner checklist (Ep2 lessons): one unique image per paragraph · 3-4 Veo motion clips · animated CTA card + end
+screen (`cta`) · collage thumbnail with young characters · no background music · storybook style.

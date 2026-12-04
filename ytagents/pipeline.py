@@ -176,6 +176,13 @@ def thumbnail(e: Episode):
     outs = []
     for i, v in enumerate(variants):
         out = e.path("release", f"thumbnail_{chr(65+i)}.jpg")
+        if v.get("tiles"):  # collage style
+            from . import collage
+            collage.make(e.path("images"), v["image"], tuple(v.get("focus", (0.5, 0.4))),
+                         [(t[0], t[1], tuple(t[2]) if len(t) > 2 else (0.5, 0.5)) for t in v["tiles"]],
+                         v["lines"][0], v["lines"][1] if len(v["lines"]) > 1 else "", str(out), badge=v.get("badge", ""))
+            outs.append(out)
+            continue
         th.make(e.path("images", f"{v['image']}.png"), v["lines"], out, side=v.get("side", "left"),
                 badge=v.get("badge"), zoom=v.get("zoom", 1.0), focus=tuple(v.get("focus", (0.5, 0.5))))
         outs.append(out)

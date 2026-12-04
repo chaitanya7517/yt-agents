@@ -14,3 +14,6 @@ Rules for a good thumbnail:
 Steps: write 2-3 variants in episode.json "thumbnail" (image, lines, side, badge, focus, zoom), run
 `python -m ytagents thumbnail <channel> <episode>`, look at release/thumbnail_*.jpg at small size,
 set "thumbnail_choice", re-run. Then finalise "meta" (title <= 70 chars, description, tags) and run `meta`.
+
+Default style (owner's favourite, Ep2): collage - `"tiles": [[IMAGE, label, [fx,fy]], ...]` (4-7 tiles) plus
+`image`, `lines` (2 lines), `badge`. The main image must show young, attractive lead characters.

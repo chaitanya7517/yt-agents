@@ -24,6 +24,8 @@ When asked "make the images for <episode folder>" (or `/make-images`):
    from the missing files (step 3 skips the ones that exist).
 
 ## Rules
+- Make ONE image per entry - every paragraph of the script gets its own picture; never reuse one image for two moments.
+- Characters must look their age (bride and groom about 20 - young faces, no grey hair or wrinkles).
 - Do NOT edit any other file (scripts, episode.json, code, yaml). Do NOT commit or push images
   (they are git-ignored on purpose; Claude reads them straight from this laptop folder).
 - Original characters only. No real people's faces, no known cartoon characters, no copying any video.

@@ -29,3 +29,11 @@
 ## Words to use / avoid
 - Use: simple Hindi, local words with meaning (भाकरी, ठेचा, पाटील, बलुतेदारी).
 - Avoid: heavy Sanskrit/Urdu words, English, exaggerated or unverified claims.
+
+## Video rules (from Ep2 review)
+- One unique image per paragraph; never show the same picture for two different moments (hook teaser excepted).
+- 3-4 motion clips per episode from Gemini Veo (shot field `"video": "NAME.mp4"`, files in `<episode>/clips/`).
+  Inspect frames for modern objects (poles, wires, plastic) before using; mute their audio (render does).
+- Mid-video ask + end screen use the animated CTA (`cta` block in episode.json -> ytagents/cta.py):
+  card at the TOP of the frame, end screen with logo + previous episode thumbnail.
+- Thumbnail = collage (`thumbnail[].tiles`, ytagents/collage.py); every person must look their real age.

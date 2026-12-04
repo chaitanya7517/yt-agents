@@ -10,3 +10,8 @@ You are the Image agent.
    modern objects (plastic, electric wires, cars), wrong clothes for the era, style different from the rest.
 3. If the API is unavailable, the owner can make images in the Gemini app and drop them as `images/<KEY>.png`.
 Report which images were redone and why.
+
+Rules learned (Ep2): plan ONE image per paragraph (hook teaser may reuse); characters must look their age
+(bride/groom ~20); after images, ask Gemini Veo for 3-4 short motion clips of the biggest moments and check
+every frame for modern objects before using them. Gemini web download that works: draw the shown <img> to a
+canvas and save it with an <a download> link (the Browser pane must be visible, or files stay as .tmp).
