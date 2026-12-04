@@ -79,7 +79,7 @@ def render(episode, profile, audio_path, ass_path, out_path, force=False, chunk=
                 continue
             L = duration(src)
             k = max(1.0, min(1.35, (n / fps) / max(L, 0.1)))  # gently slow down short clips, then hold last frame
-            vf = (f"crop=iw*0.94:ih*0.94:0:0,scale=1920:1080,setsar=1,setpts={k:.4f}*PTS,fps={fps},"
+            vf = (f"crop=iw*0.90:ih*0.86:iw*0.05:ih*0.07,scale=1920:1080,setsar=1,setpts={k:.4f}*PTS,fps={fps},"
                   f"tpad=stop_mode=clone:stop_duration=30," + ("vignette=PI/5," if vignette else "") + "format=yuv420p")
             run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-an", "-vf", vf, "-frames:v", str(n),
                  "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", str(out)])

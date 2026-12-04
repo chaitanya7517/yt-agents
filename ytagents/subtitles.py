@@ -36,6 +36,15 @@ def wrap(text, max_line):
             d = abs(len(a) - len(b))
             if d < best_diff:
                 best, best_diff = a + r"\N" + b, d
+    if best_diff == 10**9:  # too long for two lines: greedy lines of max_line
+        lines, cur = [], ""
+        for w in words:
+            if cur and len(cur) + 1 + len(w) > max_line:
+                lines.append(cur); cur = w
+            else:
+                cur = (cur + " " + w).strip()
+        lines.append(cur)
+        best = r"\N".join(lines)
     return best
 
 

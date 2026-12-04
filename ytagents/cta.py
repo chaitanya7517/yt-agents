@@ -145,7 +145,7 @@ def _lerp(a, b, t):
     return (a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t)
 
 
-def subscribe_frames(out_dir: Path, logo, name, handle, dur=10.0, y=830):
+def subscribe_frames(out_dir: Path, logo, name, handle, dur=10.0, y=40):
     """Lower-third card that slides in; a cursor clicks like, subscribe (bell rings) and share."""
     out_dir = Path(out_dir)
     shutil.rmtree(out_dir, ignore_errors=True)
@@ -155,11 +155,11 @@ def subscribe_frames(out_dir: Path, logo, name, handle, dur=10.0, y=830):
     x0 = (W - card.w) // 2
     n = int(dur * FPS)
     L = lambda b: (x0 + card.center(b)[0], y + card.center(b)[1])
-    path = [(0.9, (W * 0.75, H + 40)), (1.7, L(card.like)), (2.9, L(card.sub)), (4.8, L(card.share)), (6.5, (W * 0.85, H + 60))]
+    path = [(0.9, (W * 0.75, -60)), (1.7, L(card.like)), (2.9, L(card.sub)), (4.8, L(card.share)), (6.5, (W * 0.85, -80))]
     for i in range(n):
         t = i / FPS
         slide = _ease(t / 0.5) if t < dur - 0.5 else _ease((dur - t) / 0.5)
-        cy = y + (1 - slide) * 260
+        cy = y - (1 - slide) * 260
         liked = t >= 1.9
         subscribed = t >= 3.1
         press = "like" if 1.8 <= t < 1.95 else "sub" if 3.0 <= t < 3.15 else "share" if 4.9 <= t < 5.05 else None
