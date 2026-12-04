@@ -90,6 +90,8 @@ def main(argv=None):
     s.add_argument("channel")
     s.add_argument("--count-votes", action="store_true", help="read comments on the last episode and count 1/2 votes")
     ep_cmd("poll-comment", "post the next-episode poll as a comment on the published video")
+    s = ep_cmd("set-thumbnail", "replace the thumbnail of the already-published video")
+    s.add_argument("image", nargs="?", help="image file (default release/thumbnail.jpg)")
     s = sub.add_parser("stats", help="Analytics: save views/likes/comments")
     s.add_argument("channel")
     s = sub.add_parser("review", help="Analytics agent: stats + comments -> learnings.md")
@@ -167,6 +169,18 @@ def main(argv=None):
         P.publish(e, a.privacy, a.video)
     elif a.cmd == "status":
         status(e)
+    elif a.cmd == "set-thumbnail":
+        import json as _j
+        from pathlib import Path as _P
+        from .youtube import YouTube
+        info = (e.load().get("youtube") or {})
+        if not info.get("video_id") and e.path("release", "published.json").exists():
+            info = _j.loads(e.path("release", "published.json").read_text(encoding="utf-8"))
+        if not info.get("video_id"):
+            sys.exit("This episode is not published yet (no video_id).")
+        img = _P(a.image) if a.image else e.path("release", "thumbnail.jpg")
+        YouTube(e.profile()).set_thumbnail(info["video_id"], img)
+        print(f"  thumbnail updated: {img.name} -> https://youtu.be/{info['video_id']}")
     elif a.cmd == "make":
         steps = ["images", "voice", "align", "music", "subs", "render", "thumbnail", "meta", "qa"]
         for st in steps[steps.index(a.start):]:
