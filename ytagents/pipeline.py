@@ -145,7 +145,26 @@ def subs(e: Episode):
 def render(e: Episode, force=False):
     p = e.profile()
     out = e.path("output", f"{e.slug}.mp4")
-    rnd.render(e, p, e.path("audio", "mix.wav"), e.path("build", "subs.ass"), out, force=force)
+    d = e.load()
+    cta = d.get("cta")
+    base = e.path("build", "base.mp4") if cta else out
+    rnd.render(e, p, e.path("audio", "mix.wav"), e.path("build", "subs.ass"), base, force=force)
+    if cta:
+        from . import cta as ctamod
+        brand = e.profile().get("brand", {})
+        logo = channel_dir(e.channel) / brand.get("logo", "brand/logo_800.jpg")
+        name = p.get("name", e.channel)
+        handle = p.get("youtube", {}).get("handle", "")
+        layers = []
+        if cta.get("subscribe_t") is not None:
+            ctamod.subscribe_frames(e.path("build", "cta_sub"), logo, name, handle, dur=cta.get("subscribe_dur", 10))
+            layers.append((e.path("build", "cta_sub"), cta["subscribe_t"]))
+        if cta.get("end_t") is not None:
+            ctamod.end_frames(e.path("build", "cta_end"), logo, name, handle, ROOT / cta["end_thumb"],
+                              cta.get("end_label", "पिछला एपिसोड देखिए"), dur=cta.get("end_dur", 9))
+            layers.append((e.path("build", "cta_end"), cta["end_t"]))
+        ctamod.overlay(base, out, layers, crf=p.get("video", {}).get("crf", 23))
+        print(f"  call-to-action overlays added: {out}")
 
 
 def thumbnail(e: Episode):

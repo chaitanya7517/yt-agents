@@ -314,12 +314,6 @@
    ]
   }
  ],
- "subscribe_badge": {
-  "t": 211.27,
-  "para": 22,
-  "dur": 10,
-  "text": "सब्सक्राइब करें"
- },
  "poll_card": {
   "t": 484.18,
   "para": 44,
@@ -329,11 +323,6 @@
    "हमारे पूर्वज क्या खाते थे",
    "पुराने ज़माने का आठवड़ी बाज़ार"
   ]
- },
- "end_card": {
-  "t": 499.43,
-  "dur": 7.5,
-  "text": "लाइक · शेयर · सब्सक्राइब"
  },
  "images": {},
  "shots": [
@@ -364,12 +353,12 @@
   },
   {
    "t": 17.62,
-   "img": "PANGAT",
+   "img": "HOOK_VILLAGE",
    "motion": "pt0.65,0.5,1.15"
   },
   {
    "t": 23.46,
-   "img": "MANDAP",
+   "img": "HOOK_VILLAGE",
    "motion": "in"
   },
   {
@@ -384,7 +373,7 @@
   },
   {
    "t": 38.13,
-   "img": "SAKHAR",
+   "img": "HOOK_SUGAR",
    "motion": "panl"
   },
   {
@@ -404,22 +393,22 @@
   },
   {
    "t": 54.47,
-   "img": "SAKHAR",
+   "img": "RAMA_SAKHU",
    "motion": "panr"
   },
   {
    "t": 58.22,
-   "img": "INVITE",
+   "img": "RAMA_SAKHU",
    "motion": "out"
   },
   {
    "t": 61.96,
-   "img": "SAKHAR",
+   "img": "ELDERS",
    "motion": "panl"
   },
   {
    "t": 66.14,
-   "img": "SAKHAR",
+   "img": "ELDERS",
    "motion": "pt0.35,0.45,1.15"
   },
   {
@@ -434,22 +423,22 @@
   },
   {
    "t": 80.43,
-   "img": "SAKHAR",
+   "img": "SWEET",
    "motion": "panr"
   },
   {
    "t": 85.86,
-   "img": "SAKHAR",
+   "img": "SWEET",
    "motion": "out"
   },
   {
    "t": 91.29,
-   "img": "INVITE",
+   "img": "VILLAGE_HELP",
    "motion": "panl"
   },
   {
    "t": 95.18,
-   "img": "MANDAP",
+   "img": "VILLAGE_HELP",
    "motion": "pt0.35,0.45,1.15"
   },
   {
@@ -464,12 +453,12 @@
   },
   {
    "t": 108.15,
-   "img": "INVITE",
+   "img": "RANGOLI",
    "motion": "panr"
   },
   {
    "t": 112.29,
-   "img": "INVITE",
+   "img": "RANGOLI",
    "motion": "out"
   },
   {
@@ -494,17 +483,17 @@
   },
   {
    "t": 138.47,
-   "img": "HALDI_POUND",
+   "img": "OVI",
    "motion": "panr"
   },
   {
    "t": 142.57,
-   "img": "HALDI_POUND",
+   "img": "OVI",
    "motion": "out"
   },
   {
    "t": 146.68,
-   "img": "HALDI_APPLY",
+   "img": "HALDI_GROOM",
    "motion": "panl"
   },
   {
@@ -514,192 +503,180 @@
   },
   {
    "t": 158.58,
-   "img": "HALDI_APPLY",
+   "img": "STAY_HOME",
    "motion": "pt0.65,0.5,1.15"
   },
   {
    "t": 163.19,
-   "img": "HALDI_APPLY",
+   "img": "STAY_HOME",
    "motion": "in"
   },
   {
    "t": 167.81,
-   "img": "VARAT",
+   "img": "DRUMS",
    "motion": "panr"
   },
   {
    "t": 171.45,
-   "img": "VARAT",
+   "img": "DRUMS",
    "motion": "out"
   },
   {
    "t": 175.09,
    "img": "VARAT",
-   "motion": "panl"
-  },
-  {
-   "t": 181.36,
-   "img": "VARAT",
-   "motion": "pt0.35,0.45,1.15"
+   "motion": "in",
+   "video": "VARAT.mp4"
   },
   {
    "t": 187.63,
    "img": "SIMANT",
-   "motion": "pt0.65,0.5,1.15"
+   "motion": "panl"
   },
   {
    "t": 192.78,
    "img": "SIMANT",
-   "motion": "in"
-  },
-  {
-   "t": 197.93,
-   "img": "SIMANT",
-   "motion": "panr"
-  },
-  {
-   "t": 202.38,
-   "img": "SIMANT",
-   "motion": "out"
-  },
-  {
-   "t": 206.82,
-   "img": "SIMANT",
-   "motion": "panl"
-  },
-  {
-   "t": 211.27,
-   "img": "AKSHATA",
    "motion": "pt0.35,0.45,1.15"
   },
   {
-   "t": 217.08,
-   "img": "INVITE",
+   "t": 197.93,
+   "img": "GROOM_FEET",
    "motion": "pt0.65,0.5,1.15"
   },
   {
-   "t": 222.88,
-   "img": "AKSHATA",
+   "t": 202.38,
+   "img": "GROOM_FEET",
    "motion": "in"
   },
   {
-   "t": 228.69,
-   "img": "INVITE",
+   "t": 206.82,
+   "img": "GROOM_FEET",
    "motion": "panr"
   },
   {
-   "t": 234.5,
-   "img": "ANTARPAT",
+   "t": 211.27,
+   "img": "STORY_TREE",
    "motion": "out"
   },
   {
-   "t": 240.57,
-   "img": "ANTARPAT",
+   "t": 217.08,
+   "img": "STORY_TREE",
    "motion": "panl"
+  },
+  {
+   "t": 222.88,
+   "img": "STORY_TREE",
+   "motion": "pt0.35,0.45,1.15"
+  },
+  {
+   "t": 228.69,
+   "img": "STORY_TREE",
+   "motion": "pt0.65,0.5,1.15"
+  },
+  {
+   "t": 234.5,
+   "img": "BRIDE_MAMA",
+   "motion": "in"
+  },
+  {
+   "t": 240.57,
+   "img": "BRIDE_MAMA",
+   "motion": "panr"
   },
   {
    "t": 246.64,
    "img": "ANTARPAT",
-   "motion": "pt0.35,0.45,1.15"
+   "motion": "out"
   },
   {
    "t": 251.59,
    "img": "ANTARPAT",
-   "motion": "pt0.65,0.5,1.15"
+   "motion": "panl"
   },
   {
    "t": 256.55,
-   "img": "AKSHATA",
-   "motion": "in"
+   "img": "MANGALASHTAK",
+   "motion": "pt0.35,0.45,1.15"
   },
   {
    "t": 261.74,
-   "img": "AKSHATA",
-   "motion": "panr"
+   "img": "MANGALASHTAK",
+   "motion": "pt0.65,0.5,1.15"
   },
   {
    "t": 266.92,
-   "img": "AKSHATA",
-   "motion": "out"
-  },
-  {
-   "t": 272.18,
-   "img": "AKSHATA",
-   "motion": "panl"
+   "img": "ANTARPAT_DROP",
+   "motion": "in",
+   "video": "ANTARPAT.mp4"
   },
   {
    "t": 277.43,
    "img": "AKSHATA",
-   "motion": "pt0.35,0.45,1.15"
+   "motion": "in"
   },
   {
    "t": 282.12,
    "img": "AKSHATA",
-   "motion": "pt0.65,0.5,1.15"
+   "motion": "panr"
   },
   {
    "t": 286.8,
    "img": "AKSHATA",
-   "motion": "in"
+   "motion": "out"
   },
   {
    "t": 291.49,
    "img": "KANYADAAN",
-   "motion": "panr"
+   "motion": "panl"
   },
   {
    "t": 296.53,
    "img": "KANYADAAN",
-   "motion": "out"
+   "motion": "pt0.35,0.45,1.15"
   },
   {
    "t": 301.58,
    "img": "KANYADAAN",
-   "motion": "panl"
+   "motion": "pt0.65,0.5,1.15"
   },
   {
    "t": 306.62,
    "img": "SAPTAPADI",
-   "motion": "pt0.35,0.45,1.15"
+   "motion": "in"
   },
   {
    "t": 312.01,
    "img": "SAPTAPADI",
-   "motion": "pt0.65,0.5,1.15"
+   "motion": "panr"
   },
   {
    "t": 317.41,
    "img": "KAANPILI",
-   "motion": "in"
+   "motion": "out"
   },
   {
    "t": 322.81,
    "img": "KAANPILI",
-   "motion": "panr"
+   "motion": "panl"
   },
   {
    "t": 328.2,
    "img": "KAANPILI",
-   "motion": "out"
+   "motion": "pt0.35,0.45,1.15"
   },
   {
    "t": 333.6,
    "img": "PANGAT",
-   "motion": "panl"
-  },
-  {
-   "t": 338.8,
-   "img": "PANGAT",
-   "motion": "pt0.35,0.45,1.15"
+   "motion": "in",
+   "video": "PANGAT.mp4"
   },
   {
    "t": 343.99,
-   "img": "PANGAT",
+   "img": "VARAN_BHAT",
    "motion": "pt0.65,0.5,1.15"
   },
   {
    "t": 349.82,
-   "img": "PANGAT",
+   "img": "VARAN_BHAT",
    "motion": "in"
   },
   {
@@ -714,12 +691,12 @@
   },
   {
    "t": 367.02,
-   "img": "BIDAI",
+   "img": "BIDAI_CART",
    "motion": "panl"
   },
   {
    "t": 371.64,
-   "img": "BIDAI",
+   "img": "BIDAI_CART",
    "motion": "pt0.35,0.45,1.15"
   },
   {
@@ -754,7 +731,7 @@
   },
   {
    "t": 409.23,
-   "img": "TRUTH",
+   "img": "DARK_MANDAP",
    "motion": "pt0.65,0.5,1.15"
   },
   {
@@ -774,12 +751,12 @@
   },
   {
    "t": 428.46,
-   "img": "TRUTH",
+   "img": "BRIDE_PRICE",
    "motion": "panl"
   },
   {
    "t": 434.46,
-   "img": "TRUTH",
+   "img": "BRIDE_PRICE",
    "motion": "pt0.35,0.45,1.15"
   },
   {
@@ -799,27 +776,27 @@
   },
   {
    "t": 458.96,
-   "img": "ENDING",
+   "img": "BLESSING",
    "motion": "out"
   },
   {
    "t": 465.18,
-   "img": "PANGAT",
+   "img": "ENDING",
    "motion": "panl"
   },
   {
    "t": 471.41,
-   "img": "ENDING",
+   "img": "BLESSING",
    "motion": "pt0.35,0.45,1.15"
   },
   {
    "t": 477.63,
-   "img": "AKSHATA",
+   "img": "NANI_STORY",
    "motion": "pt0.65,0.5,1.15"
   },
   {
    "t": 480.9,
-   "img": "KAANPILI",
+   "img": "NANI_STORY",
    "motion": "in"
   },
   {
@@ -848,6 +825,14 @@
    "motion": "pt0.65,0.5,1.15"
   }
  ],
+ "cta": {
+  "subscribe_t": 221.77,
+  "subscribe_dur": 11,
+  "end_t": 495.92,
+  "end_dur": 12.01,
+  "end_thumb": "episodes/old-india/ep01-village-1850/release/thumbnail.jpg",
+  "end_label": "पिछला एपिसोड देखिए"
+ },
  "thumbnail": [
   {
    "image": "ANTARPAT",

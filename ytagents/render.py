@@ -68,6 +68,23 @@ def render(episode, profile, audio_path, ass_path, out_path, force=False, chunk=
         durs.append(end - times[i])
         d = end - times[i] + (X if i + 1 < len(shots) else 0)
         n = int(round(d * fps))
+        if s.get("video"):
+            src = episode.path("clips", s["video"])
+            if not src.exists():
+                raise SystemExit(f"Missing motion clip {src.name} (shot {i}).")
+            key = f"V|{s['video']}|{n}|{src.stat().st_mtime_ns}|{fps}|{vignette}"
+            out = build / f"c{i:03d}.mp4"
+            new[str(i)] = key
+            if out.exists() and old.get(str(i)) == key and not force:
+                continue
+            L = duration(src)
+            k = max(1.0, min(1.35, (n / fps) / max(L, 0.1)))  # gently slow down short clips, then hold last frame
+            vf = (f"crop=iw*0.94:ih*0.94:0:0,scale=1920:1080,setsar=1,setpts={k:.4f}*PTS,fps={fps},"
+                  f"tpad=stop_mode=clone:stop_duration=30," + ("vignette=PI/5," if vignette else "") + "format=yuv420p")
+            run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-an", "-vf", vf, "-frames:v", str(n),
+                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", str(out)])
+            print(f"  clip {i+1}/{len(shots)} (motion)", flush=True)
+            continue
         img = episode.path("images", f"{s['img']}.png")
         if not img.exists():
             raise SystemExit(f"Missing image {img.name} (shot {i}). Run the images step first.")
