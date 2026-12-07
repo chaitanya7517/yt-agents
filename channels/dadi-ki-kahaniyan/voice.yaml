@@ -1,0 +1,7 @@
+# Same voice for every story of this channel (Sarvam Studio, Bulbul v4 Flash) - soft, warm, older female voice
+model: "bulbul:v3"
+speaker: TBD          # set after the first episode is approved
+language: hi-IN
+pace: 0.8             # slow, sleepy
+sample_rate: 24000
+pause: 0.9

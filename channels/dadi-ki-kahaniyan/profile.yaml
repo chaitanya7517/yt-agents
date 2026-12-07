@@ -1,0 +1,40 @@
+name: "दादी की कहानियाँ"          # working name - final name when the YouTube channel is created
+niche: "Calm Hindi bedtime stories told by a grandmother (dadi): gentle animal tales, kings and queens, village stories"
+language: hi
+audience: "Hindi-speaking families - parents who play a story for children at bedtime, and adults who fall asleep to calm stories"
+promise: "One soothing 10-12 minute story every night, in dadi's soft voice, that ends with you asleep"
+made_for_kids: false     # general audience (adults listen too); keep content child-safe anyway
+contains_synthetic_media: false
+
+video:
+  minutes: 11
+  fps: 25
+  crossfade: 1.2           # slower dissolves for sleep
+  vignette: true
+  crf: 23
+
+image_style: >-
+  Soft hand-painted watercolour storybook illustration, night-time palette (deep indigo and blue with warm
+  golden lamp light and soft moonlight), gentle paper texture, calm and cosy mood, rounded friendly shapes,
+  nothing scary, original characters, Indian setting, 16:9, no text. Match channels/dadi-ki-kahaniyan/style_refs/.
+use_style_anchor: true
+
+music:
+  enabled: false           # narration only for now; owner can switch on a very soft drone later
+  loudness: -16
+
+subtitles:
+  size: 52
+  accent: "&H0090D8FF"
+
+youtube:
+  channel_id: "UCtRwhxRritbF99oc-W0_f-w"   # दादी की कहानियाँ (@DadiKiKahaniyanSleep)
+  token_secret: YT_TOKEN_DADI
+  category_id: 24
+  handle: "@DadiKiKahaniyanSleep"
+
+default_tags: [hindi bedtime story, dadi ki kahaniyan, sone ki kahani, sleep story in hindi, dadi nani ki kahani, kids bedtime story hindi, calming hindi story]
+description_footer: |
+  🌙 रोज़ रात एक नई कहानी के लिए चैनल को सब्सक्राइब करें। शुभरात्रि।
+  #DadiKiKahaniyan #BedtimeStory #HindiKahani
+intro_chapter: "शुरुआत"
