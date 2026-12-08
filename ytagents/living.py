@@ -19,7 +19,8 @@ import subprocess
 import cv2
 import numpy as np
 
-W, H, FPS = 1920, 1080, 24
+W0, H0, FPS = 1920, 1080, 24
+W, H = W0, H0
 
 
 def trim_paper(img: np.ndarray) -> np.ndarray:
@@ -102,9 +103,10 @@ def render(image: str, out: str, seconds: float, depth: str | None = None, seed:
            push: float = 0.07, drift: tuple[float, float] = (-0.02, -0.01), parallax: float = 0.018,
            fireflies: int = 26, water_amp: float = 2.2, sway_amp: float = 3.0, crf: int = 18,
            preset: str = "medium", fade: float = 0.0, fps: int = FPS, frames: int | None = None,
-           vignette: bool = False, energy: float = 0.0, embers: int = 0) -> None:
+           vignette: bool = False, energy: float = 0.0, embers: int = 0, size: tuple[int, int] | None = None) -> None:
     """energy > 0 = fast documentary mode: the shot is cut into ~4 s segments (wide -> details), each with a quicker
     push/pan and a small punch-in "kick" at the cut. embers = sparks rising from fires/lamps."""
+    W, H = size or (W0, H0)   # size=(1080, 1920) for vertical Shorts/Reels
     rng = np.random.default_rng(seed)
     src = trim_paper(cv2.imread(image))
     # fit the picture to 16:9 with ~12% headroom for the camera move
