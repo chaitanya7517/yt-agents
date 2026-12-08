@@ -3,6 +3,8 @@
 This repo produces and publishes YouTube videos for several channels with a team of agents.
 Owner: Chaitanya (QA/SDET engineer). Helper: Sakshi (new to laptops; talk to her in simple Hindi/Marathi).
 
+- New chat? Read `docs/HANDOFF.md` first (channels, state, token rules).
+
 ## How work is organised
 - `channels/<slug>/` - one folder per channel: profile.yaml, style.md, voice.yaml, references.md, learnings.md, analytics/.
 - `episodes/<channel>/<episode>/episode.json` - single source of truth for one video (paragraphs with timings, chapters, overlays, images, shots, thumbnail, meta).

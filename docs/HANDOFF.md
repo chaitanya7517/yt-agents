@@ -1,0 +1,30 @@
+# Handoff - start of a new chat (read this first)
+
+Owner: Chaitanya. Talk in Hindi/Hinglish. Repo: github.com/chaitanya7517/yt-agents (public).
+Laptop: Windows, repo at `C:\Users\chaitanya nalawade\yt-agents`; owner runs commands (no shell for Claude there).
+Secrets only in the laptop `.env` - never ask for, print or commit tokens. Owner approves before every post.
+
+## The 3 channels (state on 9 Dec 2026)
+| Channel | Where | Format | Voice | Last post |
+|---|---|---|---|---|
+| untold-narak ("Untold Story of Narak" + IG @untold.narak) | YouTube Shorts + Instagram Reels | 45 s, 9:16, "भोला की यमलोक यात्रा" cartoon cast, word captions | Gemini Puck (slower) | S001 pind-sharir: youtube.com/shorts/0QCrAdGhPHA , instagram.com/reel/Dgsr2TEqEyi |
+| old-india "मिट्टी के किस्से" (@MittiKeKisseHindi) | YouTube | 5-6 min, FAST living paintings | Gemini Charon | Ep5 youtu.be/2cjzKoR2orM (poll comment: owner pins) |
+| dadi-ki-kahaniyan (@DadiKiKahaniyanSleep) | YouTube | 12 min bedtime, slow living paintings | Gemini (Dadi chat) | Ep1 youtu.be/gFW9IJsfXlM |
+Plan: Untold Narak 1 Short/day; Mitti 2/week; Dadi 1-2/week. Each channel: `channels/<ch>/style.md`, `voice.yaml`, `learnings.md`.
+
+## How a video is made
+- Images + voice: Gemini Pro web app in the owner's built-in browser -> `.claude/skills/gemini-web` (scripts + failure table).
+- Shorts: `python -m ytagents short <ch> <ep>` (short.json + audio/voice.wav + images/) -> `output/short.mp4`.
+  Owner: `approve ... --by Chaitanya`, then `publish-short <ch> <ep>` (YouTube + Instagram; IG link = repo `reels` branch).
+- Long videos: `make-episode` skill (living paintings, render.py).
+
+## Token rules (owner asked for these)
+- Cost = context size x number of model turns. Keep both small:
+  - one chat per task (new Short / new episode), read only the files needed;
+  - routine work in code (in-page loops, one command), the model only for judgment (script, facts, checking);
+  - come back only at the end or on a failure; poll rarely; no full folder listings; few screenshots.
+- Next improvement: one program for the whole Gemini step (send all prompts, wait, download, stage) that reports only at the end.
+
+## Open items
+- Untold Narak S002 ("भोला की यमलोक यात्रा" भाग 2): owner picks from 2-3 Garuda Purana topics.
+- Later: move publish to GitHub Actions (phone button); maybe Gemini API for voice (~Rs 1/Short).
