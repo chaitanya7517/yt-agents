@@ -36,7 +36,9 @@ class YouTube:
         r = requests.post("https://oauth2.googleapis.com/token", data={
             "client_id": self.cid, "client_secret": self.csecret,
             "refresh_token": self.refresh, "grant_type": "refresh_token"}, timeout=60)
-        r.raise_for_status()
+        if r.status_code >= 400:
+            raise SystemExit(f"YouTube sign-in failed {r.status_code}: {r.text[:300]}\n"
+                             "Fix: python -m ytagents connect <channel> --force  (pick the right Google account + channel)")
         j = r.json()
         self._tok, self._exp = j["access_token"], time.time() + j.get("expires_in", 3600)
         return self._tok
