@@ -24,3 +24,5 @@ The Analytics agent adds a dated section here after each review.
   some prompts get refused (a watchman 'tapping a lathi') -> reword neutrally ("bamboo staff").
 - Never use a generated map of India (borders may be wrong) - use a symbolic landscape instead.
 - Thumbnail: a big human face + fire/light on the left with the collage tiles works best; check the face is not under the title.
+
+- Ep5 live (8 Dec 2026): https://youtu.be/2cjzKoR2orM  (Ep4 deleted by owner)

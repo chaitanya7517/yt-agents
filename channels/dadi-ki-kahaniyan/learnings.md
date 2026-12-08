@@ -13,3 +13,5 @@
 - NEVER animate material/node values per frame (emission strength etc.): every frame rebuilds shaders -> 40+ s/frame. Animate obj.color and read it with Object Info in one shared material.
 - Denoisers (OIDN/OptiX) stalled or crashed on Colab T4 -> keep denoise off, use ~96 samples + clamp.
 - Keep render.use_persistent_data = True. Don't `pkill -f blender` inside a `!` line (it kills its own shell).
+
+- Ep1 live (8 Dec 2026): https://youtu.be/gFW9IJsfXlM
