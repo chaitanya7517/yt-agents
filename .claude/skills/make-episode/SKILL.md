@@ -11,7 +11,7 @@ Episode slug: `epNN-short-english-words` (look at `episodes/<channel>/` for the 
 | 0 | — | `python -m ytagents series <ch> --count-votes` → last episode, its poll winner = usually this episode's topic |
 | 1 | research | `python -m ytagents research <ch> <ep> --topic "..."` |
 | 2 | script | `python -m ytagents script <ch> <ep>` -> **owner approves titles + first paragraphs** |
-| 3 | image | `python -m ytagents images <ch> <ep>` then look at every image |
+| 3 | image | Gemini web app: follow `.claude/skills/gemini-web` (or `python -m ytagents images <ch> <ep>`), then look at every image |
 | 4 | voice | `python -m ytagents voice <ch> <ep>` then `align` |
 | 5 | editor | `music`, `subs`, `render` |
 | 6 | thumbnail | `thumbnail`, `meta` |
