@@ -73,6 +73,21 @@ def mat_basic(name, color, rough=0.7, emit=None, emit_strength=0.0, alpha=1.0):
     return m
 
 
+def mat_flicker(name, color, peak):
+    """Shared emissive material; brightness comes from each object's colour (red channel),
+    so we animate obj.color instead of the material -> no shader rebuild every frame (fast on GPU)."""
+    m = bpy.data.materials.new(name); m.use_nodes = True
+    nt = m.node_tree; nt.nodes.clear()
+    oi = nt.nodes.new("ShaderNodeObjectInfo")
+    sep = nt.nodes.new("ShaderNodeSeparateColor")
+    mul = nt.nodes.new("ShaderNodeMath"); mul.operation = "MULTIPLY"; mul.inputs[1].default_value = peak
+    em = nt.nodes.new("ShaderNodeEmission"); em.inputs[0].default_value = (*color, 1)
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    nt.links.new(oi.outputs["Color"], sep.inputs[0]); nt.links.new(sep.outputs[0], mul.inputs[0])
+    nt.links.new(mul.outputs[0], em.inputs[1]); nt.links.new(em.outputs[0], out.inputs[0])
+    return m
+
+
 def mat_shell():
     """Green-brown shell with darker hexagon-ish plates (Voronoi edges)."""
     m = bpy.data.materials.new("Shell"); m.use_nodes = True
@@ -246,36 +261,33 @@ for b in blinks:
         eyes.scale = (1, 1, sz); eyes.keyframe_insert("scale", frame=f0 + df)
 
 # ---------------- drifting fireflies over the lake ----------------
-SPARK = mat_basic("Spark", (1.0, 0.9, 0.4), 0.5, emit=(1.0, 0.82, 0.3), emit_strength=40)
+FLY = mat_flicker("Fly", (1.0, 0.70, 0.15), 10.5)
 for i in range(24):
     u, v = random.uniform(0.18, 0.86), random.uniform(0.45, 0.78)
     depth = random.uniform(-7.5, -0.6)
     base = on_backdrop(u, v, depth)
     r = 0.018
-    o = sphere(f"Fly{i}", base, (r, r, r), SPARK, seg=8)
-    ph = random.uniform(0, 100)
-    m = mat_basic(f"FlyM{i}", (1.0, 0.8, 0.3), 0.5, emit=(1.0, 0.70, 0.15), emit_strength=6)
-    o.data.materials[0] = m
-    pin = m.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
+    o = sphere(f"Fly{i}", base, (r, r, r), FLY, seg=8)
+    ph = random.uniform(0, 100); sp = random.uniform(0.6, 1.4)
     for f in range(1, FRAMES + 1, 4):
         t = f / FPS
         o.location = base + Vector((0.5 * noise.noise(Vector((t * 0.15, ph, 0))),
                                     0.3 * noise.noise(Vector((ph, t * 0.15, 1))),
                                     0.35 * noise.noise(Vector((2, ph, t * 0.15)))))
         o.keyframe_insert("location", frame=f)
-        pin.default_value = 1.5 + 9 * max(0.0, math.sin(t * random.uniform(0.6, 1.4) + ph)) ** 3
-        pin.keyframe_insert("default_value", frame=f)
+        b = (1.5 + 9 * max(0.0, math.sin(t * sp + ph)) ** 3) / 10.5
+        o.color = (b, b, b, 1); o.keyframe_insert("color", frame=f)
 
 # ---------------- moon sparkles on the water ----------------
+GLM = mat_flicker("Glint", (0.9, 0.95, 1.0), 2.2)
 for i in range(36):
     u = random.gauss(0.515, 0.03); v = random.uniform(0.60, 0.74)
     p = on_backdrop(u, v, -0.05)
-    o = sphere(f"Glint{i}", p, (0.03, 0.004, 0.006), mat_basic(f"GM{i}", (1, 1, 1), 0.2, emit=(0.9, 0.95, 1.0), emit_strength=0), seg=8)
-    pin = o.data.materials[0].node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
+    o = sphere(f"Glint{i}", p, (0.03, 0.004, 0.006), GLM, seg=8)
     ph = random.uniform(0, 50); sp = random.uniform(1.2, 2.6)
     for f in range(1, FRAMES + 1, 3):
-        pin.default_value = 2.2 * max(0.0, math.sin(f / FPS * sp + ph)) ** 6
-        pin.keyframe_insert("default_value", frame=f)
+        b = max(0.0, math.sin(f / FPS * sp + ph)) ** 6
+        o.color = (b, b, b, 1); o.keyframe_insert("color", frame=f)
 
 # ---------------- render settings ----------------
 if ENGINE == "EEVEE":
@@ -288,6 +300,7 @@ else:
     sc.render.engine = "CYCLES"
     sc.cycles.samples = SAMPLES
     sc.cycles.use_denoising = True
+    sc.render.use_persistent_data = True   # keep BVH/kernels between frames
     try:
         prefs = bpy.context.preferences.addons["cycles"].preferences
         for kind in ("OPTIX", "CUDA"):
