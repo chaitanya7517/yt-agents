@@ -19,13 +19,13 @@ BG = arg("--bg", "backdrop.jpg")
 OUT = arg("--out", "frames")
 RES = [int(x) for x in arg("--res", "1920x1080").split("x")]
 FRAMES = int(arg("--frames", "726"))
-SAMPLES = int(arg("--samples", "48"))
+SAMPLES = int(arg("--samples", "96"))
 ENGINE = arg("--engine", "CYCLES").upper()
 START = int(arg("--start", "1"))
 END = int(arg("--end", str(FRAMES)))
 GLARE = arg("--glare", "1") == "1"
 DEVICE = arg("--device", "OPTIX,CUDA").upper().split(",")
-DENOISE = arg("--denoise", "1") == "1"
+DENOISE = arg("--denoise", "0") == "1"   # denoisers crash/stall on Colab T4; 96 samples instead
 import time
 FPS = 24
 random.seed(7)
@@ -84,9 +84,12 @@ def mat_flicker(name, color, peak):
     sep = nt.nodes.new("ShaderNodeSeparateColor")
     mul = nt.nodes.new("ShaderNodeMath"); mul.operation = "MULTIPLY"; mul.inputs[1].default_value = peak
     em = nt.nodes.new("ShaderNodeEmission"); em.inputs[0].default_value = (*color, 1)
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent"); add = nt.nodes.new("ShaderNodeAddShader")
     out = nt.nodes.new("ShaderNodeOutputMaterial")
     nt.links.new(oi.outputs["Color"], sep.inputs[0]); nt.links.new(sep.outputs[0], mul.inputs[0])
-    nt.links.new(mul.outputs[0], em.inputs[1]); nt.links.new(em.outputs[0], out.inputs[0])
+    nt.links.new(mul.outputs[0], em.inputs[1])
+    nt.links.new(tr.outputs[0], add.inputs[0]); nt.links.new(em.outputs[0], add.inputs[1])
+    nt.links.new(add.outputs[0], out.inputs[0])   # dark = invisible, bright = glow
     return m
 
 
@@ -303,6 +306,7 @@ else:
     sc.cycles.samples = SAMPLES
     sc.cycles.use_denoising = DENOISE
     sc.render.use_persistent_data = True   # keep BVH/kernels between frames
+    sc.cycles.sample_clamp_indirect = 1.0; sc.cycles.max_bounces = 4
     try:
         prefs = bpy.context.preferences.addons["cycles"].preferences
         for kind in [d for d in DEVICE if d != "CPU"]:
