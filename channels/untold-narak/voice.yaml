@@ -1,0 +1,8 @@
+# Same voice for every Short/Reel of this channel.
+# Owner choice (2026-12-08): Gemini voice "Iapetus" (sample Audio F) - buzurg pandit/baba kathavachak (60-65),
+# sahaj, baatcheet jaisi, naram, halka rahasya; NO drama, NO announcer style. Normal pace, ~28-32 s per Short.
+engine: gemini-app (Task chat, Pro account /u/1/)
+chat: https://gemini.google.com/u/1/app/cf7814a3e2fe4eb6   # keep using THIS chat so the voice stays the same
+prompt: 'Bilkul ISI "Audio F" (Iapetus) wali awaaz, raftaar aur andaz mein ye script ka audio file banao. Shabd bilkul wahi, kuch add/skip mat karo.'
+speaker: gemini-Iapetus
+language: hi-IN
