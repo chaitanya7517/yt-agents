@@ -25,6 +25,7 @@ START = int(arg("--start", "1"))
 END = int(arg("--end", str(FRAMES)))
 GLARE = arg("--glare", "1") == "1"
 DEVICE = arg("--device", "OPTIX,CUDA").upper().split(",")
+LAYER = arg("--layer", "all")   # all | chars (characters only, transparent, cropped box)
 DENOISE = arg("--denoise", "0") == "1"   # denoisers crash/stall on Colab T4; 96 samples instead
 import time
 FPS = 24
@@ -362,10 +363,19 @@ except Exception as e:
     print("glare skipped:", e)
 
 sc.render.image_settings.file_format = "JPEG"; sc.render.image_settings.quality = 93
+if LAYER == "chars":
+    for o in bpy.data.objects:
+        if o.name.startswith(("Backdrop", "Fly", "Glint")):
+            o.hide_render = True
+    sc.render.film_transparent = True
+    sc.render.image_settings.file_format = "PNG"; sc.render.image_settings.color_mode = "RGBA"
+    sc.render.use_border = True; sc.render.use_crop_to_border = False
+    sc.render.border_min_x, sc.render.border_max_x = 0.05, 0.62   # box around Tinku + Chamku path
+    sc.render.border_min_y, sc.render.border_max_y = 0.0, 0.55
 os.makedirs(OUT, exist_ok=True)
 print(f"scene built in {__import__('time').time() - T_BUILD:.1f}s", flush=True)
 for f in range(START, END + 1):
-    path = os.path.join(OUT, f"f{f:05d}.jpg")
+    path = os.path.join(OUT, f"f{f:05d}." + ("png" if LAYER == "chars" else "jpg"))
     if os.path.exists(path) and os.path.getsize(path) > 0:
         continue
     sc.frame_set(f)
