@@ -160,19 +160,26 @@ def publish(channel, ep, video=None, only=None, yes=False):
         (rel / "published.json").write_text(json.dumps(done, indent=2, ensure_ascii=False), encoding="utf-8")
     if only in (None, "insta") and "instagram" not in done:
         from .instagram import publish_reel
-        tag = f"{channel}-{ep}"
+        # public link for Instagram: the file on the repo's "reels" branch (pushed by Claude), else a gh release
+        import urllib.request
         repo = "chaitanya7517/yt-agents"
-        name = f"{ep}.mp4"
-        tmp = video.parent / name
-        if tmp != video:
-            import shutil; shutil.copyfile(video, tmp)
-        r = subprocess.run(["gh", "release", "view", tag, "-R", repo], capture_output=True)
-        if r.returncode != 0:
-            subprocess.run(["gh", "release", "create", tag, "-R", repo, "--title", tag, "--notes",
-                            "Public file for Instagram Reel upload", str(tmp)], check=True)
-        else:
-            subprocess.run(["gh", "release", "upload", tag, str(tmp), "--clobber", "-R", repo], check=True)
-        url = f"https://github.com/{repo}/releases/download/{tag}/{name}"
+        url = f"https://raw.githubusercontent.com/{repo}/reels/{channel}/{ep}.mp4"
+        try:
+            urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=30)
+        except Exception:
+            import shutil
+            if not shutil.which("gh"):
+                raise SystemExit("No public video link yet. Ask Claude to put the file on the 'reels' branch.")
+            tag, name = f"{channel}-{ep}", f"{ep}.mp4"
+            tmp = video.parent / name
+            if tmp != video:
+                shutil.copyfile(video, tmp)
+            if subprocess.run(["gh", "release", "view", tag, "-R", repo], capture_output=True).returncode != 0:
+                subprocess.run(["gh", "release", "create", tag, "-R", repo, "--title", tag, "--notes",
+                                "Public file for Instagram Reel upload", str(tmp)], check=True)
+            else:
+                subprocess.run(["gh", "release", "upload", tag, str(tmp), "--clobber", "-R", repo], check=True)
+            url = f"https://github.com/{repo}/releases/download/{tag}/{name}"
         print(f"  public video link: {url}")
         res = publish_reel(channel, url, m.get("insta_caption") or m["title"])
         done["instagram"] = {"media_id": res[0], "url": res[1]}
