@@ -23,6 +23,8 @@ SAMPLES = int(arg("--samples", "48"))
 ENGINE = arg("--engine", "CYCLES").upper()
 START = int(arg("--start", "1"))
 END = int(arg("--end", str(FRAMES)))
+GLARE = arg("--glare", "1") == "1"
+import time
 FPS = 24
 random.seed(7)
 
@@ -31,6 +33,7 @@ bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
 sc.render.fps = FPS
 sc.frame_start, sc.frame_end = 1, FRAMES
+T_BUILD = __import__("time").time()
 sc.render.resolution_x, sc.render.resolution_y = RES
 sc.render.resolution_percentage = 100
 try:
@@ -307,6 +310,8 @@ for m in bpy.data.materials:            # alpha for wings/shadow
 
 # bloom-like glow via compositor Glare (Blender 4.x and 5.x APIs)
 try:
+    if not GLARE:
+        raise RuntimeError("glare off")
     if hasattr(sc, "compositing_node_group"):
         tree = bpy.data.node_groups.new("Comp", "CompositorNodeTree"); sc.compositing_node_group = tree
         rl = tree.nodes.new("CompositorNodeRLayers")
@@ -333,12 +338,14 @@ except Exception as e:
 
 sc.render.image_settings.file_format = "JPEG"; sc.render.image_settings.quality = 93
 os.makedirs(OUT, exist_ok=True)
+print(f"scene built in {__import__('time').time() - T_BUILD:.1f}s", flush=True)
 for f in range(START, END + 1):
     path = os.path.join(OUT, f"f{f:05d}.jpg")
     if os.path.exists(path) and os.path.getsize(path) > 0:
         continue
     sc.frame_set(f)
     sc.render.filepath = path
+    t0 = time.time()
     bpy.ops.render.render(write_still=True)
-    print(f"frame {f}/{END}", flush=True)
+    print(f"frame {f}/{END} {time.time() - t0:.1f}s", flush=True)
 print("DONE")
