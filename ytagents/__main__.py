@@ -90,6 +90,8 @@ def main(argv=None):
     s.add_argument("channel")
     s = sub.add_parser("short", help="build a vertical 9:16 Short/Reel from short.json + voice + images")
     s.add_argument("channel"); s.add_argument("episode"); s.add_argument("--redo", action="store_true")
+    s = sub.add_parser("publish-short", help="post an APPROVED Short to YouTube + Instagram Reel")
+    s.add_argument("channel"); s.add_argument("episode"); s.add_argument("--video"); s.add_argument("--only", choices=["youtube", "insta"])
     s = sub.add_parser("insta-stats", help="recent Instagram posts with views/likes/comments/saves/shares")
     s.add_argument("channel")
     s = ep_cmd("publish-insta", "publish the episode's video as an Instagram Reel (needs a public video URL)")
@@ -119,6 +121,10 @@ def main(argv=None):
     if a.cmd == "insta-connect":
         from .instagram import connect as ig_connect
         ig_connect(a.channel)
+        return
+    if a.cmd == "publish-short":
+        from .shorts import publish as publish_short
+        publish_short(a.channel, a.episode, video=a.video, only=a.only)
         return
     if a.cmd == "short":
         from .shorts import build as build_short

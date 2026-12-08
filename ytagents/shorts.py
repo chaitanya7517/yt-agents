@@ -130,3 +130,49 @@ def build(channel, ep, energy=1.3, embers=24, redo=False):
                     "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-r", str(FPS),
                     "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(outdir / "short.mp4")], check=True)
     print(f"OK {outdir / 'short.mp4'} ({dur:.1f}s)")
+
+
+def publish(channel, ep, video=None, only=None):
+    """Upload an APPROVED Short to YouTube and as a Reel to Instagram (needs `gh` logged in for the public link)."""
+    import datetime as dt
+    e = ROOT / "episodes" / channel / ep
+    rel = e / "release"
+    if not (rel / "APPROVED").exists():
+        raise SystemExit("Not approved yet. Watch it, then run: python -m ytagents approve <channel> <episode> --by <name>")
+    m = json.loads((rel / "meta.json").read_text(encoding="utf-8"))
+    video = Path(video) if video else e / "output" / "short.mp4"
+    if not video.exists():
+        raise SystemExit(f"Video not found: {video}")
+    print(f"Channel: {channel}\nTitle:   {m['title']}\nPrivacy: {m.get('privacy')}\nVideo:   {video}")
+    if input("Post this to YouTube + Instagram? [y/N] ").strip().lower() != "y":
+        raise SystemExit("Cancelled.")
+    done = json.loads((rel / "published.json").read_text()) if (rel / "published.json").exists() else {}
+    if only in (None, "youtube") and "youtube" not in done:
+        from .youtube import YouTube
+        from .config import profile
+        yt = YouTube(profile(channel))
+        vid = yt.upload(video, m)
+        done["youtube"] = {"video_id": vid, "url": f"https://youtube.com/shorts/{vid}", "status": yt.privacy(vid),
+                           "at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}
+        print(f"  YouTube: {done['youtube']['url']}")
+        (rel / "published.json").write_text(json.dumps(done, indent=2, ensure_ascii=False), encoding="utf-8")
+    if only in (None, "insta") and "instagram" not in done:
+        from .instagram import publish_reel
+        tag = f"{channel}-{ep}"
+        repo = "chaitanya7517/yt-agents"
+        name = f"{ep}.mp4"
+        tmp = video.parent / name
+        if tmp != video:
+            import shutil; shutil.copyfile(video, tmp)
+        r = subprocess.run(["gh", "release", "view", tag, "-R", repo], capture_output=True)
+        if r.returncode != 0:
+            subprocess.run(["gh", "release", "create", tag, "-R", repo, "--title", tag, "--notes",
+                            "Public file for Instagram Reel upload", str(tmp)], check=True)
+        else:
+            subprocess.run(["gh", "release", "upload", tag, str(tmp), "--clobber", "-R", repo], check=True)
+        url = f"https://github.com/{repo}/releases/download/{tag}/{name}"
+        print(f"  public video link: {url}")
+        res = publish_reel(channel, url, m.get("insta_caption") or m["title"])
+        done["instagram"] = {"media_id": res[0], "url": res[1]}
+        (rel / "published.json").write_text(json.dumps(done, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(json.dumps(done, indent=2, ensure_ascii=False))
