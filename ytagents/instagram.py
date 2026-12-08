@@ -66,13 +66,30 @@ def _token(channel):
     return tok
 
 
+def _clipboard():
+    import subprocess
+    import sys
+    try:
+        if sys.platform.startswith("win"):
+            out = subprocess.run(["powershell", "-NoProfile", "-Command", "Get-Clipboard"], capture_output=True, text=True).stdout
+        else:
+            out = subprocess.run(["pbpaste"], capture_output=True, text=True).stdout
+    except Exception:
+        return ""
+    return "".join(ch for ch in out.strip() if ch.isalnum() or ch in "-_.")
+
+
 def connect(channel):
     from .connect import set_env
     p = profile(channel)
     name = p.get("instagram", {}).get("token_secret") or "IG_TOKEN_" + channel.upper().replace("-", "_")
-    tok = getpass.getpass("Paste the Instagram access token (hidden, press Enter): ").strip()
-    if not tok:
-        raise SystemExit("No token given.")
+    print("Copy the token first (Ctrl+C). Then just press Enter here - it is read from the clipboard.")
+    tok = getpass.getpass("(or paste it with right-click, then Enter): ").strip()
+    tok = "".join(ch for ch in tok if ch.isalnum() or ch in "-_.")   # drop ^V and other invisible chars
+    if len(tok) < 40:
+        tok = _clipboard()
+    if len(tok) < 40:
+        raise SystemExit("No token found. Copy the token (Ctrl+C), run this again and just press Enter.")
     me = _me(tok)
     if not tok.startswith("EAA"):   # refresh = longer life for Instagram-Login tokens (ignore if not allowed)
         try:
