@@ -1,3 +1,4 @@
+import os
 """Editor tool: turns still images + shot list + audio + subtitles into the final MP4.
 
 Each shot = one image with slow camera motion (Ken Burns). Shots are rendered one by one,
@@ -87,6 +88,9 @@ def render(episode, profile, audio_path, ass_path, out_path, force=False, chunk=
             continue
         img = episode.path("images", f"{s['img']}.png")
         if not img.exists():
+            if os.environ.get("YTA_PARTIAL"):        # pre-render the clips we can while images are still coming
+                print(f"  skip shot {i} (no {img.name} yet)", flush=True)
+                continue
             raise SystemExit(f"Missing image {img.name} (shot {i}). Run the images step first.")
         if s.get("living", vid.get("style") == "living"):
             # "living painting": depth parallax, water ripples, fireflies, twinkling stars, swaying grass
@@ -115,7 +119,9 @@ def render(episode, profile, audio_path, ass_path, out_path, force=False, chunk=
         run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", str(img), "-vf", vf, "-frames:v", str(n),
              "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", str(out)])
         print(f"  clip {i+1}/{len(shots)}", flush=True)
-    stamp_file.write_text(json.dumps(new))
+    stamp_file.write_text(json.dumps({**old, **new}))
+    if os.environ.get("YTA_PARTIAL"):
+        raise SystemExit("partial clip pass done")
 
     # join in groups
     groups = []
