@@ -24,6 +24,8 @@ ENGINE = arg("--engine", "CYCLES").upper()
 START = int(arg("--start", "1"))
 END = int(arg("--end", str(FRAMES)))
 GLARE = arg("--glare", "1") == "1"
+DEVICE = arg("--device", "OPTIX,CUDA").upper().split(",")
+DENOISE = arg("--denoise", "1") == "1"
 import time
 FPS = 24
 random.seed(7)
@@ -299,11 +301,11 @@ if ENGINE == "EEVEE":
 else:
     sc.render.engine = "CYCLES"
     sc.cycles.samples = SAMPLES
-    sc.cycles.use_denoising = True
+    sc.cycles.use_denoising = DENOISE
     sc.render.use_persistent_data = True   # keep BVH/kernels between frames
     try:
         prefs = bpy.context.preferences.addons["cycles"].preferences
-        for kind in ("OPTIX", "CUDA"):
+        for kind in [d for d in DEVICE if d != "CPU"]:
             try:
                 prefs.compute_device_type = kind; prefs.get_devices()
                 gpus = [d for d in prefs.devices if d.type == kind]
