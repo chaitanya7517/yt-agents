@@ -1,6 +1,7 @@
-# Same voice for every story of this channel (Sarvam Studio, Bulbul v4 Flash) - soft, warm, older female voice
+# Same voice for every story: Gemini app, Task mode chat (Pro account /u/1/), chat https://gemini.google.com/u/1/app/0aea2c819ce4b1f2 .
+# Keep using THAT chat so the voice stays the same. Prompt: "isi dadi ki awaaz, isi raftaar aur andaz mein PART n ka audio file banao", ~2000 chars per part -> ~4 min WAV 24kHz.
 model: "bulbul:v3"
-speaker: TBD          # set after the first episode is approved
+speaker: gemini-task-chat-dadi   # owner approved the sample on 2026-12-08
 language: hi-IN
 pace: 0.8             # slow, sleepy
 sample_rate: 24000

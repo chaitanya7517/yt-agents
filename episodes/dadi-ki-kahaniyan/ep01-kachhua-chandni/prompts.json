@@ -1,39 +1,150 @@
 [
-["P00_DADI_START","Dadi sits by the bed of the sleeping child, pulling the quilt up gently, smiling; moonlit window; lamp glow."],
-["P01_TITLE","A wide magical view of a calm lake at night under a big full moon, silver moonlight on the water, a small turtle silhouette on a round stone at the shore."],
-["P02_LAKE","A lush green forest around a round lake at night, moonlight spreading on the water like a silver sheet, fireflies far away."],
-["P03_TINKU","Close view: TINKU, a tiny cute turtle with a green-and-brown patterned shell and small bright shiny eyes, sitting beside a big round stone at the lake shore at dusk."],
-["P04_TINKU_DAY","Three small panels feel in one image: Tinku the little turtle basking on a warm stone in morning sun, swimming slowly in cool water, and lying on soft grass watching a colourful sunset sky."],
-["P05_SAD","Tinku the little turtle looking a little sad, watching a rabbit running fast, a deer leaping and a sparrow flying high in a soft evening forest."],
-["P06_OWL_NEWS","A wise old owl (Ulloo Dada) with round spectacles-like eyes on a tree branch talking to gathered forest animals - rabbit, deer, birds, little turtle - at evening; a huge full moon rising."],
-["P07_ANIMALS","Happy forest animals - a rabbit, a deer and a sparrow - excitedly talking about going to the hill across the lake, the turtle listening at the side."],
-["P08_FAR_HILL","Tinku the little turtle looking across the long lake at a far-away small hill on the other side, the path around the lake looks very long."],
-["P09_DUSK","The sky turning pink, orange and deep blue over the lake; silhouettes of animals walking towards the far hill; Tinku sitting quietly alone by his round stone."],
-["P10_CHAMKU","A tiny glowing firefly named CHAMKU with a warm yellow light flying out of the bushes towards Tinku the little turtle, friendly smile."],
-["P11_TALK","Close view of Tinku the little turtle talking sadly to Chamku the glowing firefly hovering near his face, soft night light."],
-["P12_SMILE","Chamku the firefly glowing brighter and smiling, encouraging Tinku the little turtle, soft golden light around them."],
-["P13_START","Tinku the little turtle taking his first slow step along the moonlit lake shore with Chamku the firefly lighting the way ahead."],
-["P14_PATH","A calm path along the lake at night: dew drops shining like pearls on the grass, crickets on leaves, gentle breeze in the trees, the turtle and firefly walking small in the scene."],
-["P15_MINI","A small sad green frog named MINI sitting on a leaf near the water at night, Tinku the turtle and Chamku the firefly coming to her."],
-["P16_FOUND","Chamku the firefly lighting up a lotus leaf; under it a tiny baby frog sleeping peacefully; Tinku the turtle pointing happily, Mini the frog relieved."],
-["P17_THINK","Tinku the little turtle smiling thoughtfully, walking on, the two frogs waving goodbye in the background."],
-["P18_FLOWERS","Night-blooming white flowers (raat ki rani) along the path with soft glowing petals, Tinku the turtle taking a slow deep breath with closed eyes, peaceful."],
-["P19_HERON","An old tired white heron standing on one leg near the water at night, a small thorn stuck in its wing, looking sad; Tinku and Chamku approaching."],
-["P20_THORN","Tinku the little turtle very gently pulling the thorn out of the heron's wing, Chamku lighting the spot, the heron calm and trusting."],
-["P21_WORRY","Tinku the little turtle looking up at the high moon, a little worried, the far hill still far away, Chamku beside him."],
-["P22_OWL_COMES","The wise old owl flying down from a tree branch to land in front of Tinku the turtle, kind face, moonlight."],
-["P23_QUIET_CORNER","The old owl showing Tinku a quiet sheltered corner of the lake where the water is perfectly still and glassy, reeds and lotus leaves around."],
-["P24_MOON_LAKE","The magical moment: the perfectly still lake reflecting the huge full moon like it came down to bathe in the water; Tinku the turtle watching in wonder from the shore."],
-["P25_FIREFLIES","Hundreds of fireflies rising from the bushes and dancing slowly above the lake around the reflected moon, like stars on the water; Tinku and Chamku watching."],
-["P26_TEARS","Close view of Tinku the little turtle with happy shining eyes, moonlight and firefly glow on his face."],
-["P27_FRIENDS","All friends together on the shore watching the moon in the lake: Tinku the turtle, Chamku the firefly, Mini the frog and her little brother on a lotus leaf, the white heron on a stone, the old owl on a branch; calm and quiet."],
-["P28_LESSON","A gentle picture of a turtle and a rabbit sitting side by side under the moon, both smiling, showing that everyone has their own pace."],
-["P29_SUBSCRIBE","Dadi in her room at night, smiling warmly towards the viewer, the child asleep, oil lamp glowing."],
-["P30_MOON_UP","The moon rising higher, fireflies dimming, a deep peaceful calm settling over the lake and the forest."],
-["P31_SLEEP_FRIENDS","Mini and her little brother asleep curled up on a lotus leaf; the heron sleeping with its head tucked into its feathers; Chamku the firefly resting on a leaf with a very soft light."],
-["P32_TINKU_SLEEP","Tinku the little turtle asleep on soft grass by the still lake, head partly tucked into his shell, a soft smile, moonlight."],
-["P33_BREATHE","A very calm dreamy picture: the child sleeping peacefully under the quilt, soft moonlight, gentle stars floating outside the window."],
-["P34_STILL","The lake perfectly still under the smiling moon, a single lotus flower closed for the night; Dadi's room window glowing far away."],
-["P35_GOODNIGHT","Dadi bending to kiss the sleeping child's forehead, turning the oil lamp low; moon and stars in the window."],
-["P36_END","A last calm wide picture: the small village house at night with one softly glowing window, big moon above, everything asleep."]
+ [
+  "P00_DADI_START",
+  "Dadi sits by the bed of the sleeping child, pulling the quilt up gently, smiling; moonlit window; lamp glow."
+ ],
+ [
+  "P01_TITLE",
+  "A wide magical view of a calm lake at night under a big full moon, silver moonlight on the water, a small turtle silhouette on a round stone at the shore."
+ ],
+ [
+  "P02_LAKE",
+  "A lush green forest around a round lake at night, moonlight spreading on the water like a silver sheet, fireflies far away."
+ ],
+ [
+  "P03_TINKU",
+  "Close view: TINKU, a tiny cute turtle with a green-and-brown patterned shell and small bright shiny eyes, sitting beside a big round stone at the lake shore at dusk."
+ ],
+ [
+  "P04_TINKU_DAY",
+  "Three small panels feel in one image: Tinku the little turtle basking on a warm stone in morning sun, swimming slowly in cool water, and lying on soft grass watching a colourful sunset sky."
+ ],
+ [
+  "P05_SAD",
+  "Tinku the little turtle looking a little sad, watching a rabbit running fast, a deer leaping and a sparrow flying high in a soft evening forest."
+ ],
+ [
+  "P06_OWL_NEWS",
+  "A wise old owl (Ulloo Dada) with round spectacles-like eyes on a tree branch talking to gathered forest animals - rabbit, deer, birds, little turtle - at evening; a huge full moon rising."
+ ],
+ [
+  "P07_ANIMALS",
+  "Happy forest animals - a rabbit, a deer and a sparrow - excitedly talking about going to the hill across the lake, the turtle listening at the side."
+ ],
+ [
+  "P08_FAR_HILL",
+  "Tinku the little turtle looking across the long lake at a far-away small hill on the other side, the path around the lake looks very long."
+ ],
+ [
+  "P09_DUSK",
+  "The sky turning pink, orange and deep blue over the lake; silhouettes of animals walking towards the far hill; Tinku sitting quietly alone by his round stone."
+ ],
+ [
+  "P10_CHAMKU",
+  "A tiny glowing firefly named CHAMKU with a warm yellow light flying out of the bushes towards Tinku the little turtle, friendly smile."
+ ],
+ [
+  "P11_TALK",
+  "Close view of Tinku the little turtle talking sadly to Chamku the glowing firefly hovering near his face, soft night light."
+ ],
+ [
+  "P12_SMILE",
+  "Chamku the firefly glowing brighter and smiling, encouraging Tinku the little turtle, soft golden light around them."
+ ],
+ [
+  "P13_START",
+  "Tinku the little turtle taking his first slow step along the moonlit lake shore with Chamku the firefly lighting the way ahead."
+ ],
+ [
+  "P14_PATH",
+  "A calm path along the lake at night: dew drops shining like pearls on the grass, crickets on leaves, gentle breeze in the trees, the turtle and firefly walking small in the scene."
+ ],
+ [
+  "P15_MINI",
+  "A small sad green frog named MINI sitting on a leaf near the water at night, Tinku the turtle and Chamku the firefly coming to her."
+ ],
+ [
+  "P16_FOUND",
+  "Chamku the firefly lighting up a lotus leaf; under it a tiny baby frog sleeping peacefully; Tinku the turtle pointing happily, Mini the frog relieved."
+ ],
+ [
+  "P17_THINK",
+  "Tinku the little turtle smiling thoughtfully, walking on, the two frogs waving goodbye in the background."
+ ],
+ [
+  "P18_FLOWERS",
+  "Night-blooming white flowers (raat ki rani) along the path with soft glowing petals, Tinku the turtle taking a slow deep breath with closed eyes, peaceful."
+ ],
+ [
+  "P19_HERON",
+  "An old tired white heron standing on one leg near the water at night, a small thorn stuck in its wing, looking sad; Tinku and Chamku approaching."
+ ],
+ [
+  "P20_THORN",
+  "Tinku the little turtle very gently pulling the thorn out of the heron's wing, Chamku lighting the spot, the heron calm and trusting."
+ ],
+ [
+  "P21_WORRY",
+  "Tinku the little turtle looking up at the high moon, a little worried, the far hill still far away, Chamku beside him."
+ ],
+ [
+  "P22_OWL_COMES",
+  "The wise old owl flying down from a tree branch to land in front of Tinku the turtle, kind face, moonlight."
+ ],
+ [
+  "P23_QUIET_CORNER",
+  "The old owl showing Tinku a quiet sheltered corner of the lake where the water is perfectly still and glassy, reeds and lotus leaves around."
+ ],
+ [
+  "P24_MOON_LAKE",
+  "The magical moment: the perfectly still lake reflecting the huge full moon like it came down to bathe in the water; Tinku the turtle watching in wonder from the shore."
+ ],
+ [
+  "P25_FIREFLIES",
+  "Hundreds of fireflies rising from the bushes and dancing slowly above the lake around the reflected moon, like stars on the water; Tinku and Chamku watching."
+ ],
+ [
+  "P26_TEARS",
+  "Close view of Tinku the little turtle with happy shining eyes, moonlight and firefly glow on his face."
+ ],
+ [
+  "P27_FRIENDS",
+  "All friends together on the shore watching the moon in the lake: Tinku the turtle, Chamku the firefly, Mini the frog and her little brother on a lotus leaf, the white heron on a stone, the old owl on a branch; calm and quiet."
+ ],
+ [
+  "P28_LESSON",
+  "A gentle picture of a turtle and a rabbit sitting side by side under the moon, both smiling, showing that everyone has their own pace."
+ ],
+ [
+  "P29_SUBSCRIBE",
+  "Only Dadi and the sleeping child (no animals): Dadi in her room at night smiling warmly towards the viewer, oil lamp glowing."
+ ],
+ [
+  "P30_MOON_UP",
+  "The moon rising higher, fireflies dimming, a deep peaceful calm settling over the lake and the forest."
+ ],
+ [
+  "P31_SLEEP_FRIENDS",
+  "Mini and her little brother asleep curled up on a lotus leaf; the heron sleeping with its head tucked into its feathers; Chamku the firefly resting on a leaf with a very soft light."
+ ],
+ [
+  "P32_TINKU_SLEEP",
+  "Tinku the little turtle asleep on soft grass by the still lake, head partly tucked into his shell, a soft smile, moonlight."
+ ],
+ [
+  "P33_BREATHE",
+  "Only the sleeping child (no animals): the child sleeping peacefully under the quilt, soft moonlight, gentle stars outside the window."
+ ],
+ [
+  "P34_STILL",
+  "The lake perfectly still under the smiling moon, a single lotus flower closed for the night; Dadi's room window glowing far away."
+ ],
+ [
+  "P35_GOODNIGHT",
+  "Only Dadi and the sleeping child (no animals): Dadi bending to kiss the child forehead, turning the oil lamp low; moon and stars in the window."
+ ],
+ [
+  "P36_END",
+  "A last calm wide picture: the small village house at night with one softly glowing window, big moon above, everything asleep."
+ ]
 ]
