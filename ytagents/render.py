@@ -91,7 +91,10 @@ def render(episode, profile, audio_path, ass_path, out_path, force=False, chunk=
         if s.get("living", vid.get("style") == "living"):
             # "living painting": depth parallax, water ripples, fireflies, twinkling stars, swaying grass
             from . import living
-            opts = {k: s[k] for k in ("fireflies", "water_amp", "sway_amp", "push", "parallax") if k in s}
+            opts = {k: s[k] for k in ("fireflies", "water_amp", "sway_amp", "push", "parallax", "energy", "embers") if k in s}
+            for k in ("energy", "embers", "fireflies", "water_amp"):
+                if k not in opts and f"living_{k}" in vid:
+                    opts[k] = vid[f"living_{k}"]
             key = f"L|{s['img']}|{n}|{img.stat().st_mtime_ns}|{fps}|{vignette}|{sorted(opts.items())}"
             out = build / f"c{i:03d}.mp4"
             new[str(i)] = key

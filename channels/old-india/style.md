@@ -37,3 +37,10 @@
 - Mid-video ask + end screen use the animated CTA (`cta` block in episode.json -> ytagents/cta.py):
   card at the TOP of the frame, end screen with logo + previous episode thumbnail.
 - Thumbnail = collage (`thumbnail[].tiles`, ytagents/collage.py); every person must look their real age.
+
+## Motion format (owner, 2026-12-08): FAST living paintings
+Viewers must stay glued: every shot is a living painting in FAST mode (profile `living_energy: 1.0`):
+each picture is cut into ~3.5 s segments (wide -> faces/details), quick push/pan, a small punch-in at every cut,
+sparks rising from fires and lamps, flickering lamps, swaying fields, depth parallax.
+Add on-screen key numbers/words (overlays) for facts, and 2-3 Veo clips for the biggest moments when possible.
+Narration: Gemini voice A (see voice.yaml). Short paragraphs (~110-140 chars) -> one picture each.

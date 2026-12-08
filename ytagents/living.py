@@ -102,7 +102,9 @@ def render(image: str, out: str, seconds: float, depth: str | None = None, seed:
            push: float = 0.07, drift: tuple[float, float] = (-0.02, -0.01), parallax: float = 0.018,
            fireflies: int = 26, water_amp: float = 2.2, sway_amp: float = 3.0, crf: int = 18,
            preset: str = "medium", fade: float = 0.0, fps: int = FPS, frames: int | None = None,
-           vignette: bool = False) -> None:
+           vignette: bool = False, energy: float = 0.0, embers: int = 0) -> None:
+    """energy > 0 = fast documentary mode: the shot is cut into ~4 s segments (wide -> details), each with a quicker
+    push/pan and a small punch-in "kick" at the cut. embers = sparks rising from fires/lamps."""
     rng = np.random.default_rng(seed)
     src = trim_paper(cv2.imread(image))
     # fit the picture to 16:9 with ~12% headroom for the camera move
@@ -128,19 +130,76 @@ def render(image: str, out: str, seconds: float, depth: str | None = None, seed:
     star_ph = rng.uniform(0, 6.28, len(stars))
     star_sp = rng.uniform(1.0, 2.6, len(stars))
 
+    # ---- fast mode: plan segments over interesting regions (detail + warm light)
+    segs = None
+    if energy > 0:
+        gray = cv2.cvtColor(src, cv2.COLOR_BGR2GRAY)
+        det = cv2.GaussianBlur(cv2.Canny(gray, 60, 160).astype(np.float32), (0, 0), w * 0.04)
+        det = det / (det.max() + 1e-6) + 0.8 * warm / (warm.max() + 1e-6)
+        det[: int(h * 0.12)] *= 0.3; det[int(h * 0.9):] *= 0.5
+        # people matter most: skin-tone areas (faces, hands) + prefer the upper part of the frame (heads)
+        hsv_ = cv2.cvtColor(src, cv2.COLOR_BGR2HSV)
+        skin = cv2.inRange(hsv_, (4, 45, 90), (22, 175, 255)).astype(np.float32) / 255
+        skin = cv2.GaussianBlur(skin, (0, 0), w * 0.02)
+        det = det + 1.6 * skin / (skin.max() + 1e-6)
+        det *= (1.25 - np.linspace(0, 1, h, dtype=np.float32)[:, None] * 0.6)
+        pts = []
+        d2 = det.copy()
+        for _ in range(4):
+            y, x = np.unravel_index(np.argmax(d2), d2.shape)
+            pts.append((x / w, max(0.2, y / h - 0.06)))   # a little above the detail: heads, not knees
+            cv2.circle(d2, (int(x), int(y)), int(w * 0.22), 0, -1)
+        seg_len = max(3.0, 4.6 - 1.2 * energy)
+        nseg = max(1, int(round(n / (seg_len * fps))))
+        segs = []
+        for j in range(nseg):
+            a = round(j * n / nseg); b = round((j + 1) * n / nseg)
+            if j == 0:
+                segs.append(dict(a=a, b=b, z0=1.0, z1=1.0 + push * 2.2, u0=0.5, v0=0.5, u1=0.5 + rng.uniform(-.04, .04), v1=0.48))
+            else:
+                u, v = pts[(j - 1) % len(pts)]
+                z = 1.35 + 0.25 * rng.random()
+                du, dv = rng.uniform(-0.06, 0.06), rng.uniform(-0.03, 0.03)
+                inn = rng.random() < 0.5
+                segs.append(dict(a=a, b=b, z0=z if inn else z + 0.18, z1=z + 0.18 if inn else z,
+                                 u0=u - du, v0=v - dv, u1=u + du, v1=v + dv))
+    # embers rising from warm light
+    emb = []
+    if embers:
+        ys, xs = np.nonzero(warm > 0.35 * (warm.max() + 1e-6))
+        if len(xs):
+            for _ in range(embers):
+                k_ = int(rng.integers(0, len(xs)))
+                emb.append(dict(x=xs[k_], y=ys[k_], ph=rng.uniform(0, 1), sp=rng.uniform(0.15, 0.35),
+                                sw=rng.uniform(8, 25), r=int(rng.integers(3, 5))))
+
     cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(fps),
            "-i", "-", *(["-vf", "vignette=PI/5"] if vignette else []), "-c:v", "libx264", "-preset", preset, "-crf", str(crf), "-pix_fmt", "yuv420p", out]
     ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for i in range(n):
         t = i / FPS_
         k = 0.5 - 0.5 * math.cos(math.pi * i / max(1, n - 1))           # eased 0..1
-        zoom = 1.0 + push * k
-        cx = w / 2 + drift[0] * w * (k - 0.5)
-        cy = h / 2 + drift[1] * h * (k - 0.5)
-        vw, vh = W * (w / (W * 1.14)) / zoom * 1.0, H * (h / (H * 1.14)) / zoom
+        if segs:
+            sg = next(x for x in segs if x["a"] <= i < x["b"]) if i < segs[-1]["b"] else segs[-1]
+            q = (i - sg["a"]) / max(1, sg["b"] - sg["a"] - 1)
+            q = q * q * (3 - 2 * q)
+            kick = 0.07 * energy * math.exp(-(i - sg["a"]) / (0.18 * fps))        # punch-in at every cut
+            zoom = sg["z0"] + (sg["z1"] - sg["z0"]) * q + kick
+            vw, vh = W * (w / (W * 1.14)) / zoom, H * (h / (H * 1.14)) / zoom
+            cx = (sg["u0"] + (sg["u1"] - sg["u0"]) * q) * w
+            cy = (sg["v0"] + (sg["v1"] - sg["v0"]) * q) * h
+            cx = min(max(cx, vw / 2 + 2), w - vw / 2 - 2); cy = min(max(cy, vh / 2 + 2), h - vh / 2 - 2)
+            k = q
+        else:
+            zoom = 1.0 + push * k
+            cx = w / 2 + drift[0] * w * (k - 0.5)
+            cy = h / 2 + drift[1] * h * (k - 0.5)
+            vw, vh = W * (w / (W * 1.14)) / zoom * 1.0, H * (h / (H * 1.14)) / zoom
         # map output pixel -> source pixel (camera)
         sx = cx + (gx - W / 2) * (vw / W)
         sy = cy + (gy - H / 2) * (vh / H)
+        sx = sx.astype(np.float32); sy = sy.astype(np.float32)
+        cx, cy, vw, vh = float(cx), float(cy), float(vw), float(vh)
         # depth parallax: near pixels move with the camera drift more than far ones
         dd = cv2.remap(dep, sx, sy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
         par = (k - 0.5) * parallax
@@ -175,6 +234,17 @@ def render(image: str, out: str, seconds: float, depth: str | None = None, seed:
             x0, y0 = int(x) - r2, int(y) - r2
             if 0 <= x0 and 0 <= y0 and x0 + spr.shape[1] < W and y0 + spr.shape[0] < H:
                 frame[y0:y0 + spr.shape[0], x0:x0 + spr.shape[1]] += (spr * b)[..., None] * np.array([60, 210, 255], np.float32)
+        # embers / sparks rising from fires and lamps
+        for e in emb:
+            life = (t * e["sp"] + e["ph"]) % 1.0
+            x = e["x"] + e["sw"] * math.sin(t * 2.1 + e["ph"] * 9) * life
+            y = e["y"] - life * h * 0.18
+            ox = (x - cx) / (vw / W) + W / 2; oy = (y - cy) / (vh / H) + H / 2
+            spr = sprites[e["r"]]; r2 = spr.shape[0] // 2
+            x0, y0 = int(ox) - r2, int(oy) - r2
+            if 0 <= x0 and 0 <= y0 and x0 + spr.shape[1] < W and y0 + spr.shape[0] < H:
+                b = (1 - life) ** 1.5
+                frame[y0:y0 + spr.shape[0], x0:x0 + spr.shape[1]] += (spr * b)[..., None] * np.array([40, 140, 255], np.float32)
         if fade:
             a = min(1.0, t / fade, (seconds - t) / fade)
             frame *= max(0.0, a)
