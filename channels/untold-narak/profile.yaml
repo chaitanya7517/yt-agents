@@ -43,7 +43,7 @@ youtube:
   handle: ""
 
 instagram:
-  username: "untold_narak"
+  username: "untold.narak"
   user_id: ""              # filled in by: python -m ytagents insta-connect untold-narak
   token_secret: IG_TOKEN_NARAK   # owner already has this token in .env
 
