@@ -84,6 +84,13 @@ def main(argv=None):
     s.add_argument("channel")
     s.add_argument("--force", action="store_true", help="sign in again even if a token works")
     s.add_argument("--client-json", help="path of client_secret_*.json (default: newest in Downloads)")
+    s = sub.add_parser("insta-connect", help="ONE command to connect a channel's Instagram (paste token once, hidden)")
+    s.add_argument("channel")
+    s = sub.add_parser("insta-check", help="check the Instagram token works for a channel")
+    s.add_argument("channel")
+    s = ep_cmd("publish-insta", "publish the episode's video as an Instagram Reel (needs a public video URL)")
+    s.add_argument("--video-url", required=True, help="public https URL of the mp4 (Instagram downloads it)")
+    s.add_argument("--caption-file", help="text file with the caption (default: title + description from release/meta.json)")
     s = sub.add_parser("yt-check", help="check the YouTube token works for a channel")
     s.add_argument("channel")
     s = sub.add_parser("series", help="Series tracker: what was in the last episode, what was promised, poll votes")
@@ -104,6 +111,31 @@ def main(argv=None):
             sys.exit(f"{dst} already exists")
         shutil.copytree(CHANNELS / "_template", dst)
         print(f"created {dst} - fill profile.yaml, style.md, voice.yaml, references.md (or ask Claude: /new-channel)")
+        return
+    if a.cmd == "insta-connect":
+        from .instagram import connect as ig_connect
+        ig_connect(a.channel)
+        return
+    if a.cmd == "insta-check":
+        from .instagram import check as ig_check
+        ig_check(a.channel)
+        return
+    if a.cmd == "publish-insta":
+        import json as _j
+        from .instagram import publish_reel
+        from .config import ROOT as _R
+        rel = _R / "episodes" / a.channel / a.episode / "release"
+        if not (rel / "APPROVED").exists():
+            sys.exit("Not approved yet. A human must watch it, then run: python -m ytagents approve <channel> <episode> --by <name>")
+        if a.caption_file:
+            cap = open(a.caption_file, encoding="utf-8").read()
+        else:
+            m = _j.load(open(rel / "meta.json", encoding="utf-8"))
+            cap = m.get("insta_caption") or (m["title"] + "\n\n" + m.get("description", ""))
+        ans = input(f"Publish Reel to Instagram for '{a.channel}'? (y/N) ").strip().lower()
+        if ans != "y":
+            print("cancelled"); return
+        publish_reel(a.channel, a.video_url, cap[:2200])
         return
     if a.cmd == "connect":
         from .connect import connect
