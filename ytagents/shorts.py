@@ -107,7 +107,7 @@ def build(channel, ep, energy=1.3, embers=24, redo=False):
                  "stream=nb_read_packets", "-of", "csv=p=0", str(out)], capture_output=True, text=True).stdout or 0) != frames:
             living.render(str(img), str(out), frames / FPS, seed=i + 1, size=(W, H), fps=FPS, frames=frames,
                           energy=energy, embers=embers, fireflies=0, water_amp=0, sway_amp=1.5,
-                          preset="veryfast", crf=19, vignette=True)
+                          preset="veryfast", crf=15, vignette=True)
             print(f"  clip {i + 1}/{len(d['lines'])} {ln['img']} {frames / FPS:.1f}s")
         lst.append(f"file '{out.as_posix()}'")
     (e / "build" / "clips.txt").write_text("\n".join(lst), encoding="utf-8")
@@ -127,7 +127,8 @@ def build(channel, ep, energy=1.3, embers=24, redo=False):
           f"[vo][bed]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(e / "build" / "clips.txt"),
                     "-i", str(voice), "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-t", f"{dur:.2f}",
-                    "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-r", str(FPS),
+                    "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-maxrate", "14M", "-bufsize", "28M",
+                    "-profile:v", "high", "-level", "4.1", "-r", str(FPS),
                     "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(outdir / "short.mp4")], check=True)
     print(f"OK {outdir / 'short.mp4'} ({dur:.1f}s)")
 
