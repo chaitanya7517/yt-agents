@@ -10,7 +10,7 @@ import re
 import subprocess
 from pathlib import Path
 
-from . import audio, living
+from . import audio
 from .config import ROOT
 
 W, H, FPS = 1080, 1920, 30
@@ -87,6 +87,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 
 def build(channel, ep, energy=1.3, embers=24, redo=False):
+    from . import living   # OpenCV/numpy only needed for rendering, not for publishing
     e = ROOT / "episodes" / channel / ep
     d = json.loads((e / "short.json").read_text(encoding="utf-8"))
     voice = e / "audio" / "voice.wav"
