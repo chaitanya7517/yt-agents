@@ -21,7 +21,27 @@ import urllib.request
 
 from .config import load_env, profile, secret, set_profile_value
 
-API = "https://graph.instagram.com/v23.0"
+API_IG = "https://graph.instagram.com/v23.0"     # tokens from "Instagram Login" (start with IG...)
+API_FB = "https://graph.facebook.com/v23.0"      # tokens from "Facebook Login" (start with EAA...)
+API = API_IG
+
+
+def _api(tok):
+    return API_FB if tok.startswith("EAA") else API_IG
+
+
+def _me(tok):
+    """Instagram account behind the token: {'user_id','username',...} for both token kinds."""
+    q = urllib.parse.quote(tok)
+    if not tok.startswith("EAA"):
+        return _req("GET", f"{API_IG}/me?fields=user_id,username,account_type,followers_count,media_count&access_token={q}")
+    pages = _req("GET", f"{API_FB}/me/accounts?fields=name,instagram_business_account{{id,username,followers_count,media_count}}&access_token={q}")
+    for pg in pages.get("data", []):
+        ig = pg.get("instagram_business_account")
+        if ig:
+            return {"user_id": ig["id"], "username": ig.get("username"), "account_type": f"linked to Page '{pg.get('name')}'",
+                    "followers_count": ig.get("followers_count"), "media_count": ig.get("media_count")}
+    raise SystemExit("This Facebook token has no Page with a linked Instagram professional account.")
 
 
 def _req(method, url, params=None):
@@ -53,13 +73,13 @@ def connect(channel):
     tok = getpass.getpass("Paste the Instagram access token (hidden, press Enter): ").strip()
     if not tok:
         raise SystemExit("No token given.")
-    me = _req("GET", f"{API}/me?fields=user_id,username,account_type,followers_count&access_token={urllib.parse.quote(tok)}")
-    # turn a short-lived token into a long-lived one when possible (ignore if it already is)
-    try:
-        ll = _req("GET", f"https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token={urllib.parse.quote(tok)}")
-        tok = ll.get("access_token", tok)
-    except SystemExit:
-        pass
+    me = _me(tok)
+    if not tok.startswith("EAA"):   # refresh = longer life for Instagram-Login tokens (ignore if not allowed)
+        try:
+            ll = _req("GET", f"https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token={urllib.parse.quote(tok)}")
+            tok = ll.get("access_token", tok)
+        except SystemExit:
+            pass
     set_env({name: tok})
     set_profile_value(channel, "instagram.token_secret", name)
     set_profile_value(channel, "instagram.user_id", str(me.get("user_id") or me.get("id")))
@@ -70,7 +90,7 @@ def connect(channel):
 
 def check(channel):
     tok = _token(channel)
-    me = _req("GET", f"{API}/me?fields=user_id,username,account_type,followers_count,media_count&access_token={urllib.parse.quote(tok)}")
+    me = _me(tok)
     want = profile(channel).get("instagram", {}).get("username")
     print(f"OK: @{me.get('username')} ({me.get('account_type')}), {me.get('followers_count')} followers, "
           f"{me.get('media_count')} posts" + ("" if not want or want == me.get("username") else f"  !! expected @{want}"))
@@ -79,6 +99,7 @@ def check(channel):
 
 def publish_reel(channel, video_url, caption, share_to_feed=True, cover_url=None):
     tok = _token(channel)
+    API = _api(tok)
     p = profile(channel).get("instagram", {})
     uid = p.get("user_id") or check(channel).get("user_id")
     params = {"media_type": "REELS", "video_url": video_url, "caption": caption,
