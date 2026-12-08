@@ -1,0 +1,55 @@
+name: "Untold Narak"
+niche: "The untold stories of Narak (hell) from the Garuda Purana and other texts: the journey of the soul, Yamaloka, punishments and the karma behind them"
+language: hi
+audience: "Hindi viewers 16-45 curious about karma, the afterlife and Hindu scriptures; mostly on phones (Shorts/Reels)"
+promise: "One short, gripping story from the Garuda Purana every day - what really happens after death, and why"
+made_for_kids: false
+contains_synthetic_media: true
+
+formats: [shorts, reels]   # vertical 9:16, 30-60 s; same video goes to YouTube Shorts and Instagram Reels
+
+video:
+  minutes: 1
+  fps: 30
+  width: 1080
+  height: 1920
+  crossfade: 0.3
+  vignette: true
+  style: living
+  living_energy: 1.3       # fastest cuts - phone viewers swipe away in 2 seconds
+  living_embers: 24
+  living_fireflies: 0
+  living_water_amp: 0
+  crf: 21
+
+image_style: >-
+  Dark mythological painting, dramatic chiaroscuro, deep crimson, black and molten-gold palette, fire and smoke,
+  ancient Indian (Hindu scripture) setting, Yamaraj, Yamdoot, Vaitarni river; powerful but not gory, no blood,
+  no text, vertical 9:16. Match channels/untold-narak/style_refs/.
+use_style_anchor: true
+
+music:
+  enabled: false
+  loudness: -14
+
+subtitles:
+  size: 78
+  accent: "&H0000D7FF"
+
+youtube:
+  channel_id: ""           # filled in by: python -m ytagents connect untold-narak
+  token_secret: YT_TOKEN_UNTOLD_NARAK
+  category_id: 24
+  handle: ""
+
+instagram:
+  username: "untold_narak"
+  user_id: ""              # filled in by: python -m ytagents insta-connect untold-narak
+  token_secret: IG_TOKEN_UNTOLD_NARAK
+
+default_tags: [untold narak, garuda purana, narak, yamraj, karma, hindu mythology, garud puran ki kahani, shorts]
+description_footer: |
+  🔥 रोज़ एक नई अनकही कहानी - फ़ॉलो/सब्सक्राइब करें।
+  (कहानियाँ गरुड़ पुराण और शास्त्रों पर आधारित हैं; तस्वीरें और आवाज़ AI की मदद से बनाई गई हैं।)
+  #UntoldNarak #GarudaPurana #Narak #Karma
+intro_chapter: "शुरुआत"
