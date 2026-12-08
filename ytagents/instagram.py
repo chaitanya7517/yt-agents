@@ -141,3 +141,33 @@ def publish_reel(channel, video_url, caption, share_to_feed=True, cover_url=None
     link = _req("GET", f"{API}/{mid}?fields=permalink&access_token={urllib.parse.quote(tok)}").get("permalink")
     print(f"OK: Reel published: {link}")
     return mid, link
+
+
+def stats(channel, limit=30):
+    """Recent posts with likes / comments / views (if the token allows insights) - printed as a table."""
+    tok = _token(channel)
+    api = _api(tok); q = urllib.parse.quote(tok)
+    uid = profile(channel).get("instagram", {}).get("user_id") or _me(tok).get("user_id")
+    fields = "id,caption,media_type,media_product_type,timestamp,like_count,comments_count,permalink"
+    data = _req("GET", f"{api}/{uid}/media?fields={fields}&limit={limit}&access_token={q}").get("data", [])
+    rows = []
+    for m in data:
+        views = reach = ""
+        try:
+            ins = _req("GET", f"{api}/{m['id']}/insights?metric=views,reach,saved,shares&access_token={q}").get("data", [])
+            d = {x["name"]: (x.get("values") or [{}])[0].get("value", x.get("total_value", {}).get("value")) for x in ins}
+            views, reach = d.get("views", ""), d.get("reach", "")
+            m["saved"], m["shares"] = d.get("saved", ""), d.get("shares", "")
+        except SystemExit:
+            pass
+        cap = (m.get("caption") or "").replace("\n", " ")[:60]
+        rows.append((m["timestamp"][:10], m.get("media_product_type") or m.get("media_type"), views, reach,
+                     m.get("like_count", ""), m.get("comments_count", ""), m.get("saved", ""), m.get("shares", ""), cap))
+    print(f"{'date':10} {'type':8} {'views':>6} {'reach':>6} {'likes':>5} {'cmts':>4} {'saves':>5} {'shares':>6}  caption")
+    for r in rows:
+        print(f"{r[0]:10} {str(r[1])[:8]:8} {str(r[2]):>6} {str(r[3]):>6} {str(r[4]):>5} {str(r[5]):>4} {str(r[6]):>5} {str(r[7]):>6}  {r[8]}")
+    from .config import ROOT
+    out = ROOT / "channels" / channel / "analytics" / "insta_media.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps({"posts": data}, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"\nsaved {out}")

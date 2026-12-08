@@ -88,6 +88,8 @@ def main(argv=None):
     s.add_argument("channel")
     s = sub.add_parser("insta-check", help="check the Instagram token works for a channel")
     s.add_argument("channel")
+    s = sub.add_parser("insta-stats", help="recent Instagram posts with views/likes/comments/saves/shares")
+    s.add_argument("channel")
     s = ep_cmd("publish-insta", "publish the episode's video as an Instagram Reel (needs a public video URL)")
     s.add_argument("--video-url", required=True, help="public https URL of the mp4 (Instagram downloads it)")
     s.add_argument("--caption-file", help="text file with the caption (default: title + description from release/meta.json)")
@@ -115,6 +117,10 @@ def main(argv=None):
     if a.cmd == "insta-connect":
         from .instagram import connect as ig_connect
         ig_connect(a.channel)
+        return
+    if a.cmd == "insta-stats":
+        from .instagram import stats as ig_stats
+        ig_stats(a.channel)
         return
     if a.cmd == "insta-check":
         from .instagram import check as ig_check
