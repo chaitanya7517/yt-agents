@@ -312,7 +312,13 @@ else:
                 if gpus:
                     for d in prefs.devices:
                         d.use = d.type == kind
-                    sc.cycles.device = "GPU"; print("GPU:", kind, [d.name for d in gpus]); break
+                    sc.cycles.device = "GPU"; print("GPU:", kind, [d.name for d in gpus])
+                    if kind == "OPTIX":
+                        try:
+                            sc.cycles.denoiser = "OPTIX"   # OIDN here was ~40 s/frame on Colab; OptiX is GPU-fast
+                        except Exception as e:
+                            print("denoiser", e)
+                    break
             except Exception:
                 continue
     except Exception as e:
