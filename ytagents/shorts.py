@@ -132,7 +132,7 @@ def build(channel, ep, energy=1.3, embers=24, redo=False):
     print(f"OK {outdir / 'short.mp4'} ({dur:.1f}s)")
 
 
-def publish(channel, ep, video=None, only=None):
+def publish(channel, ep, video=None, only=None, yes=False):
     """Upload an APPROVED Short to YouTube and as a Reel to Instagram (needs `gh` logged in for the public link)."""
     import datetime as dt
     e = ROOT / "episodes" / channel / ep
@@ -144,7 +144,9 @@ def publish(channel, ep, video=None, only=None):
     if not video.exists():
         raise SystemExit(f"Video not found: {video}")
     print(f"Channel: {channel}\nTitle:   {m['title']}\nPrivacy: {m.get('privacy')}\nVideo:   {video}")
-    if input("Post this to YouTube + Instagram? [y/N] ").strip().lower() != "y":
+    if m.get("publish_at"):
+        print(f"YouTube: scheduled for {m['publish_at']} (UTC) - private until then")
+    if not yes and input("Post this? [y/N] ").strip().lower() != "y":
         raise SystemExit("Cancelled.")
     done = json.loads((rel / "published.json").read_text()) if (rel / "published.json").exists() else {}
     if only in (None, "youtube") and "youtube" not in done:
