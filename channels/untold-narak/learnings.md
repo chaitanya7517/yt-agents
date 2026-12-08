@@ -8,3 +8,10 @@
 - Weak: preta/king stories (Babhruvahan, 5-9 likes), the animation teaser (7 likes), plain number facts (48 श्राद्ध, 5 likes).
 - Comments are always 1 (our own) - no conversation yet.
 - Posting: 2 Reels/day at ~12:45 and ~18:45 IST.
+
+## YouTube Shorts review - 8 Dec 2026 (53 Shorts, 10,181 views, 29 subs)
+- Top: 247 योजन (1191 views, 93% watched), श्मशान से लौटते कड़वी चीज़ (1133, 73%), दान रास्ते में (1112), मरते पिता की दौलत - fact version (964), आँसू (820), होंठों पर सोना (525), यमराज का गुप्त आदेश (477).
+- The morning "🔥 गरुड़ पुराण तथ्य:" fact Shorts win clearly; the evening story/preta Shorts get 40-370. KEEP the fact format (correction to the Instagram note).
+- Winning fact = one surprising concrete detail (a number, a food, gold on lips, a secret order) + a short Short, so people watch to the end.
+- Same topic as a story flopped (मरते पिता की दौलत: fact 964 views vs story 130).
+- 0 comments, only 29 subs from 10k views - needs a subscribe/follow line and a reason to come back (series).
