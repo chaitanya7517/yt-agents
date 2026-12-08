@@ -15,3 +15,10 @@
 - Winning fact = one surprising concrete detail (a number, a food, gold on lips, a secret order) + a short Short, so people watch to the end.
 - Same topic as a story flopped (मरते पिता की दौलत: fact 964 views vs story 130).
 - 0 comments, only 29 subs from 10k views - needs a subscribe/follow line and a reason to come back (series).
+
+## S001 (9 Dec 2026) - first Bhola Short
+- Posted: YouTube https://youtube.com/shorts/0QCrAdGhPHA , Instagram https://www.instagram.com/reel/Dgsr2TEqEyi/
+- Owner: video "so good", but characters looked too zoomed -> from S002: no detail punch-ins, only a gentle 7% push,
+  headroom 1.06 (whole character in frame). Encode raised to ~10 Mbps (Instagram looked soft at 4.5 Mbps).
+- Gemini refused a prompt with a burning pyre ("chita") - use "diyon ki roshni / dhuan" instead.
+- Instagram public link: file pushed to the repo's `reels` branch (owner's laptop has no `gh`).

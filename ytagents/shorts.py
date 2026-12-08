@@ -85,7 +85,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     return "".join(out)
 
 
-def build(channel, ep, energy=1.3, embers=24, redo=False):
+def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, detail_span=0.07, push=0.07):
     from . import audio, living   # OpenCV/numpy only needed for rendering, not for publishing
     e = ROOT / "episodes" / channel / ep
     d = json.loads((e / "short.json").read_text(encoding="utf-8"))
@@ -106,7 +106,7 @@ def build(channel, ep, energy=1.3, embers=24, redo=False):
                 ["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v", "-show_entries",
                  "stream=nb_read_packets", "-of", "csv=p=0", str(out)], capture_output=True, text=True).stdout or 0) != frames:
             living.render(str(img), str(out), frames / FPS, seed=i + 1, size=(W, H), fps=FPS, frames=frames,
-                          energy=energy, embers=embers, fireflies=0, water_amp=0, sway_amp=1.5,
+                          energy=energy, embers=embers, detail_zoom=detail_zoom, detail_span=detail_span, push=push, headroom=1.06, drift=(0.0, -0.015), fireflies=0, water_amp=0, sway_amp=1.5,
                           preset="veryfast", crf=15, vignette=True)
             print(f"  clip {i + 1}/{len(d['lines'])} {ln['img']} {frames / FPS:.1f}s")
         lst.append(f"file '{out.as_posix()}'")

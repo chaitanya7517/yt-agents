@@ -103,7 +103,8 @@ def render(image: str, out: str, seconds: float, depth: str | None = None, seed:
            push: float = 0.07, drift: tuple[float, float] = (-0.02, -0.01), parallax: float = 0.018,
            fireflies: int = 26, water_amp: float = 2.2, sway_amp: float = 3.0, crf: int = 18,
            preset: str = "medium", fade: float = 0.0, fps: int = FPS, frames: int | None = None,
-           vignette: bool = False, energy: float = 0.0, embers: int = 0, size: tuple[int, int] | None = None) -> None:
+           vignette: bool = False, energy: float = 0.0, embers: int = 0, size: tuple[int, int] | None = None,
+           detail_zoom: float = 1.35, detail_span: float = 0.18, headroom: float = 1.14) -> None:
     """energy > 0 = fast documentary mode: the shot is cut into ~4 s segments (wide -> details), each with a quicker
     push/pan and a small punch-in "kick" at the cut. embers = sparks rising from fires/lamps."""
     W, H = size or (W0, H0)   # size=(1080, 1920) for vertical Shorts/Reels
@@ -111,7 +112,7 @@ def render(image: str, out: str, seconds: float, depth: str | None = None, seed:
     src = trim_paper(cv2.imread(image))
     # fit the picture to 16:9 with ~12% headroom for the camera move
     sh, sw = src.shape[:2]
-    scale = max(W * 1.14 / sw, H * 1.14 / sh)
+    scale = max(W * headroom / sw, H * headroom / sh)
     src = cv2.resize(src, (round(sw * scale), round(sh * scale)), interpolation=cv2.INTER_AREA)
     h, w = src.shape[:2]
     dep = load_depth(depth, src)
@@ -160,10 +161,10 @@ def render(image: str, out: str, seconds: float, depth: str | None = None, seed:
                 segs.append(dict(a=a, b=b, z0=1.0, z1=1.0 + push * 2.2, u0=0.5, v0=0.5, u1=0.5 + rng.uniform(-.04, .04), v1=0.48))
             else:
                 u, v = pts[(j - 1) % len(pts)]
-                z = 1.35 + 0.25 * rng.random()
+                z = detail_zoom + (detail_zoom - 1.0) * 0.7 * rng.random()
                 du, dv = rng.uniform(-0.06, 0.06), rng.uniform(-0.03, 0.03)
                 inn = rng.random() < 0.5
-                segs.append(dict(a=a, b=b, z0=z if inn else z + 0.18, z1=z + 0.18 if inn else z,
+                segs.append(dict(a=a, b=b, z0=z if inn else z + detail_span, z1=z + detail_span if inn else z,
                                  u0=u - du, v0=v - dv, u1=u + du, v1=v + dv))
     # embers rising from warm light
     emb = []
@@ -187,7 +188,7 @@ def render(image: str, out: str, seconds: float, depth: str | None = None, seed:
             q = q * q * (3 - 2 * q)
             kick = 0.07 * energy * math.exp(-(i - sg["a"]) / (0.18 * fps))        # punch-in at every cut
             zoom = sg["z0"] + (sg["z1"] - sg["z0"]) * q + kick
-            vw, vh = W * (w / (W * 1.14)) / zoom, H * (h / (H * 1.14)) / zoom
+            vw, vh = W * (w / (W * headroom)) / zoom, H * (h / (H * headroom)) / zoom
             cx = (sg["u0"] + (sg["u1"] - sg["u0"]) * q) * w
             cy = (sg["v0"] + (sg["v1"] - sg["v0"]) * q) * h
             cx = min(max(cx, vw / 2 + 2), w - vw / 2 - 2); cy = min(max(cy, vh / 2 + 2), h - vh / 2 - 2)
@@ -196,7 +197,7 @@ def render(image: str, out: str, seconds: float, depth: str | None = None, seed:
             zoom = 1.0 + push * k
             cx = w / 2 + drift[0] * w * (k - 0.5)
             cy = h / 2 + drift[1] * h * (k - 0.5)
-            vw, vh = W * (w / (W * 1.14)) / zoom * 1.0, H * (h / (H * 1.14)) / zoom
+            vw, vh = W * (w / (W * headroom)) / zoom * 1.0, H * (h / (H * headroom)) / zoom
         # map output pixel -> source pixel (camera)
         sx = cx + (gx - W / 2) * (vw / W)
         sy = cy + (gy - H / 2) * (vh / H)
