@@ -32,9 +32,19 @@ Use `image_loop.js` (this folder): put the prompts JSON in place of `__P__`, run
 every ~2 min. It retries a lost Send, detects refusals, saves `NAME.png` to Downloads via canvas.
 Prompt rules: start "Image banao:", add the channel suffix (same style + same characters + 9:16 + no text).
 
-## Voice download
-`find` "Download track" -> click the LAST ref with a real click (browser_batch left_click). JS `.click()` does NOT download.
-File name = what you asked Gemini to call it (e.g. `S001_final.wav`); 24 kHz mono WAV.
+## Voice (narration) - step by step
+1. Read the channel's `voice.yaml`: chat id + `prompt` (keeps the SAME voice, pace, style). Never switch chats.
+2. Script text: for Shorts the whole script; for long videos split by `part_chars` (~2000 chars) at paragraph ends
+   (`ytagents.voice.split_text`) and do one part at a time. Ask Gemini to name the file (`S002_final`, `ep06_part1`).
+3. Run `voice_send.js` (fill `__PROMPT__`, `__SCRIPT__`), then `sleep 60` and run `voice_wait.js` until READY
+   (Shorts ~1-2 min, a 2000-char part ~3 min). REFUSED -> reword the sensitive words, send again.
+4. Download: `find` "Download track" -> click the LAST ref with a real click (browser_batch left_click). JS `.click()` does NOT download.
+5. Stage `Downloads\<name>.wav` (24 kHz mono WAV) -> copy to `episodes/<ch>/<ep>/audio/voice.wav`
+   (long videos: join parts with `ytagents.voice.join_wavs(..., pause=gap)`).
+6. Check: ffprobe duration; Shorts should be 30-50 s. Send the owner an mp3 only for a NEW voice or a big change.
+7. Line timings: `ytagents short` aligns lines to pauses; check `times` (a 1 s line = wrong split) and fix by hand in
+   `short.json` -> `times_fixed` using `audio.silences(..., -38, 0.12)`.
+Background sound is NOT from Gemini: Shorts get a soft generated drone in `ytagents/shorts.py`; long videos have no music.
 
 ## Bring files into the workspace (cheap)
 - Stage the exact names: `device_stage_files ["...\\Downloads\\S01_X.png", ...]` - max ~4 big PNGs per call (wall-clock timeout); just call again for the rest.
