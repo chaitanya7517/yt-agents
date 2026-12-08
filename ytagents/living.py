@@ -1,0 +1,168 @@
+"""Living paintings: turn a still storybook picture into a gently moving shot, 100% code (numpy + OpenCV).
+
+What moves:
+- camera: slow push/drift WITH depth parallax (near things slide more than far things)
+- water: shimmering ripples in the reflections
+- fireflies: glowing dots that drift and twinkle
+- stars: twinkle
+- grass/reeds near the camera: sway in the breeze
+- lamps / warm lights: soft flicker
+
+Depth: a depth map PNG (16-bit, near = bright) if given (from Depth-Anything on Colab), else a
+simple painted-landscape guess (bottom = near, sky = far).
+"""
+from __future__ import annotations
+
+import math
+import subprocess
+
+import cv2
+import numpy as np
+
+W, H, FPS = 1920, 1080, 24
+
+
+def _guess_depth(img: np.ndarray) -> np.ndarray:
+    h, w = img.shape[:2]
+    y = np.linspace(0, 1, h, dtype=np.float32)[:, None]
+    d = np.clip((y - 0.35) / 0.65, 0, 1) ** 1.3 * np.ones((1, w), np.float32)
+    hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV).astype(np.float32)
+    green = ((hsv[..., 0] > 25) & (hsv[..., 0] < 90) & (hsv[..., 1] > 60)).astype(np.float32)
+    edge = np.maximum(1 - np.linspace(0, 1, w, dtype=np.float32)[None, :] / 0.25, 0) + \
+        np.maximum((np.linspace(0, 1, w, dtype=np.float32)[None, :] - 0.75) / 0.25, 0)
+    d = np.clip(d + 0.5 * green * edge * (y > 0.15), 0, 1)
+    return cv2.GaussianBlur(d, (0, 0), 25)
+
+
+def load_depth(path: str | None, img: np.ndarray) -> np.ndarray:
+    if path:
+        d = cv2.imread(path, cv2.IMREAD_UNCHANGED)
+        if d is not None:
+            d = d.astype(np.float32)
+            if d.ndim == 3:
+                d = d[..., 0]
+            d = cv2.resize(d, (img.shape[1], img.shape[0]))
+            d = (d - d.min()) / (d.max() - d.min() + 1e-6)
+            return cv2.GaussianBlur(d, (0, 0), 6)
+    return _guess_depth(img)
+
+
+def _masks(img: np.ndarray, depth: np.ndarray):
+    h, w = img.shape[:2]
+    hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV).astype(np.float32)
+    hue, sat, val = hsv[..., 0], hsv[..., 1], hsv[..., 2]
+    yy = np.linspace(0, 1, h, dtype=np.float32)[:, None] * np.ones((1, w), np.float32)
+    water = ((hue > 90) & (hue < 130) & (yy > 0.45) & (depth < 0.85)).astype(np.float32)
+    water = cv2.morphologyEx(water, cv2.MORPH_OPEN, np.ones((9, 9), np.uint8))
+    water = cv2.GaussianBlur(water, (0, 0), 6)
+    green = ((hue > 25) & (hue < 95) & (sat > 50)).astype(np.float32)
+    sway = cv2.GaussianBlur(green * np.clip((depth - 0.45) / 0.4, 0, 1), (0, 0), 4)
+    warm = ((hue < 30) & (sat > 90) & (val > 200)).astype(np.float32)
+    warm = cv2.GaussianBlur(cv2.dilate(warm, np.ones((25, 25), np.uint8)), (0, 0), 30)
+    # stars: small bright points in the upper part
+    gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY).astype(np.float32)
+    top = (yy < 0.42).astype(np.float32)
+    peaks = (gray > 200) & (gray >= cv2.dilate(gray, np.ones((7, 7), np.uint8))) & (top > 0)
+    big = cv2.GaussianBlur((gray > 230).astype(np.float32), (0, 0), 12) > 0.3   # exclude the moon
+    ys, xs = np.nonzero(peaks & ~big)
+    stars = list(zip(xs.tolist(), ys.tolist()))[:160]
+    return water, sway, warm, stars
+
+
+def _sprite(r: int) -> np.ndarray:
+    k = 4 * r + 1
+    ax = np.arange(k, dtype=np.float32) - 2 * r
+    g = np.exp(-(ax[:, None] ** 2 + ax[None, :] ** 2) / (2 * (r * 0.9) ** 2))
+    core = np.exp(-(ax[:, None] ** 2 + ax[None, :] ** 2) / (2 * (r * 0.25) ** 2))
+    return np.clip(0.55 * g + core, 0, 1)
+
+
+def render(image: str, out: str, seconds: float, depth: str | None = None, seed: int = 1,
+           push: float = 0.07, drift: tuple[float, float] = (-0.02, -0.01), parallax: float = 0.018,
+           fireflies: int = 26, water_amp: float = 2.2, sway_amp: float = 3.0, crf: int = 18,
+           preset: str = "medium", fade: float = 0.0) -> None:
+    rng = np.random.default_rng(seed)
+    src = cv2.imread(image)
+    # fit the picture to 16:9 with ~12% headroom for the camera move
+    sh, sw = src.shape[:2]
+    scale = max(W * 1.14 / sw, H * 1.14 / sh)
+    src = cv2.resize(src, (round(sw * scale), round(sh * scale)), interpolation=cv2.INTER_AREA)
+    h, w = src.shape[:2]
+    dep = load_depth(depth, src)
+    water, sway, warm, stars = _masks(src, dep)
+    srcf = src.astype(np.float32)
+
+    gx, gy = np.meshgrid(np.arange(W, dtype=np.float32), np.arange(H, dtype=np.float32))
+    n = int(round(seconds * FPS))
+
+    # fireflies over the darker / lower middle of the picture
+    flies = []
+    for _ in range(fireflies):
+        flies.append(dict(x=rng.uniform(0.1, 0.9) * W, y=rng.uniform(0.35, 0.9) * H, ph=rng.uniform(0, 100),
+                          sp=rng.uniform(0.5, 1.3), r=int(rng.integers(3, 6)), ax=rng.uniform(25, 70),
+                          ay=rng.uniform(12, 35)))
+    sprites = {r: _sprite(r) for r in range(3, 6)}
+    star_ph = rng.uniform(0, 6.28, len(stars))
+    star_sp = rng.uniform(1.0, 2.6, len(stars))
+
+    cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS),
+           "-i", "-", "-c:v", "libx264", "-preset", preset, "-crf", str(crf), "-pix_fmt", "yuv420p", out]
+    ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    for i in range(n):
+        t = i / FPS
+        k = 0.5 - 0.5 * math.cos(math.pi * i / max(1, n - 1))           # eased 0..1
+        zoom = 1.0 + push * k
+        cx = w / 2 + drift[0] * w * (k - 0.5)
+        cy = h / 2 + drift[1] * h * (k - 0.5)
+        vw, vh = W * (w / (W * 1.14)) / zoom * 1.0, H * (h / (H * 1.14)) / zoom
+        # map output pixel -> source pixel (camera)
+        sx = cx + (gx - W / 2) * (vw / W)
+        sy = cy + (gy - H / 2) * (vh / H)
+        # depth parallax: near pixels move with the camera drift more than far ones
+        dd = cv2.remap(dep, sx, sy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+        par = (k - 0.5) * parallax
+        sx = sx + (dd - 0.5) * par * w
+        sy = sy + (dd - 0.5) * par * h * 0.35
+        # water ripples + grass sway
+        wm = cv2.remap(water, sx, sy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+        sm = cv2.remap(sway, sx, sy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+        sx = sx + wm * water_amp * np.sin(gy * 0.21 + t * 2.4) + sm * sway_amp * np.sin(t * 1.3 + gy * 0.004 + gx * 0.002) * (1 - gy / H * 0.3)
+        sy = sy + wm * water_amp * 0.35 * np.sin(gx * 0.05 + t * 1.7)
+        frame = cv2.remap(srcf, sx, sy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+        # warm light flicker
+        fl = 1.0 + 0.06 * math.sin(t * 7.3) + 0.04 * math.sin(t * 13.1 + 1.3)
+        wmask = cv2.remap(warm, sx, sy, cv2.INTER_LINEAR)
+        frame *= (1 + (fl - 1) * wmask)[..., None]
+        # water shimmer sparkle: brighten ripple crests a little
+        frame += (wm * np.clip(np.sin(gy * 0.21 + t * 2.4) * np.sin(gx * 0.031 - t * 1.1), 0, 1) ** 8 * 40)[..., None]
+        # stars twinkle
+        for (x, y), ph, sp in zip(stars, star_ph, star_sp):
+            ox = (x - cx) / (vw / W) + W / 2
+            oy = (y - cy) / (vh / H) + H / 2
+            if 2 <= ox < W - 3 and 2 <= oy < H - 3:
+                a = 70 * max(0.0, math.sin(t * sp + ph)) ** 4
+                frame[int(oy) - 1:int(oy) + 2, int(ox) - 1:int(ox) + 2] += a
+        # fireflies
+        for f in flies:
+            x = f["x"] + f["ax"] * math.sin(t * 0.35 * f["sp"] + f["ph"]) + 18 * math.sin(t * 1.1 + f["ph"] * 2)
+            y = f["y"] + f["ay"] * math.sin(t * 0.27 * f["sp"] + f["ph"] * 1.7)
+            b = 0.25 + 0.75 * max(0.0, math.sin(t * f["sp"] + f["ph"])) ** 2
+            spr = sprites[f["r"]]
+            r2 = spr.shape[0] // 2
+            x0, y0 = int(x) - r2, int(y) - r2
+            if 0 <= x0 and 0 <= y0 and x0 + spr.shape[1] < W and y0 + spr.shape[0] < H:
+                frame[y0:y0 + spr.shape[0], x0:x0 + spr.shape[1]] += (spr * b)[..., None] * np.array([60, 210, 255], np.float32)
+        if fade:
+            a = min(1.0, t / fade, (seconds - t) / fade)
+            frame *= max(0.0, a)
+        ff.stdin.write(np.clip(frame, 0, 255).astype(np.uint8).tobytes())
+    ff.stdin.close(); ff.wait()
+
+
+if __name__ == "__main__":
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("image"); ap.add_argument("out"); ap.add_argument("--seconds", type=float, default=10)
+    ap.add_argument("--depth"); ap.add_argument("--fireflies", type=int, default=26); ap.add_argument("--seed", type=int, default=1)
+    a = ap.parse_args()
+    render(a.image, a.out, a.seconds, a.depth, a.seed, fireflies=a.fireflies)
