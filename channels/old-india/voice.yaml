@@ -1,7 +1,11 @@
-# Same voice for every episode of this channel
-model: "bulbul:v3"     # Ep1 was made in Sarvam Studio with Bulbul v4 Flash; set the matching API model id here
-speaker: aditya
+# Same voice for every episode of this channel.
+# Owner choice (2026-12-08): Gemini app voice "A" - deep, warm, trustworthy documentary narrator (man, ~40-45),
+# slightly slower than normal, short pause at every "...".
+engine: gemini-app (Task chat, Pro account /u/1/)
+chat: https://gemini.google.com/u/1/app/f7dd131286bf92da   # keep using THIS chat so the voice stays the same
+prompt: 'Bilkul ISI "Audio A" wali awaaz, raftaar aur andaz mein PART n ka audio file banao. Shabd bilkul wahi, kuch add/skip mat karo.'
+speaker: gemini-documentary-A
 language: hi-IN
-pace: 0.9
-sample_rate: 24000
-pause: 0.6
+part_chars: 2000        # ~2000 chars per part -> ~3-4 min WAV (24 kHz)
+gap: 0.6
+# Before 2026-12-08: Sarvam bulbul, speaker aditya (Ep1-Ep2)
