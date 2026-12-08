@@ -11,6 +11,7 @@ video:
   fps: 25
   crossfade: 1.2           # slower dissolves for sleep
   vignette: true
+  style: living           # living paintings (ytagents/living.py): parallax, water, fireflies, stars, sway
   crf: 23
 
 image_style: >-

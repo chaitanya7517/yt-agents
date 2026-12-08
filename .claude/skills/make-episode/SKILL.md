@@ -28,3 +28,4 @@ Deliver: the video, the chosen thumbnail + the alternatives, title and the QA su
 
 Owner checklist (Ep2 lessons): one unique image per paragraph · 3-4 Veo motion clips · animated CTA card + end
 screen (`cta`) · collage thumbnail with young characters · no background music · storybook style.
+Channels with `video.style: living` (e.g. dadi-ki-kahaniyan): every image shot is rendered as a living painting automatically (ytagents/living.py) - keep that, it is the owner's chosen format.

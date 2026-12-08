@@ -241,187 +241,233 @@
   {
    "t": 0.0,
    "img": "P00_DADI_START",
-   "motion": "in"
+   "motion": "in",
+   "living": true,
+   "fireflies": 0,
+   "water_amp": 0.0
   },
   {
    "t": 23.86,
    "img": "P01_TITLE",
-   "motion": "panr"
+   "motion": "panr",
+   "living": true
   },
   {
    "t": 30.42,
    "img": "P02_LAKE",
-   "motion": "out"
+   "motion": "out",
+   "living": true
   },
   {
    "t": 53.04,
    "img": "P03_TINKU",
-   "motion": "panl"
+   "motion": "panl",
+   "living": true
   },
   {
    "t": 73.17,
    "img": "P04_TINKU_DAY",
-   "motion": "c:0.5,0.45,1.12"
+   "motion": "c:0.5,0.45,1.12",
+   "living": true,
+   "fireflies": 0
   },
   {
    "t": 91.17,
    "img": "P05_SAD",
-   "motion": "in"
+   "motion": "in",
+   "living": true
   },
   {
    "t": 119.68,
    "img": "P06_OWL_NEWS",
-   "motion": "panr"
+   "motion": "panr",
+   "living": true
   },
   {
    "t": 145.48,
    "img": "P07_ANIMALS",
-   "motion": "out"
+   "motion": "out",
+   "living": true
   },
   {
    "t": 164.69,
    "img": "P08_FAR_HILL",
-   "motion": "panl"
+   "motion": "panl",
+   "living": true
   },
   {
    "t": 183.66,
    "img": "P09_DUSK",
-   "motion": "c:0.5,0.45,1.12"
+   "motion": "c:0.5,0.45,1.12",
+   "living": true
   },
   {
    "t": 200.89,
    "img": "P10_CHAMKU",
-   "motion": "in"
+   "motion": "in",
+   "living": true
   },
   {
    "t": 222.26,
    "img": "P11_TALK",
-   "motion": "panr"
+   "motion": "panr",
+   "living": true
   },
   {
    "t": 234.8,
    "img": "P12_SMILE",
-   "motion": "out"
+   "motion": "out",
+   "living": true
   },
   {
    "t": 263.8,
    "img": "P13_START",
-   "motion": "panl"
+   "motion": "panl",
+   "living": true
   },
   {
    "t": 278.36,
    "img": "P14_PATH",
-   "motion": "c:0.5,0.45,1.12"
+   "motion": "c:0.5,0.45,1.12",
+   "living": true
   },
   {
    "t": 299.95,
    "img": "P15_MINI",
-   "motion": "in"
+   "motion": "in",
+   "living": true
   },
   {
    "t": 323.48,
    "img": "P16_FOUND",
-   "motion": "panr"
+   "motion": "panr",
+   "living": true
   },
   {
    "t": 350.66,
    "img": "P17_THINK",
-   "motion": "out"
+   "motion": "out",
+   "living": true
   },
   {
    "t": 363.98,
    "img": "P18_FLOWERS",
-   "motion": "panl"
+   "motion": "panl",
+   "living": true
   },
   {
    "t": 382.47,
    "img": "P19_HERON",
-   "motion": "c:0.5,0.45,1.12"
+   "motion": "c:0.5,0.45,1.12",
+   "living": true
   },
   {
    "t": 401.5,
    "img": "P20_THORN",
-   "motion": "in"
+   "motion": "in",
+   "living": true
   },
   {
    "t": 429.02,
    "img": "P21_WORRY",
-   "motion": "panr"
+   "motion": "panr",
+   "living": true
   },
   {
    "t": 449.2,
    "img": "P22_OWL_COMES",
-   "motion": "out"
+   "motion": "out",
+   "living": true
   },
   {
    "t": 476.31,
    "img": "P23_QUIET_CORNER",
-   "motion": "panl"
+   "motion": "panl",
+   "living": true
   },
   {
    "t": 499.66,
    "img": "P24_MOON_LAKE",
-   "motion": "c:0.5,0.45,1.12"
+   "motion": "c:0.5,0.45,1.12",
+   "living": true
   },
   {
    "t": 530.17,
    "img": "P25_FIREFLIES",
-   "motion": "in"
+   "motion": "in",
+   "living": true
   },
   {
    "t": 555.21,
    "img": "P26_TEARS",
-   "motion": "panr"
+   "motion": "panr",
+   "living": true
   },
   {
    "t": 564.69,
    "img": "P27_FRIENDS",
-   "motion": "out"
+   "motion": "out",
+   "living": true
   },
   {
    "t": 585.99,
    "img": "P28_LESSON",
-   "motion": "panl"
+   "motion": "panl",
+   "living": true
   },
   {
    "t": 613.89,
    "img": "P29_SUBSCRIBE",
-   "motion": "c:0.5,0.45,1.12"
+   "motion": "c:0.5,0.45,1.12",
+   "living": true,
+   "fireflies": 0,
+   "water_amp": 0.0
   },
   {
    "t": 627.93,
    "img": "P30_MOON_UP",
-   "motion": "in"
+   "motion": "in",
+   "living": true
   },
   {
    "t": 639.23,
    "img": "P31_SLEEP_FRIENDS",
-   "motion": "panr"
+   "motion": "panr",
+   "living": true
   },
   {
    "t": 658.02,
    "img": "P32_TINKU_SLEEP",
-   "motion": "out"
+   "motion": "out",
+   "living": true
   },
   {
    "t": 673.12,
    "img": "P33_BREATHE",
-   "motion": "panl"
+   "motion": "panl",
+   "living": true,
+   "fireflies": 0,
+   "water_amp": 0.0
   },
   {
    "t": 699.42,
    "img": "P34_STILL",
-   "motion": "c:0.5,0.45,1.12"
+   "motion": "c:0.5,0.45,1.12",
+   "living": true
   },
   {
    "t": 709.65,
    "img": "P35_GOODNIGHT",
-   "motion": "in"
+   "motion": "in",
+   "living": true,
+   "fireflies": 0,
+   "water_amp": 0.0
   },
   {
    "t": 714.72,
    "img": "P36_END",
-   "motion": "panr"
+   "motion": "panr",
+   "living": true
   }
  ],
  "cta": {

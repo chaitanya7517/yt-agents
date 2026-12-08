@@ -88,6 +88,19 @@ def render(episode, profile, audio_path, ass_path, out_path, force=False, chunk=
         img = episode.path("images", f"{s['img']}.png")
         if not img.exists():
             raise SystemExit(f"Missing image {img.name} (shot {i}). Run the images step first.")
+        if s.get("living", vid.get("style") == "living"):
+            # "living painting": depth parallax, water ripples, fireflies, twinkling stars, swaying grass
+            from . import living
+            opts = {k: s[k] for k in ("fireflies", "water_amp", "sway_amp", "push", "parallax") if k in s}
+            key = f"L|{s['img']}|{n}|{img.stat().st_mtime_ns}|{fps}|{vignette}|{sorted(opts.items())}"
+            out = build / f"c{i:03d}.mp4"
+            new[str(i)] = key
+            if out.exists() and old.get(str(i)) == key and not force:
+                continue
+            living.render(str(img), str(out), n / fps, seed=i + 1, fps=fps, frames=n, vignette=vignette,
+                          preset="veryfast", crf=19, **opts)
+            print(f"  clip {i+1}/{len(shots)} (living)", flush=True)
+            continue
         key = f"{s['img']}|{s['motion']}|{n}|{img.stat().st_mtime_ns}|{fps}|{vignette}"
         out = build / f"c{i:03d}.mp4"
         new[str(i)] = key

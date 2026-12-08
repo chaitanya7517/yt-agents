@@ -22,6 +22,27 @@ import numpy as np
 W, H, FPS = 1920, 1080, 24
 
 
+def trim_paper(img: np.ndarray) -> np.ndarray:
+    """Cut off the white watercolour-paper border Gemini paints around many pictures."""
+    hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
+    paper = ((hsv[..., 1] < 40) & (hsv[..., 2] > 185)).astype(np.float32)
+    h, w = paper.shape
+    rows, cols = paper.mean(1), paper.mean(0)
+    def edge(v, n):
+        a = 0
+        while a < n // 3 and v[a] > 0.6:
+            a += 1
+        b = n
+        while b > n - n // 3 and v[b - 1] > 0.6:
+            b -= 1
+        return a, b
+    y0, y1 = edge(rows, h); x0, x1 = edge(cols, w)
+    if (y1 - y0) < h * 0.5 or (x1 - x0) < w * 0.5:
+        return img
+    py, px = int((y1 - y0) * 0.035), int((x1 - x0) * 0.035)   # a little extra: the edge is ragged
+    return img[y0 + py:y1 - py, x0 + px:x1 - px]
+
+
 def _guess_depth(img: np.ndarray) -> np.ndarray:
     h, w = img.shape[:2]
     y = np.linspace(0, 1, h, dtype=np.float32)[:, None]
@@ -80,9 +101,10 @@ def _sprite(r: int) -> np.ndarray:
 def render(image: str, out: str, seconds: float, depth: str | None = None, seed: int = 1,
            push: float = 0.07, drift: tuple[float, float] = (-0.02, -0.01), parallax: float = 0.018,
            fireflies: int = 26, water_amp: float = 2.2, sway_amp: float = 3.0, crf: int = 18,
-           preset: str = "medium", fade: float = 0.0) -> None:
+           preset: str = "medium", fade: float = 0.0, fps: int = FPS, frames: int | None = None,
+           vignette: bool = False) -> None:
     rng = np.random.default_rng(seed)
-    src = cv2.imread(image)
+    src = trim_paper(cv2.imread(image))
     # fit the picture to 16:9 with ~12% headroom for the camera move
     sh, sw = src.shape[:2]
     scale = max(W * 1.14 / sw, H * 1.14 / sh)
@@ -93,7 +115,8 @@ def render(image: str, out: str, seconds: float, depth: str | None = None, seed:
     srcf = src.astype(np.float32)
 
     gx, gy = np.meshgrid(np.arange(W, dtype=np.float32), np.arange(H, dtype=np.float32))
-    n = int(round(seconds * FPS))
+    n = frames if frames else int(round(seconds * fps))
+    FPS_ = fps
 
     # fireflies over the darker / lower middle of the picture
     flies = []
@@ -105,11 +128,11 @@ def render(image: str, out: str, seconds: float, depth: str | None = None, seed:
     star_ph = rng.uniform(0, 6.28, len(stars))
     star_sp = rng.uniform(1.0, 2.6, len(stars))
 
-    cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS),
-           "-i", "-", "-c:v", "libx264", "-preset", preset, "-crf", str(crf), "-pix_fmt", "yuv420p", out]
+    cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(fps),
+           "-i", "-", *(["-vf", "vignette=PI/5"] if vignette else []), "-c:v", "libx264", "-preset", preset, "-crf", str(crf), "-pix_fmt", "yuv420p", out]
     ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for i in range(n):
-        t = i / FPS
+        t = i / FPS_
         k = 0.5 - 0.5 * math.cos(math.pi * i / max(1, n - 1))           # eased 0..1
         zoom = 1.0 + push * k
         cx = w / 2 + drift[0] * w * (k - 0.5)
