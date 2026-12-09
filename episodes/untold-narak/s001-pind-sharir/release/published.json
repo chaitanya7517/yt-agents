@@ -1,0 +1,20 @@
+{
+  "instagram": {
+    "media_id": "18027556754949587",
+    "url": "https://www.instagram.com/reel/Dgsr2TEqEyi/"
+  },
+  "youtube": {
+    "video_id": "BXsg5MAlZak",
+    "url": "https://youtube.com/shorts/BXsg5MAlZak",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "public",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "madeForKids": false,
+      "selfDeclaredMadeForKids": false
+    },
+    "at": "2026-12-09T14:27:53+00:00"
+  }
+}

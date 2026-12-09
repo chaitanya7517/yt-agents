@@ -1,0 +1,11 @@
+# Series tracker - updated by the agents (script / publish / poll). Safe to edit by hand.
+# next_poll = the question the LAST episode asked; its winner decides the next topic.
+series: ''
+episodes:
+- number: 1
+  slug: ep01-kachhua-chandni
+  title: चाँदनी झील का छोटा कछुआ 🌙 | दादी की कहानी | Hindi Bedtime Story for Sleep
+  youtube:
+    id: gFW9IJsfXlM
+    url: https://youtu.be/gFW9IJsfXlM
+    published: '2026-12-08'
