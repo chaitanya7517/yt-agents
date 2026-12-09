@@ -92,9 +92,10 @@ def count_votes(comments, n_options):
     votes, seen = {}, set()
     for c in comments:
         who = c.get("author")
-        if who in seen:
+        text = c.get("text", "")
+        if who in seen or ("1 =" in text and "2 =" in text):  # skip our own pinned poll comment
             continue
-        m = VOTE.search(c.get("text", ""))
+        m = VOTE.search(text)
         if m and 1 <= int(m.group(1)) <= n_options:
             seen.add(who)
             votes[m.group(1)] = votes.get(m.group(1), 0) + 1

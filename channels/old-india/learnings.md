@@ -26,3 +26,21 @@ The Analytics agent adds a dated section here after each review.
 - Thumbnail: a big human face + fire/light on the left with the collage tiles works best; check the face is not under the title.
 
 - Ep5 live (8 Dec 2026): https://youtu.be/2cjzKoR2orM  (Ep4 deleted by owner)
+
+## Competitor study (9 Dec 2026) - why we get no clicks
+Our numbers: Ep1 129 views (avg 1:45, 22%), Ep2 171 (1:02, 12%), Ep3 78 (1:09, 17%), Ep5 39. Ep5 poll: 0 real votes.
+Winners in the niche (small channels, 25-35K subs, AI visuals):
+- Itihaas Ki Kahani 100 (@itihaskikahani100): "1920 की सर्दी में लोग रजाई के बिना कैसे सोते थे?" 13M in 2 weeks, 17:48.
+- Story Plug Studio (@StoryPlugStudio): same topic copied, 6.5M; "1877 का महा अकाल" 2.6M; "100 साल पहले शादियाँ" 195k.
+- Most of their other videos get 1-5k: the TOPIC + THUMBNAIL decide everything.
+Winning formula:
+- Title: "[year ~100 yrs ago] में लोग बिना [modern thing] के [daily hardship] कैसे ...?" - grandparents' era, all-India
+  (UP/Bihar/Punjab/Rajasthan), seasonal (winter in Dec). Our "सन 1850 + one Maharashtra village" feels distant.
+- Thumbnail: ONE big cinematic photoreal scene (family/old man, warm lantern light), a strange object in the
+  middle (straw-rope "quilt"), HUGE bold text with black outline + red banner (3-4 words: "1920 की ठंड"),
+  a question line ("रज़ाई नहीं थी तो क्या करते थे?") and a red arrow at the mystery object. No collage, no thin text.
+- Hook (0-75 s): "1925 की बात सोचिए। दिसंबर की रात, 2 बजे, 3-4 डिग्री..." second person ("आप एक झोपड़ी में लेटे
+  हैं"), today-vs-then contrast, a burst of questions, then an OPEN LOOP: "वीडियो के आख़िर तक एक ऐसी चीज़ पता
+  चलेगी..." (paid off at ~4 min), subscribe ask at ~1:15, then real numbers (1921 census: 25 crore, 85-90% villages).
+- Soft background music under the whole narration ([संगीत] all through the transcript), cinematic photoreal
+  frames (not storybook), 15-18 min long.

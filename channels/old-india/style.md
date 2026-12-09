@@ -1,5 +1,20 @@
 # Style guide - Old India (मिट्टी के किस्से)
 
+## NEW DIRECTION from Ep6 (owner, 9 Dec 2026) - overrides older rules below where they clash
+Based on the competitor study in learnings.md (Itihaas Ki Kahani 100 / Story Plug Studio, 6-13M views).
+- Topic frame: "100 साल पहले (1920s) लोग बिना [आज की चीज़] के [रोज़ की मुश्किल] कैसे ...?" - all-India
+  village life (UP, Bihar, Punjab, Rajasthan, Maharashtra), seasonal when possible. Not "सन 1850, one village".
+- Length: 10-12 minutes (~1 image per 6-8 s, FAST living paintings stay).
+- Look: PHOTOREAL CINEMATIC (realistic people, film lighting, warm lantern/fire glow, mist, depth) - replaces storybook.
+- Music: soft cinematic background music under the whole narration (about -20 dB under voice, follows the mood,
+  royalty-free, no short repeating loop - the old tanpura loop is still banned).
+- Hook (first 75 s): "1925 की बात सोचिए..." second person, exact sensory detail (time, temperature), today-vs-then
+  contrast, a burst of questions, then an open loop ("वीडियो के आख़िर तक ... पता चलेगा") paid off later;
+  subscribe ask ~1:15; real numbers from research (census etc.).
+- Thumbnail: ONE big photoreal scene with a strange/mystery object, 3-4 HUGE words with black outline + red
+  banner ("1920 की ठंड"), one question line, red arrow at the object. No collage. Readable on a phone.
+- Title: question with year + "बिना X के", e.g. "100 साल पहले सर्दी में लोग बिना गीज़र के कैसे नहाते थे?"
+
 ## Format
 - 7-9 minutes, one theme per episode ("a day in a village, 1850", "a wedding in 1850", "games of old India").
 - Structure: hook (0-30 s) -> title card "सन ____" -> chapter preview montage -> 6-9 chapters -> warm ending + question for comments.
