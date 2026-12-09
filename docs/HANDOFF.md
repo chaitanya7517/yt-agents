@@ -1,5 +1,7 @@
 # Handoff - start of a new chat (read this first)
 
+**Step 0: `git pull --ff-only` (latest code), then read on.** If it fails, ask the owner; never reset or delete local work.
+
 Owner: Chaitanya. Talk in Hindi/Hinglish. Repo: github.com/chaitanya7517/yt-agents (public).
 Laptop: Windows, repo at `C:\Users\chaitanya nalawade\yt-agents`; owner runs commands (no shell for Claude there).
 Secrets only in the laptop `.env` - never ask for, print or commit tokens. Owner approves before every post.

@@ -3,7 +3,10 @@
 This repo produces and publishes YouTube videos for several channels with a team of agents.
 Owner: Chaitanya (QA/SDET engineer). Helper: Sakshi (new to laptops; talk to her in simple Hindi/Marathi).
 
-- New chat? Read `docs/HANDOFF.md` first (channels, state, token rules).
+- **New chat / new session: get the latest code before any other work.** Run `git pull --ff-only` on `main`, then start.
+  If it fails (local changes or different commits), do not reset, stash or delete anything: tell the owner what is different and ask.
+  In a chat that was left open for long, pull again before starting a new episode.
+- Then read `docs/HANDOFF.md` (channels, state, token rules).
 
 ## How work is organised
 - `channels/<slug>/` - one folder per channel: profile.yaml, style.md, voice.yaml, references.md, learnings.md, analytics/.
