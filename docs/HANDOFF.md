@@ -14,6 +14,10 @@ Secrets only in the laptop `.env` - never ask for, print or commit tokens. Owner
 | dadi-ki-kahaniyan (@DadiKiKahaniyanSleep) | YouTube | 12 min bedtime, slow living paintings | Gemini (Dadi chat) | Ep1 youtu.be/gFW9IJsfXlM |
 Plan: Untold Narak 1 Short/day; Mitti 2/week; Dadi 1-2/week. Each channel: `channels/<ch>/style.md`, `voice.yaml`, `learnings.md`.
 
+## Daily schedule (Claude app on the laptop -> "Scheduled")
+Narak every day 10:00, Mitti Mon/Wed/Fri 14:30, Dadi Tue/Thu/Sat 17:00. Each run follows `.claude/skills/daily-run` and stops at a
+finished video; the owner approves and posts. A run skips its channel while older work of that channel is not merged into main.
+
 ## How a video is made
 - Images + voice: Gemini Pro web app in the owner's built-in browser -> `.claude/skills/gemini-web` (scripts + failure table).
 - Saving the files is automatic on the laptop: `inbox start <ch> <ep>`, then `scripts/auto-save.bat` (details: gemini-web skill).
