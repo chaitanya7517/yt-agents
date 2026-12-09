@@ -53,6 +53,11 @@ Background sound is NOT from Gemini: Shorts get a soft generated drone in `ytage
 - Pane hidden -> file may stay `<uuid>.tmp`: then list Downloads once, match by size/mtime (WAV bytes ~ 48000 x seconds), stage the .tmp.
 - Check: contact sheet (ffmpeg xstack) for images; ffprobe duration for audio.
 
+## Account switches and reloads
+- The `/u/N/` number changes when the owner adds or switches accounts; open the chat id under each N until it loads.
+- A reload kills the loop: keep the job and the finished names in `localStorage` so it can resume (done in Ep6).
+- Files downloaded from a tab in the background can stay `.tmp` for a while; they normally get their name later.
+
 ## Known failures -> fix (add a row whenever a new one is solved)
 | Symptom | Cause | Fix |
 |---|---|---|

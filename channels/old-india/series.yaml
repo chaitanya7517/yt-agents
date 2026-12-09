@@ -31,3 +31,45 @@ episodes:
     options:
     - हमारे पूर्वज क्या खाते थे
     - पुराने ज़माने का आठवड़ी बाज़ार
+- number: 3
+  slug: ep03-athawadi-bazaar
+  title: 'पुराने ज़माने का आठवडी बाजार: जब एक दिन में बसता था पूरा गाँव'
+  summary: 'The weekly village market (athawadi bazaar) of the 1800s-1900s: travelling by bullock cart, spices and grain, farmers, potters and artisans, annas and trust-based trade with "ghaal", jalebi
+    and wooden toys, meeting relatives, the evening return, and how it compares with today.'
+  youtube:
+    id: zRli13UbJsA
+    url: https://youtu.be/zRli13UbJsA
+    published: '2026-12-05'
+  next_poll:
+    question: अगला एपिसोड आप चुनिए!
+    options:
+    - हमारे पूर्वज क्या खाते थे
+    - पुराने ज़माने के खेल
+- number: 5
+  slug: ep05-raat-bina-bijli
+  title: बिना बिजली के गाँव की रात कैसी होती थी? | सन 1850
+  summary: 'One night in 1850 Songaon without electricity: dusk rush, chakmak fire, diya with castor oil, early dinner, bhajan and chaupal stories, 4 pahar of night and the word pehredar, Ramoshi watchmen,
+    dangers (thieves, wolves - Sleeman), mashal and Dhruv tara, machan, sleeping under stars, dawn; India electricity 1879 / 1951 / 2018.'
+  youtube:
+    id: 2cjzKoR2orM
+    url: https://youtu.be/2cjzKoR2orM
+    published: '2026-12-08'
+  next_poll:
+    question: अगले एपिसोड में क्या देखें?
+    options:
+    - पुराने ज़माने के खेल
+    - बिना घड़ी के समय कैसे जानते थे
+- number: 6
+  slug: ep06-sardi-bina-geyser
+  title: '1925 की ठंड: गीज़र नहीं था, तो लोग नहाते कैसे थे? | 100 साल पहले की सर्दी'
+  summary: '100 years ago (1920s) winter baths without a geyser: sun first, oil massage, well water that feels warm (groundwater), chulha handa, ubtan/reetha/datun, Makar Sankranti dip and kalpvas, Kashmir
+    kangri, and the desi geyser - Maharashtra''s copper bamb.'
+  youtube:
+    id: HuLehdHzLhk
+    url: https://youtu.be/HuLehdHzLhk
+    published: '2026-12-09'
+  next_poll:
+    question: अगले एपिसोड में क्या देखें?
+    options:
+    - जब घड़ी नहीं थी, लोग समय कैसे जानते थे?
+    - 100 साल पहले ₹1 में क्या-क्या आता था?

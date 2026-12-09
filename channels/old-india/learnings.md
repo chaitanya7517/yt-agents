@@ -44,3 +44,12 @@ Winning formula:
   चलेगी..." (paid off at ~4 min), subscribe ask at ~1:15, then real numbers (1921 census: 25 crore, 85-90% villages).
 - Soft background music under the whole narration ([संगीत] all through the transcript), cinematic photoreal
   frames (not storybook), 15-18 min long.
+
+## Ep6 sardi-bina-geyser (9 Dec 2026) - first episode in the new direction
+- Live: https://youtu.be/HuLehdHzLhk (9:52, photoreal, music, thumbnail B). Check click rate and retention from 11 Dec
+  against Ep1-Ep5 (12-22% watched) before deciding on Ep7.
+- Music: 2 original instrumental tracks (~3 min each) from the Gemini app ("Create music: ..."), crossfaded to
+  audio/music.wav; volume 0.22 + ducking = about 19 dB under the voice.
+- Pictures: Gemini Pro gives 2720 px; describe each person in full in every prompt; render keeps 0.9 of the frame.
+- Close-up points come from the episode's focus.json (the automatic guess mistakes mud walls for skin).
+- Local render needs requirements.txt + opencv-python-headless; ~45 min for 10 min of video with 5-6 jobs (YTA_JOBS).

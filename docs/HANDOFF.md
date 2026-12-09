@@ -8,7 +8,7 @@ Secrets only in the laptop `.env` - never ask for, print or commit tokens. Owner
 | Channel | Where | Format | Voice | Last post |
 |---|---|---|---|---|
 | untold-narak ("Untold Story of Narak" + IG @untold.narak) | YouTube Shorts + Instagram Reels | 45 s, 9:16, "भोला की यमलोक यात्रा" cartoon cast, word captions | Gemini Puck (slower) | S001 pind-sharir: youtube.com/shorts/0QCrAdGhPHA , instagram.com/reel/Dgsr2TEqEyi |
-| old-india "मिट्टी के किस्से" (@MittiKeKisseHindi) | YouTube | 5-6 min, FAST living paintings | Gemini Charon | Ep5 youtu.be/2cjzKoR2orM (poll comment: owner pins) |
+| old-india "मिट्टी के किस्से" (@MittiKeKisseHindi) | YouTube | 10-12 min, photoreal FAST living paintings + soft music (from Ep6) | Gemini Charon | Ep6 youtu.be/HuLehdHzLhk (poll comment: owner pins) |
 | dadi-ki-kahaniyan (@DadiKiKahaniyanSleep) | YouTube | 12 min bedtime, slow living paintings | Gemini (Dadi chat) | Ep1 youtu.be/gFW9IJsfXlM |
 Plan: Untold Narak 1 Short/day; Mitti 2/week; Dadi 1-2/week. Each channel: `channels/<ch>/style.md`, `voice.yaml`, `learnings.md`.
 
