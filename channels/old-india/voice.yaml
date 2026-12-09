@@ -2,7 +2,7 @@
 # Owner choice (2026-12-08): Gemini app voice "A" - deep, warm, trustworthy documentary narrator (man, ~40-45),
 # slightly slower than normal, short pause at every "...".
 engine: gemini-app (Task chat, Pro account /u/1/)
-chat: https://gemini.google.com/u/1/app/f7dd131286bf92da   # keep using THIS chat so the voice stays the same
+chat: https://gemini.google.com/u/0/app/f7dd131286bf92da   # keep using THIS chat so the voice stays the same
 prompt: 'Bilkul ISI "Audio A" wali awaaz, raftaar aur andaz mein PART n ka audio file banao. Shabd bilkul wahi, kuch add/skip mat karo.'
 speaker: gemini-documentary-A   # Gemini named it "Charon" (part 2 note)
 language: hi-IN

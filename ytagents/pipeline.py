@@ -184,7 +184,8 @@ def thumbnail(e: Episode):
             outs.append(out)
             continue
         th.make(e.path("images", f"{v['image']}.png"), v["lines"], out, side=v.get("side", "left"),
-                badge=v.get("badge"), zoom=v.get("zoom", 1.0), focus=tuple(v.get("focus", (0.5, 0.5))))
+                badge=v.get("badge"), zoom=v.get("zoom", 1.0), focus=tuple(v.get("focus", (0.5, 0.5))),
+                banner=v.get("banner"), arrow=v.get("arrow"))
         outs.append(out)
     chosen = d.get("thumbnail_choice", "A")
     subprocess.run(["cp", str(e.path("release", f"thumbnail_{chosen}.jpg")), str(e.path("release", "thumbnail.jpg"))], check=True)

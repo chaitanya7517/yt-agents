@@ -4,10 +4,10 @@ language: hi
 audience: "Hindi/Marathi viewers 18-55 who like history, nostalgia and village life; many watch on phones"
 promise: "Walk through one real day of old India, as if you were there"
 made_for_kids: false
-contains_synthetic_media: false   # illustrated scenes, not realistic footage
+contains_synthetic_media: true    # from Ep6: photoreal AI scenes of people -> YouTube "altered or synthetic content" disclosure
 
 video:
-  minutes: 8
+  minutes: 10       # owner 2026-12-09: 10-12 min
   fps: 25
   crossfade: 0.6
   vignette: true
@@ -19,14 +19,13 @@ video:
   crf: 23            # final file quality; 23 = about half the size of 20, looks the same after YouTube re-encodes
 
 image_style: >-
-  Hand-drawn storybook illustration: fine ink outlines with warm watercolour and gouache washes, sepia and
-  earthy palette (ochre, rust, terracotta, soft gold), gentle paper texture, soft warm light, original
-  characters, 1850s rural Maharashtra (mud houses with red clay tiles, nauvari sarees, white dhoti and pheta
-  turbans, brass and clay pots), historically believable, 16:9, no text. Match channels/old-india/style_refs/.
-use_style_anchor: true
+  Photorealistic cinematic film still (owner 2026-12-09, from Ep6): 1920s rural India (all regions), realistic
+  original people, natural light, soft winter mist, warm golden lantern/fire/sun tones, 35mm, shallow depth of
+  field, rich texture, 16:9, no text, no modern objects. Storybook look (Ep1-Ep5) is retired.
+use_style_anchor: false
 
 music:
-  enabled: false   # owner, 3 Dec 2026: no background music (the tanpura plucks were distracting) - narration only
+  enabled: true    # owner 2026-12-09: soft cinematic music under narration (tanpura loop still banned); set file: below
   sa: 130.81       # synthesized tanpura drone (used only if enabled)
   step: 1.15
   volume: 0.22

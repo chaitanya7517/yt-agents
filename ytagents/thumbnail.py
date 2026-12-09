@@ -15,8 +15,10 @@ def _esc(p):
     return str(p).replace("\\", "/").replace(":", "\\:")
 
 
-def make(image, lines, out_path, side="left", accent="&H0000D7FF", badge=None, zoom=1.0, focus=(0.5, 0.5)):
-    """lines: 1-3 short lines (2-4 words each). accent: ASS colour &H00BBGGRR (default gold-yellow)."""
+def make(image, lines, out_path, side="left", accent="&H0000D7FF", badge=None, zoom=1.0, focus=(0.5, 0.5),
+         banner=None, arrow=None):
+    """lines: 1-3 short lines (2-4 words each). accent: ASS colour &H00BBGGRR (default gold-yellow).
+    banner: index of the line drawn as white text on a red strip. arrow: [x1, y1, x2, y2] red arrow (tip at x2,y2)."""
     w, h = 1280, 720
     align = 7 if side == "left" else 9
     x = 60 if side == "left" else w - 60
@@ -35,8 +37,24 @@ def make(image, lines, out_path, side="left", accent="&H0000D7FF", badge=None, z
     for i, line in enumerate(lines[:3]):
         col = accent if i == 1 else "&H00FFFFFF"
         fs = sizes[i] if len(line) <= 10 else max(90, int(sizes[i] * 10 / len(line) * 1.2))
-        ass.append(rf"Dialogue: 0,0:00:00.00,0:00:05.00,T,,0,0,0,,{{\an{align}\pos({x},{y})\fs{fs}\c{col}}}{line}")
+        if banner is not None and i == banner:  # white words on a solid red strip ("रज़ाई नहीं थी" style)
+            fs = min(fs, 92)
+            ass.append(rf"Dialogue: 1,0:00:00.00,0:00:05.00,B,,0,0,0,,{{\an{align}\pos({x},{y + 10})\fs{fs}\bord14}}{line}")
+            y += int(fs * 1.5)
+            continue
+        ass.append(rf"Dialogue: 0,0:00:00.00,0:00:05.00,T,,0,0,0,,{{\an{align}\pos({x},{y})\fs{fs}\c{col}\bord10}}{line}")
         y += int(fs * 1.22)
+    if arrow:  # thick red arrow with a white rim, from (x1,y1) to the tip (x2,y2), in 1280x720 pixels
+        import math
+        x1, y1, x2, y2 = arrow
+        L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L; nx, ny = -uy, ux
+        sw, hw, hl = 13, 40, 62  # shaft half-width, head half-width, head length
+        bx, by = x2 - ux * hl, y2 - uy * hl
+        pts = [(x1 + nx * sw, y1 + ny * sw), (bx + nx * sw, by + ny * sw), (bx + nx * hw, by + ny * hw), (x2, y2),
+               (bx - nx * hw, by - ny * hw), (bx - nx * sw, by - ny * sw), (x1 - nx * sw, y1 - ny * sw)]
+        draw = "m " + " l ".join(f"{int(a)} {int(b)}" for a, b in pts)
+        ass.append(r"Dialogue: 2,0:00:00.00,0:00:05.00,T,,0,0,0,,"
+                   rf"{{\an7\pos(0,0)\p1\bord5\shad3\c&H001818E0&\3c&H00FFFFFF&}}{draw}{{\p0}}")
     with tempfile.TemporaryDirectory() as td:
         ap = Path(td) / "t.ass"
         ap.write_text("\n".join(ass) + "\n", encoding="utf-8")
