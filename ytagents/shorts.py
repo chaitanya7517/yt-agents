@@ -133,7 +133,7 @@ def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, deta
     print(f"OK {outdir / 'short.mp4'} ({dur:.1f}s)")
 
 
-def publish(channel, ep, video=None, only=None, yes=False):
+def publish(channel, ep, video=None, only=None, yes=False, force=False):
     """Upload an APPROVED Short to YouTube and as a Reel to Instagram (needs `gh` logged in for the public link)."""
     import datetime as dt
     e = ROOT / "episodes" / channel / ep
@@ -150,6 +150,8 @@ def publish(channel, ep, video=None, only=None, yes=False):
     if not yes and input("Post this? [y/N] ").strip().lower() != "y":
         raise SystemExit("Cancelled.")
     done = json.loads((rel / "published.json").read_text()) if (rel / "published.json").exists() else {}
+    if force and only == "youtube":
+        done.pop("youtube", None)   # owner deleted the broken upload in Studio; upload again
     if only in (None, "youtube") and "youtube" not in done:
         from .youtube import YouTube
         from .config import profile

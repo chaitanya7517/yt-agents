@@ -93,6 +93,7 @@ def main(argv=None):
     s = sub.add_parser("publish-short", help="post an APPROVED Short to YouTube + Instagram Reel")
     s.add_argument("channel"); s.add_argument("episode"); s.add_argument("--video"); s.add_argument("--only", choices=["youtube", "insta"])
     s.add_argument("--yes", action="store_true", help="no question (for a scheduled run the owner set up)")
+    s.add_argument("--force", action="store_true", help="with --only youtube: upload again after deleting the old one")
     s = sub.add_parser("insta-stats", help="recent Instagram posts with views/likes/comments/saves/shares")
     s.add_argument("channel")
     s = ep_cmd("publish-insta", "publish the episode's video as an Instagram Reel (needs a public video URL)")
@@ -125,7 +126,7 @@ def main(argv=None):
         return
     if a.cmd == "publish-short":
         from .shorts import publish as publish_short
-        publish_short(a.channel, a.episode, video=a.video, only=a.only, yes=a.yes)
+        publish_short(a.channel, a.episode, video=a.video, only=a.only, yes=a.yes, force=a.force)
         return
     if a.cmd == "short":
         from .shorts import build as build_short

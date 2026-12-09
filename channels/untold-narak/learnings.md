@@ -22,3 +22,6 @@
   headroom 1.06 (whole character in frame). Encode raised to ~10 Mbps (Instagram looked soft at 4.5 Mbps).
 - Gemini refused a prompt with a burning pyre ("chita") - use "diyon ki roshni / dhuan" instead.
 - Instagram public link: file pushed to the repo's `reels` branch (owner's laptop has no `gh`).
+- S001 YouTube upload got stuck in "processing" (the first publish run crashed mid-upload; the half-uploaded video was
+  then found by title and reused). Fix: delete it in Studio, `publish-short ... --only youtube --force`. Lesson: if a
+  publish run crashes during the YouTube upload, delete that video before running again.
