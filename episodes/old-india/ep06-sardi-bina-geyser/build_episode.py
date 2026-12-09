@@ -25,6 +25,21 @@ OVERLAYS = {  # paragraph key -> big on-screen word/number (Title style)
     "C8_BAMB_REVEAL": "बंब = देसी गीज़र",
 }
 
+META = {
+    "title": "1925 की ठंड: गीज़र नहीं था, तो लोग नहाते कैसे थे? | 100 साल पहले की सर्दी",
+    "privacy": "private",
+    "description": """1925 की बात सोचिए... पौष की सुबह, घना कोहरा, और सामने पीतल के लोटे में बर्फ़ जैसा पानी। न गीज़र, न बिजली, न साबुन। तो 100 साल पहले लोग सर्दी में नहाते कैसे थे? 🥶
+
+इस वीडियो में देखिए: धूप में रखे पानी के बर्तन, नहाने से पहले तेल मालिश, सर्दी में भी गुनगुना लगने वाला कुएँ का पानी और उसका विज्ञान, चूल्हे का हंडा, साबुन की जगह उबटन, रीठा और शिकाकाई, संगम की ठंडी डुबकी, कश्मीर की कांगड़ी... और आख़िर में वो तांबे का 'देसी गीज़र' जिसका बिल कभी नहीं आया।
+
+💬 आपके घर में सर्दी में नहाने का कौन-सा देसी तरीका था? कमेंट में ज़रूर लिखिए।
+
+स्रोत (कुछ): 1921 जनगणना (MoSPI; PARI library), गाँवों में बिजली 1947 (Business Insider India; अलग-अलग स्रोतों में संख्या अलग है), Mysore Sandal Soap (Wikipedia), पुणे के तांबट कारीगर (Dastkari Haat Samiti / Google Arts & Culture), हंडे (Kodava heritage), Magh Mela और Kangri (Wikipedia)।
+किरदार काल्पनिक हैं; तस्वीरें, आवाज़ और संगीत AI की मदद से बनाए गए हैं।""",
+    "tags": ["100 saal pehle", "1925 ki thand", "purane zamane ki sardi", "bina geyser", "old india", "100 साल पहले का भारत",
+             "पुराने ज़माने की सर्दी", "देसी गीज़र", "copper bamb", "village life hindi", "desi jugaad", "indian history hindi"],
+}
+
 OUTRO = 12.0
 THUMBS = [
     {"image": "TH_WELL", "lines": ["1925 की ठंड", "गीज़र नहीं था", "तो नहाते कैसे थे?"], "banner": 1,
@@ -61,7 +76,7 @@ def prep():
                        "that feels warm (groundwater), chulha handa, ubtan/reetha/datun, Makar Sankranti dip and "
                        "kalpvas, Kashmir kangri, and the desi geyser - Maharashtra's copper bamb.",
             "next_poll": src["next_poll"]},
-        "thumbnail": THUMBS, "thumbnail_choice": "A",
+        "meta": META, "thumbnail": THUMBS, "thumbnail_choice": "B",
         "voice": {"engine": "gemini-app voice A (Charon)", "parts": 4, "gap": 0.6},
     })
     p.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")

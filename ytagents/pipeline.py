@@ -271,9 +271,10 @@ def qa(e: Episode):
     fdir = e.path("build", "qa")
     fdir.mkdir(exist_ok=True)
     times = [vd * (i + 0.5) / 16 for i in range(16)]
-    rnd.frames(video, times, fdir, 480)
+    for k, f in enumerate(rnd.frames(video, times, fdir, 480)):  # numbered names: Windows ffmpeg has no glob input
+        f.replace(fdir / f"q_{k:02d}.jpg")
     sheet = e.path("build", "qa_sheet.jpg")
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-pattern_type", "glob", "-i", str(fdir / "f_*.jpg"),
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(fdir / "q_%02d.jpg"),
                     "-vf", "tile=4x4:padding=6", "-frames:v", "1", str(sheet)], check=True)
     rep = [f"# QA report - {e.slug}", f"_{dt.datetime.now():%Y-%m-%d %H:%M}_", "",
            "## Problems" if problems else "## Problems\nNone found by the automatic checks.",
