@@ -16,9 +16,10 @@ def _esc(p):
 
 
 def make(image, lines, out_path, side="left", accent="&H0000D7FF", badge=None, zoom=1.0, focus=(0.5, 0.5),
-         banner=None, arrow=None):
+         banner=None, arrow=None, sizes=None):
     """lines: 1-3 short lines (2-4 words each). accent: ASS colour &H00BBGGRR (default gold-yellow).
-    banner: index of the line drawn as white text on a red strip. arrow: [x1, y1, x2, y2] red arrow (tip at x2,y2)."""
+    banner: index of the line drawn as white text on a red strip. arrow: [x1, y1, x2, y2] red arrow (tip at x2,y2).
+    sizes: own font size per line (else automatic)."""
     w, h = 1280, 720
     align = 7 if side == "left" else 9
     x = 60 if side == "left" else w - 60
@@ -33,12 +34,14 @@ def make(image, lines, out_path, side="left", accent="&H0000D7FF", badge=None, z
     if badge:
         ass.append(rf"Dialogue: 1,0:00:00.00,0:00:05.00,B,,0,0,0,,{{\an{align}\pos({x},{y - 25})}}{badge}")
         y += 70
-    sizes = [150, 165, 125]
+    own, sizes = sizes, [150, 165, 125]
     for i, line in enumerate(lines[:3]):
-        col = accent if i == 1 else "&H00FFFFFF"
+        col = accent if i == (0 if banner is not None else 1) else "&H00FFFFFF"
         fs = sizes[i] if len(line) <= 10 else max(90, int(sizes[i] * 10 / len(line) * 1.2))
+        if own:
+            fs = own[i]
         if banner is not None and i == banner:  # white words on a solid red strip ("रज़ाई नहीं थी" style)
-            fs = min(fs, 92)
+            fs = fs if own else min(fs, 92)
             ass.append(rf"Dialogue: 1,0:00:00.00,0:00:05.00,B,,0,0,0,,{{\an{align}\pos({x},{y + 10})\fs{fs}\bord14}}{line}")
             y += int(fs * 1.5)
             continue

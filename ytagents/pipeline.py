@@ -130,6 +130,8 @@ def music(e: Episode):
         return
     if m.get("file"):
         track = ROOT / m["file"]
+    elif not track.exists() and not m.get("tanpura", True):
+        raise SystemExit(f"No music file: put a track at {track} (tanpura is off for this channel)")
     elif not track.exists():
         audio.tanpura(track, audio.duration(voice_wav) + 3, sa=m.get("sa", 130.81), step=m.get("step", 1.15))
     audio.mix(voice_wav, track, e.path("audio", "mix.wav"), m.get("volume", 0.22), m.get("loudness", -15))
@@ -185,7 +187,7 @@ def thumbnail(e: Episode):
             continue
         th.make(e.path("images", f"{v['image']}.png"), v["lines"], out, side=v.get("side", "left"),
                 badge=v.get("badge"), zoom=v.get("zoom", 1.0), focus=tuple(v.get("focus", (0.5, 0.5))),
-                banner=v.get("banner"), arrow=v.get("arrow"))
+                banner=v.get("banner"), arrow=v.get("arrow"), sizes=v.get("sizes"))
         outs.append(out)
     chosen = d.get("thumbnail_choice", "A")
     subprocess.run(["cp", str(e.path("release", f"thumbnail_{chosen}.jpg")), str(e.path("release", "thumbnail.jpg"))], check=True)

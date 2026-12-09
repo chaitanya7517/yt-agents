@@ -104,12 +104,16 @@ def render(image: str, out: str, seconds: float, depth: str | None = None, seed:
            fireflies: int = 26, water_amp: float = 2.2, sway_amp: float = 3.0, crf: int = 18,
            preset: str = "medium", fade: float = 0.0, fps: int = FPS, frames: int | None = None,
            vignette: bool = False, energy: float = 0.0, embers: int = 0, size: tuple[int, int] | None = None,
-           detail_zoom: float = 1.35, detail_span: float = 0.18, headroom: float = 1.14) -> None:
+           detail_zoom: float = 1.35, detail_span: float = 0.18, headroom: float = 1.14,
+           focus: list | None = None, keep: float = 1.0) -> None:
     """energy > 0 = fast documentary mode: the shot is cut into ~4 s segments (wide -> details), each with a quicker
     push/pan and a small punch-in "kick" at the cut. embers = sparks rising from fires/lamps."""
     W, H = size or (W0, H0)   # size=(1080, 1920) for vertical Shorts/Reels
     rng = np.random.default_rng(seed)
-    src = trim_paper(cv2.imread(image))
+    # focus = [[x, y], ...] (0-1): points for the close-up cuts, instead of guessing.
+    # keep = part of the picture kept from the top-left (0.9 leaves out the mark in the bottom-right corner).
+    src = cv2.imread(image)
+    src = src[:round(src.shape[0] * keep), :round(src.shape[1] * keep)] if keep < 1 else trim_paper(src)
     # fit the picture to 16:9 with ~12% headroom for the camera move
     sh, sw = src.shape[:2]
     scale = max(W * headroom / sw, H * headroom / sh)
@@ -153,6 +157,8 @@ def render(image: str, out: str, seconds: float, depth: str | None = None, seed:
             pts.append((x / w, max(0.2, y / h - 0.06)))   # a little above the detail: heads, not knees
             cv2.circle(d2, (int(x), int(y)), int(w * 0.22), 0, -1)
         seg_len = max(3.0, 4.6 - 1.2 * energy)
+        if focus:
+            pts = [(x / keep, y / keep) for x, y in focus]
         nseg = max(1, int(round(n / (seg_len * fps))))
         segs = []
         for j in range(nseg):

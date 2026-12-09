@@ -30,12 +30,46 @@ def _fa():
 ICON = {"like": "", "share": "", "bell": "", "cursor": "", "check": "", "play": ""}
 
 
+_SPRITES = {}
+
+
+def _sprite(text, size):
+    """White Devanagari text as an alpha mask, drawn by libass (same shaping engine as the subtitles)."""
+    key = (text, size)
+    if key not in _SPRITES:
+        import tempfile
+        w, h = int(len(text) * size * 1.2) + 200, size * 4
+        esc = lambda q: str(q).replace("\\", "/").replace(":", "\\:")
+        with tempfile.TemporaryDirectory() as td:
+            ap, pp = Path(td) / "t.ass", Path(td) / "t.png"
+            ap.write_text(
+                f"[Script Info]\nScriptType: v4.00+\nPlayResX: {w}\nPlayResY: {h}\n\n[V4+ Styles]\n"
+                "Format: Name, Fontname, Fontsize, PrimaryColour, Bold, Spacing, BorderStyle, Outline, Shadow, Alignment, Encoding\n"
+                f"Style: T,Noto Sans Devanagari,{size * 1.36:.1f},&H00FFFFFF,1,0,1,0,0,5,1\n\n[Events]\n"
+                "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
+                f"Dialogue: 0,0:00:00.00,0:00:05.00,T,,0,0,0,,{text}\n", encoding="utf-8")
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", f"color=black:s={w}x{h}", "-vf",
+                            f"ass='{esc(ap)}':fontsdir='{esc(FONTS)}':shaping=complex", "-frames:v", "1", str(pp)], check=True)
+            m = Image.open(pp).convert("L")
+            _SPRITES[key] = m.crop(m.getbbox())
+    return _SPRITES[key]
+
+
+def _htext(img, xy, text, size, fill, anchor="la"):
+    """Draw Hindi text on an RGBA image. anchor "la" = left/top, "mm" = centre."""
+    m = _sprite(text, size)
+    x, y = (xy[0] - m.width / 2, xy[1] - m.height / 2) if anchor == "mm" else xy
+    lay = Image.new("RGBA", m.size, tuple(fill[:3]) + (0,))
+    lay.putalpha(m.point(lambda v: v * fill[3] // 255))
+    img.alpha_composite(lay, (max(0, int(x)), max(0, int(y))))
+
+
 def _font(size):
     return ImageFont.truetype(str(FONTS / "NotoSansDevanagari-Bold.ttf"), size, layout_engine=ImageFont.Layout.RAQM)
 
 
 def _latin(size):
-    for f in ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", str(FONTS / "NotoSansDevanagari-Bold.ttf")]:
+    for f in ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "C:/Windows/Fonts/arialbd.ttf", str(FONTS / "NotoSansDevanagari-Bold.ttf")]:
         try:
             return ImageFont.truetype(f, size)
         except OSError:
@@ -76,7 +110,7 @@ class Card:
         self.s = scale
         self.logo = _circle_logo(logo, int(130 * scale))
         self.name, self.handle = name, handle
-        self.f_name, self.f_handle, self.f_btn = _font(int(46 * scale)), _latin(int(26 * scale)), _font(int(38 * scale))
+        self.f_name, self.f_handle, self.f_btn = int(46 * scale), _latin(int(26 * scale)), int(38 * scale)
         self.f_icon = _icon(int(46 * scale))
         self.w, self.h = int(1180 * scale), int(180 * scale)
         # button geometry (relative to card)
@@ -97,7 +131,7 @@ class Card:
         d = ImageDraw.Draw(img)
         d.rounded_rectangle((0, 0, self.w - 1, self.h - 12), radius=int(40 * s), fill=(28, 22, 18, 235), outline=(214, 170, 92, 255), width=3)
         img.alpha_composite(self.logo, (int(22 * s), int(14 * s)))
-        d.text((int(175 * s), int(22 * s)), self.name, font=self.f_name, fill=(255, 236, 200, 255))
+        _htext(img, (int(175 * s), int(26 * s)), self.name, self.f_name, (255, 236, 200, 255))
         d.text((int(178 * s), int(92 * s)), self.handle, font=self.f_handle, fill=(210, 200, 185, 255))
 
         def btn(box, icon, on, key):
@@ -121,14 +155,14 @@ class Card:
         b = (cx - bw / 2, cy - bh / 2, cx + bw / 2, cy + bh / 2)
         if subscribed:
             _pill(d, b, (90, 84, 78, 255))
-            d.text((cx - 30 * s, cy), "सब्सक्राइब्ड", font=self.f_btn, fill=(235, 235, 235, 255), anchor="mm")
+            _htext(img, (cx - 30 * s, cy), "सब्सक्राइब्ड", self.f_btn, (235, 235, 235, 255), "mm")
             bell = Image.new("RGBA", (int(70 * s), int(70 * s)))
             ImageDraw.Draw(bell).text((35 * s, 35 * s), ICON["bell"], font=_icon(int(38 * s)), fill=(255, 210, 90, 255), anchor="mm")
             bell = bell.rotate(bell_angle, resample=Image.BICUBIC)
             img.alpha_composite(bell, (int(b[2] - 82 * s), int(cy - 35 * s)))
         else:
             _pill(d, b, (204, 0, 0, 255))
-            d.text((cx, cy), "सब्सक्राइब", font=self.f_btn, fill=(255, 255, 255, 255), anchor="mm")
+            _htext(img, (cx, cy), "सब्सक्राइब", self.f_btn, (255, 255, 255, 255), "mm")
         return img
 
 
@@ -186,7 +220,7 @@ def end_frames(out_dir: Path, logo, name, handle, thumb, thumb_label, dur=9.0):
     out_dir.mkdir(parents=True)
     big = _circle_logo(logo, 300)
     th = Image.open(thumb).convert("RGB").resize((720, 405), Image.LANCZOS)
-    f_name, f_small, f_btn, f_lbl, f_handle = _font(70), _font(36), _font(46), _font(40), _latin(32)
+    f_name, f_small, f_btn, f_lbl, f_handle = 70, 36, 46, 40, _latin(32)
     cur = _cursor(72)
     n = int(dur * FPS)
     for i in range(n):
@@ -197,15 +231,15 @@ def end_frames(out_dir: Path, logo, name, handle, thumb, thumb_label, dur=9.0):
         # left: channel
         lx = int(170 - (1 - a) * 200)
         frame.alpha_composite(big, (lx + 120, 190))
-        d.text((lx + 270, 530), name, font=f_name, fill=(255, 236, 200, int(255 * a)), anchor="mm")
+        _htext(frame, (lx + 270, 530), name, f_name, (255, 236, 200, int(255 * a)), "mm")
         d.text((lx + 270, 600), handle, font=f_handle, fill=(210, 200, 185, int(255 * a)), anchor="mm")
         subscribed = t >= 2.6
         k = 0.92 if 2.5 <= t < 2.65 else 1.0
         bx, by, bw, bh = lx + 270, 700, 380 * k, 100 * k
         box = (bx - bw / 2, by - bh / 2, bx + bw / 2, by + bh / 2)
         _pill(d, box, (90, 84, 78, int(255 * a)) if subscribed else (204, 0, 0, int(255 * a)))
-        d.text((bx, by), "सब्सक्राइब्ड" if subscribed else "सब्सक्राइब", font=f_btn, fill=(255, 255, 255, int(255 * a)), anchor="mm")
-        d.text((lx + 270, 800), "लाइक   शेयर   सब्सक्राइब", font=f_small, fill=(255, 210, 90, int(255 * a)), anchor="mm")
+        _htext(frame, (bx, by), "सब्सक्राइब्ड" if subscribed else "सब्सक्राइब", f_btn, (255, 255, 255, int(255 * a)), "mm")
+        _htext(frame, (lx + 270, 800), "लाइक  ·  शेयर  ·  सब्सक्राइब", f_small, (255, 210, 90, int(255 * a)), "mm")
         # right: next/previous video box
         rx = int(1000 + (1 - a) * 200)
         d.rounded_rectangle((rx - 12, 228, rx + 732, 645), radius=18, fill=(214, 170, 92, int(255 * a)))
@@ -217,7 +251,7 @@ def end_frames(out_dir: Path, logo, name, handle, thumb, thumb_label, dur=9.0):
             cx, cy = rx + 360, 442
             d2.ellipse((cx - 55, cy - 55, cx + 55, cy + 55), fill=(204, 0, 0, int(230 * a)))
             d2.text((cx + 6, cy), ICON["play"], font=_icon(50), fill=(255, 255, 255, int(255 * a)), anchor="mm")
-        d.text((rx + 360, 700), thumb_label, font=f_lbl, fill=(255, 236, 200, int(255 * a)), anchor="mm")
+        _htext(frame, (rx + 360, 700), thumb_label, f_lbl, (255, 236, 200, int(255 * a)), "mm")
         if 1.4 <= t <= 3.4:
             p = _lerp((W * 0.55, H * 0.95), (bx, by), _ease((t - 1.4) / 1.0))
             frame.alpha_composite(cur, (int(p[0] - 8), int(p[1] - 4)))

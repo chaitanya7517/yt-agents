@@ -10,12 +10,13 @@ video:
   minutes: 10       # owner 2026-12-09: 10-12 min
   fps: 25
   crossfade: 0.6
-  vignette: true
+  vignette: false          # off from Ep6: photoreal pictures get too dark on phones
   style: living           # owner 2026-12-08: living paintings, FAST mode (cuts to faces/details every ~3.5 s, punch-ins, sparks)
   living_energy: 1.0
   living_embers: 14
   living_fireflies: 0
   living_water_amp: 0
+  living_keep: 0.9         # photoreal Gemini pictures: frame without the bottom-right corner
   crf: 23            # final file quality; 23 = about half the size of 20, looks the same after YouTube re-encodes
 
 image_style: >-
@@ -25,14 +26,15 @@ image_style: >-
 use_style_anchor: false
 
 music:
-  enabled: true    # owner 2026-12-09: soft cinematic music under narration (tanpura loop still banned); set file: below
+  enabled: true    # owner 2026-12-09: soft cinematic music under narration (tanpura loop still banned); track = <episode>/audio/music.wav
+  tanpura: false   # never synthesize the old loop
   sa: 130.81       # synthesized tanpura drone (used only if enabled)
   step: 1.15
   volume: 0.22
   loudness: -15
 
 subtitles:
-  size: 58
+  size: 84                 # bigger from Ep6: readable on phones
   accent: "&H0066E0FF"
 
 youtube:

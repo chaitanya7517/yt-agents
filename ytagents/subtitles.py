@@ -110,9 +110,9 @@ def build(ep, style=None):
     if poll and poll.get("options") and "t" in poll:
         q = poll.get("question", "अगला एपिसोड आप चुनिए")
         opts = r"\N".join(f"{i+1} · {o}" for i, o in enumerate(poll["options"]))
-        out += event(poll["t"], poll["t"] + poll.get("dur", 9), "Chapter", fade + q, layer=2)
+        out += event(poll["t"], poll["t"] + poll.get("dur", 9), "Chapter", fade + r"{\fs112}" + q, layer=2)
         out += event(poll["t"] + 0.4, poll["t"] + poll.get("dur", 9), "Small",
-                     fade + r"{\pos(960,560)\fs64}" + opts + r"\N{\fs48}कमेंट में 1 या 2 लिखिए", layer=2)
+                     fade + r"{\pos(960,520)\fs104}" + opts + r"\N{\fs80}कमेंट में 1 या 2 लिखिए", layer=2)
     end = ep.get("end_card")
     if end:
         out += event(end["t"], end["t"] + end.get("dur", 7.5), "Title", r"{\fad(400,600)\fs90}" + end["text"], layer=2)

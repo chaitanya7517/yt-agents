@@ -25,6 +25,20 @@ OVERLAYS = {  # paragraph key -> big on-screen word/number (Title style)
     "C8_BAMB_REVEAL": "बंब = देसी गीज़र",
 }
 
+OUTRO = 12.0
+THUMBS = [
+    {"image": "TH_WELL", "lines": ["1925 की ठंड", "गीज़र नहीं था", "तो नहाते कैसे थे?"], "banner": 1,
+     "sizes": [205, 160, 128], "zoom": 1.22, "focus": [1.0, 0.3], "arrow": [590, 640, 735, 500]},
+    {"image": "TH_BAMB", "lines": ["1925 की ठंड", "गीज़र नहीं था", "तो नहाते कैसे थे?"], "banner": 1,
+     "sizes": [205, 160, 128], "zoom": 1.2, "focus": [1.0, 0.65], "arrow": [560, 655, 705, 535]},
+    {"image": "C8_BAMB_INSIDE", "lines": ["ये क्या है?", "सौ साल पुराना", "देसी गीज़र"], "banner": 1,
+     "sizes": [200, 140, 180], "zoom": 1.1, "focus": [0.3, 0.4]},
+]
+
+IMG = {"H01_DAWN_FOG": "H01b", "H02_LOTA_ICE": "H02b", "H03_NO_GEYSER": "H03b", "H04_TODAY": "H04b",  # 2720 px versions
+       "H05_QUESTIONS": "H05b", "H06_OPENLOOP": "H06b", "H08_RECAP": "H08b", "C5_UBTAN_APPLY": "C5_UBTAN_APPLYb"}
+FOCUS = json.loads((E / "focus.json").read_text(encoding="utf-8")) if (E / "focus.json").exists() else {}  # close-up points
+
 
 def prep():
     p = E / "episode.json"
@@ -36,16 +50,18 @@ def prep():
         "paragraphs": [{"text": t} for _, t, _ in src["paras"]],
         "mutes": [],
         "chapters": [{"para": i, "title": t, "card": False} for i, t in src["chapters"]],
-        "overlays": [{"para": keys.index(k), "offset": 1.0, "dur": 4.0, "style": "Title", "text": t}
+        "overlays": [{"para": keys.index(k), "offset": 1.0, "dur": 4.0, "style": "Title",
+                      "text": r"{\an8\pos(960,70)\fs132\c&H0000D7FF&\bord7}" + t}
                      for k, t in OVERLAYS.items()],
         "images": {},
-        "poll_card": {"para": keys.index("E5_POLL"), "dur": 9, "question": "अगला एपिसोड आप चुनिए",
+        "poll_card": {"para": keys.index("E5_POLL"), "dur": 17, "question": "अगला एपिसोड आप चुनिए",
                       "options": ["घड़ी नहीं थी, समय कैसे जानते थे?", "100 साल पहले ₹1 में क्या आता था?"]},
         "series": {
             "summary": "100 years ago (1920s) winter baths without a geyser: sun first, oil massage, well water "
                        "that feels warm (groundwater), chulha handa, ubtan/reetha/datun, Makar Sankranti dip and "
                        "kalpvas, Kashmir kangri, and the desi geyser - Maharashtra's copper bamb.",
             "next_poll": src["next_poll"]},
+        "thumbnail": THUMBS, "thumbnail_choice": "A",
         "voice": {"engine": "gemini-app voice A (Charon)", "parts": 4, "gap": 0.6},
     })
     p.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -56,10 +72,16 @@ def finish():
     p = E / "episode.json"
     d = json.loads(p.read_text(encoding="utf-8"))
     paras = d["paragraphs"]
-    d["shots"] = [{"t": x["t0"], "img": k, "motion": "in"} for x, k in zip(paras, keys)]
-    total = d["duration"]
+    d["shots"] = []
+    for x, k in zip(paras, keys):
+        shot = {"t": x["t0"], "img": IMG.get(k, k), "motion": "in"}
+        if shot["img"] in FOCUS:
+            shot["focus"] = FOCUS[shot["img"]]
+        d["shots"].append(shot)
+    total = round(d["duration"] + OUTRO, 2)  # mix.wav = voice + OUTRO seconds of music for the end screen
+    d.pop("end_card", None)  # the animated end screen replaces it
     mid = paras[keys.index("MID_ASK")]
-    d["cta"] = {"subscribe_t": mid["t0"], "subscribe_dur": 10, "end_t": round(total - 11, 2), "end_dur": 11.0,
+    d["cta"] = {"subscribe_t": mid["t0"], "subscribe_dur": 10, "end_t": round(total - OUTRO + 0.3, 2), "end_dur": OUTRO - 0.3,
                 "end_thumb": "episodes/old-india/ep05-raat-bina-bijli/release/thumbnail.jpg",
                 "end_label": "पिछला एपिसोड देखिए"}
     p.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
