@@ -14,7 +14,9 @@ Work in the main folder `C:\Users\chaitanya nalawade\yt-agents`, branch `main`, 
 do not ask questions mid-run. When blocked, stop and report what the owner must do.
 
 ## 1. Checks - stop and report if one fails
-1. `git pull --ff-only`. On failure never reset, stash or delete.
+1. `git pull --ff-only`. If it fails only because local `main` has commits from earlier runs that are not on GitHub, run
+   `git pull --rebase` (puts them on top of the latest code). Conflict -> `git rebase --abort`, then stop and report.
+   Never reset, stash or delete.
 2. Unfinished work of THIS channel elsewhere: for every other entry in `git worktree list` and every local or `origin` branch
    (not `reels`), look for commits not in `main` or uncommitted files under `episodes/<ch>/` or `channels/<ch>/`.
    Found -> do not start an episode. Report the branch and say it must be finished and merged into main first.
