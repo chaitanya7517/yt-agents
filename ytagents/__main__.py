@@ -107,6 +107,14 @@ def main(argv=None):
     ep_cmd("poll-comment", "post the next-episode poll as a comment on the published video")
     s = ep_cmd("set-thumbnail", "replace the thumbnail of the already-published video")
     s.add_argument("image", nargs="?", help="image file (default release/thumbnail.jpg)")
+    s = sub.add_parser("inbox", help="auto-save Gemini images/audio from Downloads into the episode folder")
+    i = s.add_subparsers(dest="action", required=True)
+    t = i.add_parser("start", help="new current episode of a channel: empties that channel's inbox")
+    t.add_argument("channel"); t.add_argument("episode")
+    t.add_argument("--since-hours", type=float, default=0, help="also take files downloaded in the last N hours")
+    i.add_parser("watch", help="keep saving new downloads until you close it")
+    i.add_parser("collect", help="save what is in Downloads now, once")
+    i.add_parser("status", help="which images/audio arrived, which are missing")
     s = sub.add_parser("stats", help="Analytics: save views/likes/comments")
     s.add_argument("channel")
     s = sub.add_parser("review", help="Analytics agent: stats + comments -> learnings.md")
@@ -196,6 +204,17 @@ def main(argv=None):
             print("votes:", prev and prev["next_poll"].get("votes"))
         print(series.brief(a.channel))
         return
+    if a.cmd == "inbox":
+        from . import inbox
+        if a.action == "start":
+            inbox.start(a.channel, a.episode, a.since_hours)
+        elif a.action == "watch":
+            inbox.watch()
+        else:
+            if a.action == "collect":
+                inbox.report(*inbox.collect(), set())
+            inbox.status()
+        return
     if a.cmd == "stats":
         P.stats(a.channel)
         return
@@ -205,6 +224,8 @@ def main(argv=None):
 
     e = Episode(a.channel, a.episode)
     if a.cmd == "new-episode":
+        from .inbox import start as inbox_start
+        inbox_start(a.channel, a.episode)
         P.research(e, a.topic)
         P.script(e, a.minutes)
     elif a.cmd == "research":

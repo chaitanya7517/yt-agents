@@ -14,6 +14,7 @@ Plan: Untold Narak 1 Short/day; Mitti 2/week; Dadi 1-2/week. Each channel: `chan
 
 ## How a video is made
 - Images + voice: Gemini Pro web app in the owner's built-in browser -> `.claude/skills/gemini-web` (scripts + failure table).
+- Saving the files is automatic on the laptop: `inbox start <ch> <ep>`, then `scripts/auto-save.bat` (details: gemini-web skill).
 - Shorts: `python -m ytagents short <ch> <ep>` (short.json + audio/voice.wav + images/) -> `output/short.mp4`.
   Owner: `approve ... --by Chaitanya`, then `publish-short <ch> <ep>` (YouTube + Instagram; IG link = repo `reels` branch).
 - Long videos: `make-episode` skill (living paintings, render.py).

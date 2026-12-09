@@ -9,6 +9,7 @@ Episode slug: `epNN-short-english-words` (look at `episodes/<channel>/` for the 
 | Step | Agent | Command |
 |---|---|---|
 | 0 | — | `python -m ytagents series <ch> --count-votes` → last episode, its poll winner = usually this episode's topic |
+| 0b | — | `python -m ytagents inbox start <ch> <ep>` → fresh inbox; Gemini downloads are auto-saved (see gemini-web skill) |
 | 1 | research | `python -m ytagents research <ch> <ep> --topic "..."` |
 | 2 | script | `python -m ytagents script <ch> <ep>` -> **owner approves titles + first paragraphs** |
 | 3 | image | Gemini web app: follow `.claude/skills/gemini-web` (or `python -m ytagents images <ch> <ep>`), then look at every image |

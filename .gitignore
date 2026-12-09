@@ -17,3 +17,18 @@ __pycache__/
 .venv/
 .DS_Store
 episodes/*/*/clips/
+
+# current-episode inbox (ytagents/inbox.py)
+inbox/
+
+# safety net: audio / video / scene images never go to GitHub, even if saved in the wrong folder.
+# (Small release/thumbnail*.jpg and channel brand/style_refs pictures stay in the repo on purpose.)
+*.wav
+*.mp3
+*.m4a
+episodes/**/*.mp4
+episodes/**/*.mov
+episodes/**/*.webm
+episodes/**/*.png
+episodes/**/*.webp
+*.part

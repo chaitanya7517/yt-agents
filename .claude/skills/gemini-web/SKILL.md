@@ -8,6 +8,16 @@ description: Make images or voice audio in the owner's Gemini Pro web app (built
 Gemini runs in the owner's logged-in **built-in browser on the laptop** (Pro account `/u/1/`), not in the cloud.
 The laptop + Claude desktop app must be open. Files land in `C:\Users\chaitanya nalawade\Downloads`.
 
+## Auto-save (laptop) - do this first for every new episode
+- `python -m ytagents inbox start <ch> <ep>` -> makes it the channel's current episode and empties `inbox/<ch>/`
+  (the old files stay in their episode folder). Files already downloaded: add `--since-hours 5`.
+- Saving: `python -m ytagents inbox collect` (once) or the owner leaves `scripts/auto-save.bat` open (continuous).
+  Downloads -> `episodes/<ch>/<ep>/images|audio` (+ the same files in `inbox/<ch>/`). Downloads is never changed.
+- File names decide the episode: use the exact key from prompts.json, or start with the episode number (`ep06_`, `E6_`, `S002_`).
+  If two channels are on the same number (both ep07), `ep07_part1.wav` is skipped, not guessed: add the file to the right inbox by hand.
+- `python -m ytagents inbox status` lists what is missing. Shorts: the newest `S002_*.wav` also becomes `audio/voice.wav`.
+- Long videos: the parts are saved separately; joining them to voice.wav is still step 5 below.
+
 ## Which chat
 Use the chat listed in the channel's `voice.yaml` (voice) or `style.md` (images) - same chat = same voice / same faces.
 | Channel | Voice chat | Image chat |
