@@ -85,10 +85,23 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     return "".join(out)
 
 
+def missing_asks(d):
+    """The ending must ask for like AND follow, both spoken (last line) and on the end card."""
+    last, card = d["lines"][-1]["text"], d["end_text"]
+    out = []
+    for where, text in (("last spoken line", last), ("end_text", card)):
+        for ask, pat in (("like", r"like|लाइक"), ("follow", r"follow|फ़ॉलो|फ़ॉलो|फॉलो")):
+            if not re.search(pat, text, re.I):
+                out.append(f"{where}: no {ask}")
+    return out
+
+
 def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, detail_span=0.07, push=0.07):
     from . import audio, living   # OpenCV/numpy only needed for rendering, not for publishing
     e = ROOT / "episodes" / channel / ep
     d = json.loads((e / "short.json").read_text(encoding="utf-8"))
+    for m in missing_asks(d):
+        print(f"  WARNING {m} (see style.md, ending)")
     voice = e / "audio" / "voice.wav"
     total = audio.duration(voice)
     # hand-checked times in short.json win over the automatic pause alignment

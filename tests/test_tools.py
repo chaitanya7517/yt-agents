@@ -103,3 +103,11 @@ def test_count_votes_one_per_person():
 def test_poll_card_in_subtitles():
     ass = subtitles.build({"paragraphs": [], "poll_card": {"t": 10, "options": ["शादी", "खाना"]}})
     assert "1 · शादी" in ass and "2 · खाना" in ass
+
+
+def test_short_ending_asks_like_and_follow():
+    from ytagents.shorts import missing_asks
+    ok = {"lines": [{"text": "लाइक कीजिए… और Untold Narak को फ़ॉलो कीजिए।"}], "end_text": "Like और Follow करें"}
+    assert missing_asks(ok) == []
+    old = {"lines": [{"text": "Untold Narak को फ़ॉलो कीजिए।"}], "end_text": "भाग 3 कल • Follow करें"}
+    assert missing_asks(old) == ["last spoken line: no like", "end_text: no like"]

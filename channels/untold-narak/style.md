@@ -9,3 +9,9 @@ To be filled after reviewing the existing YouTube/Instagram posts with the owner
 - Look: soft 3D/painterly cartoon, night blue-black background, fire-orange light. Scary-cute, never gory.
 - Inspired by viral stick/cartoon explainer Reels (simple characters, every scene moving) - our own designs only.
 - Voice: Gemini Puck, slower (voice.yaml). Motion: 2-3 Veo clips for key moments + living-painting for the rest.
+
+## Ending of every Short (owner rule, 2026-12-09): ask for LIKE and FOLLOW
+- Last spoken line = next-part question + like + follow, one short breath (about 5-6 s). Pattern:
+  "भोला को यमदूत कहाँ ले गए? अगले भाग में… वीडियो अच्छा लगा तो लाइक कीजिए… और Untold Narak को फ़ॉलो कीजिए।"
+- End card (`end_text` in short.json), two lines, no emoji (the font has none): "Untold Narak • भाग 3 कल\NLike और Follow करें"
+- Instagram caption also ends with a like + follow line. `ytagents short` warns if the like or follow is missing.
