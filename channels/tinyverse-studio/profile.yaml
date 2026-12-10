@@ -1,0 +1,46 @@
+name: "TinyVerse Studio"
+niche: "AI-generated cinematic miniature world: tiny people, giant food, tiny factories, imaginative adventures and satisfying ASMR"
+language: en
+audience: "Worldwide viewers who enjoy miniature worlds, food and satisfying ASMR; mostly on phones"
+promise: "One small, satisfying story every day: tiny people create something extraordinary"
+made_for_kids: false
+contains_synthetic_media: true   # realistic-looking AI scenes; description says so too
+
+formats: [shorts]          # DRAFT - owner to confirm (Shorts / long / both)
+
+video:
+  minutes: 0.5
+  fps: 30
+  width: 1080
+  height: 1920
+  crossfade: 0
+  vignette: false
+  crf: 21
+
+image_style: >-
+  Cinematic macro photograph of a handcrafted miniature world, tiny people about 2 cm tall working on
+  real-size giant food, true scale contrast, shallow depth of field, warm soft key light, rich food texture
+  (steam, drips, crumbs), clean uncluttered background, original characters, no logos, no brand names,
+  no text, vertical 9:16.
+use_style_anchor: true
+
+music:
+  enabled: false           # ASMR: real-sounding work and food sounds are the soundtrack
+  loudness: -14
+
+subtitles:
+  size: 78
+  accent: "&H0066E0FF"
+
+youtube:
+  channel_id: ""           # filled in by: python -m ytagents connect tinyverse-studio
+  token_secret: YT_TOKEN_TINYVERSE_STUDIO
+  category_id: 24
+  handle: ""               # wanted: @TinyVerseStudio
+
+default_tags: [miniature world, tiny people, giant food, tiny factory, asmr, satisfying, miniature asmr, ai animation, shorts]
+description_footer: |
+  🌍✨ TinyVerse Studio: where tiny people create extraordinary things. New miniature videos, every day.
+  (Made with AI-generated visuals and sound.)
+  #TinyVerseStudio #Miniature #ASMR #Satisfying
+intro_chapter: "Start"
