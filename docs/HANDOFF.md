@@ -13,8 +13,8 @@ Secrets only in the laptop `.env` - never ask for, print or commit tokens. Owner
 | old-india "मिट्टी के किस्से" (@MittiKeKisseHindi) | YouTube | 5-6 min, FAST living paintings | Gemini Charon | Ep5 youtu.be/2cjzKoR2orM (poll comment: owner pins) |
 | dadi-ki-kahaniyan (@DadiKiKahaniyanSleep) | YouTube | 12 min bedtime, slow living paintings | Gemini (Dadi chat) | Ep1 youtu.be/gFW9IJsfXlM |
 
-**TinyVerse Studio** (`tinyverse-studio`, wanted handle @TinyVerseStudio, English, ASMR): owner supplies finished videos; Claude only
-uploads and analyses. YouTube channel not created/connected yet (10 Dec 2026).
+**TinyVerse Studio** (`tinyverse-studio`, @TinyVerseStudioASMR, English, ASMR): owner supplies finished videos; Claude only
+uploads and analyses. Channel created 10 Dec 2026; if .env has no YT_TOKEN_TINYVERSE_STUDIO, run connect.
 
 Plan: Untold Narak 1 Short/day; Mitti 2/week; Dadi 1-2/week. Each channel: `channels/<ch>/style.md`, `voice.yaml`, `learnings.md`.
 

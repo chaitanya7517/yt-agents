@@ -9,10 +9,10 @@ contains_synthetic_media: true   # realistic-looking AI scenes; description says
 production: owner-supplied   # owner sends finished videos; Claude uploads and analyses only (style.md)
 
 youtube:
-  channel_id: ""           # filled in by: python -m ytagents connect tinyverse-studio
+  channel_id: "UCmRgE5vGKN_67PTDQNkRumA"
   token_secret: YT_TOKEN_TINYVERSE_STUDIO
   category_id: 24
-  handle: ""               # wanted: @TinyVerseStudio
+  handle: "@TinyVerseStudioASMR"
 
 default_tags: [miniature world, tiny people, giant food, tiny factory, asmr, satisfying, miniature asmr, ai animation]
 description_footer: |
