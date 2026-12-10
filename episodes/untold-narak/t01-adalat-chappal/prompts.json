@@ -1,0 +1,30 @@
+{
+ "suffix": "Upar wali character sheet jaisi BILKUL wahi style aur wahi kirdar. Portrait 9:16 vertical image, soft 3D painterly cartoon, gehra raat jaisa neela-kaala mahaul, aag ki naarangi roshni. Chehre image ke beech ya oopari-beech mein, neeche ka ek-tihaai hissa aur charon kinare khaali. Image mein koi bhi likhawat/text nahi.",
+ "images": [
+  [
+   "T01_VERDICT",
+   "यमराज (reference sheet jaisa - hara-neela rang, sone ka mukut, gada) apne darbaar mein bahut gusse mein singhasan se khade hokar ek haath se seedha neeche ungli dikha kar faisla suna rahe hain, munh khula. Saamne chhoti neeli chamakti भोला ki aatma dar se kaanp rahi hai. Bahut dramatic aur mazedaar, यमराज bade aur saamne."
+  ],
+  [
+   "T02_INNOCENT",
+   "Neeli chamakti भोला ki aatma haath peeche kiye masoom ban kar badi aankhon se upar dekh rahi hai, jhoothi muskaan, uski peeth ke peeche se ek bhoori chamde ki chappal saaf jhaank rahi hai. Yamraj ka darbaar, mashaal. Mazedaar."
+  ],
+  [
+   "T03_PROOF",
+   "चित्रगुप्त (pagdi, gol chashma, laal bahi) do ungliyon se ek purani bhoori chamde ki chappal saboot ki tarah upar uthaye dikha rahe hain, naak sikode hue. Paas mein gusse mein यमराज bahein baandhe, aur neeli भोला ki aatma pakde jaane par munh khola hua. Mazedaar."
+  ],
+  [
+   "T04_SHEEP",
+   "Neeli chamakti भोला ki aatma ghabra kar deewar dekh rahi hai; patthar ki deewar ke beech mein uski badi kaali parchhai ek mote bhed jaisi hai - ghunghraale oon, latakte kaan, chaar pair - poori saaf, kinare se door. Mashaal ki roshni."
+  ],
+  [
+   "T05_CAMERA",
+   "यमराज (reference sheet jaisa) camere ke bilkul saamne jhuk kar seedha darshak ki aankhon mein dekh rahe hain, ek bhaunh upar, ek ungli darshak ki taraf, halki shararati muskaan. Peeche darbaar ki aag. Half body portrait."
+  ],
+  [
+   "T06_SEND",
+   "यमराज khush hokar ek khuli badi laal bahi aur pankh wali kalam pakde muskura rahe hain, unke paas ek mota safed pyaara bhed khada hai jiska chehra भोला jaisa hai - ganja sir, kaali moochh, gale mein laal gamchha - aur munh mein ek bhoori chappal. Bahut mazedaar."
+  ]
+ ],
+ "note": "T01-T03 were remade as close-ups (..2): the first prompts ('lower third empty') gave tiny characters. T05/T06 are tighter crops. Voice: new Gemini Task chat 3abf2b2df60ab934 (3 voices); Yamraj's lines pitched to 0.82 + light echo in ffmpeg."
+}
