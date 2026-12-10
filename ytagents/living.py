@@ -218,8 +218,9 @@ def render(image: str, out: str, seconds: float, depth: str | None = None, seed:
         fl = 1.0 + 0.06 * math.sin(t * 7.3) + 0.04 * math.sin(t * 13.1 + 1.3)
         wmask = cv2.remap(warm, sx, sy, cv2.INTER_LINEAR)
         frame *= (1 + (fl - 1) * wmask)[..., None]
-        # water shimmer sparkle: brighten ripple crests a little
-        frame += (wm * np.clip(np.sin(gy * 0.21 + t * 2.4) * np.sin(gx * 0.031 - t * 1.1), 0, 1) ** 8 * 40)[..., None]
+        # water shimmer sparkle: brighten ripple crests a little (off with water_amp=0: blue sky/souls look like water)
+        if water_amp:
+            frame += (wm * np.clip(np.sin(gy * 0.21 + t * 2.4) * np.sin(gx * 0.031 - t * 1.1), 0, 1) ** 8 * 40)[..., None]
         # stars twinkle
         for (x, y), ph, sp in zip(stars, star_ph, star_sp):
             ox = (x - cx) / (vw / W) + W / 2

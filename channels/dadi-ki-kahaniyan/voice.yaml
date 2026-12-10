@@ -1,4 +1,4 @@
-# Same voice for every story: Gemini app, Task mode chat (Pro account /u/1/), chat https://gemini.google.com/u/1/app/0aea2c819ce4b1f2 .
+# Same voice for every story: Gemini app, Task mode chat (Pro account /u/0/), chat https://gemini.google.com/u/0/app/0aea2c819ce4b1f2 .
 # Keep using THAT chat so the voice stays the same. Prompt: "isi dadi ki awaaz, isi raftaar aur andaz mein PART n ka audio file banao", ~2000 chars per part -> ~4 min WAV 24kHz.
 model: "bulbul:v3"
 speaker: gemini-task-chat-dadi   # owner approved the sample on 2026-12-08

@@ -23,8 +23,8 @@ do not ask questions mid-run. When blocked, stop and report what the owner must 
 3. Videos waiting for approval (`output/*.mp4` exists, no `release/APPROVED`): if Narak has 2, or a long channel has 1, do not
    make more. Remind the owner to review. An unfinished episode in the main folder -> continue it, do not start a new one.
 4. Free space on C: at least 10 GB.
-5. Gemini: open the channel's chat in a NEW built-in browser tab (never touch another chat's tab). Sign-in page, hidden pane
-   or image limit -> stop; the owner signs in. Never enter a password.
+5. Gemini: open the channel's chat in a NEW built-in browser tab (never touch another chat's tab). Sign-in page or image limit
+   -> stop; the owner signs in. A hidden pane is fine (S003 was made that way): files stay `.tmp`, see `gemini-web`. Never enter a password.
 
 ## 2. Make the episode
 1. Topic: last poll's winner (long channels), else the next part of the series, else the best idea in `learnings.md`.

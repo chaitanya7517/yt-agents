@@ -128,8 +128,9 @@ def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, deta
     d["times"] = times; d["duration"] = total
     (e / "short.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
     outdir = e / "output"; outdir.mkdir(exist_ok=True)
-    fonts = (ROOT / "assets" / "fonts").as_posix()
-    ass = (e / "build" / "short.ass").as_posix()
+    # relative paths (ffmpeg runs in ROOT): a Windows "C:" inside the filter breaks ffmpeg's option parser
+    fonts = (ROOT / "assets" / "fonts").relative_to(ROOT).as_posix()
+    ass = (e / "build" / "short.ass").relative_to(ROOT).as_posix()
     dur = total + 0.6
     # soft low drone under the voice (no copyrighted music), voice to -14 LUFS
     fc = (f"[0:v]ass='{ass}':fontsdir='{fonts}':shaping=complex,format=yuv420p[v];"
@@ -142,7 +143,7 @@ def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, deta
                     "-i", str(voice), "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-t", f"{dur:.2f}",
                     "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-maxrate", "14M", "-bufsize", "28M",
                     "-profile:v", "high", "-level", "4.1", "-r", str(FPS),
-                    "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(outdir / "short.mp4")], check=True)
+                    "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(outdir / "short.mp4")], check=True, cwd=ROOT)
     print(f"OK {outdir / 'short.mp4'} ({dur:.1f}s)")
 
 

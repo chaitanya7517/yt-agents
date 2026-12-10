@@ -5,7 +5,7 @@ description: Make images or voice audio in the owner's Gemini Pro web app (built
 
 # Gemini web (images + voice) - the tested way
 
-Gemini runs in the owner's logged-in **built-in browser on the laptop** (Pro account `/u/1/`), not in the cloud.
+Gemini runs in the owner's logged-in **built-in browser on the laptop** (Pro account: `/u/0/` since 10 Dec 2026; the number follows sign-in order, so if the chat does not open or shows "Upgrade", try `/u/1/`), not in the cloud.
 The laptop + Claude desktop app must be open. Files land in `C:\Users\chaitanya nalawade\Downloads`.
 
 ## Auto-save (laptop) - do this first for every new episode
@@ -25,7 +25,7 @@ Use the chat listed in the channel's `voice.yaml` (voice) or `style.md` (images)
 | untold-narak | cf7814a3e2fe4eb6 (Puck, slower) | 3a15d03fa5f3a0de (Bhola cast sheet) |
 | old-india | f7dd131286bf92da (Charon) | 9fc4b29695dd5a91 |
 | dadi-ki-kahaniyan | 0aea2c819ce4b1f2 | 41dbf388b05393c8 |
-URL: `https://gemini.google.com/u/1/app/<id>`. New voice samples: a NEW chat in **Task** mode.
+URL: `https://gemini.google.com/u/0/app/<id>`. New voice samples: a NEW chat in **Task** mode.
 
 ## Send one prompt (voice or a single image)
 javascript tool on the Gemini tab (wait ~3 s after navigate - the editor is null while loading):
@@ -61,6 +61,7 @@ Background sound is NOT from Gemini: Shorts get a soft generated drone in `ytage
 - Do NOT list the whole Downloads folder (huge output). List only if a name is unknown.
 - `does not exist` right after a click: wait 5-10 s and retry.
 - Pane hidden -> file may stay `<uuid>.tmp`: then list Downloads once, match by size/mtime (WAV bytes ~ 48000 x seconds), stage the .tmp.
+  `inbox collect` skips `.tmp`: copy them by hand in time order = order of `window.__p.log` (check the PNG/RIFF header), worked for S003.
 - Check: contact sheet (ffmpeg xstack) for images; ffprobe duration for audio.
 
 ## Known failures -> fix (add a row whenever a new one is solved)

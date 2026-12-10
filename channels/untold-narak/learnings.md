@@ -25,3 +25,10 @@
 - S001 YouTube upload got stuck in "processing" (the first publish run crashed mid-upload; the half-uploaded video was
   then found by title and reused). Fix: delete it in Studio, `publish-short ... --only youtube --force`. Lesson: if a
   publish run crashes during the YouTube upload, delete that video before running again.
+
+## S003 (10 Dec 2026) - production notes
+- Voice: the normal pace gave 62 s; ask for "S002_fast wali raftaar" and keep the script near 680 characters -> 43 s.
+- Blue sky and Bhola's blue soul got dashed light lines: the water shimmer ran even with water_amp=0. Fixed in living.py.
+- `ytagents short` now also renders on the Windows laptop (ffmpeg broke on the "C:" in the subtitle path).
+- Check the automatic line times: lines 9/10 were split wrong, fixed with times_fixed.
+- Next part: Sauripura, ruled by king Jangama who looks like Death (research.md, fact 8).
