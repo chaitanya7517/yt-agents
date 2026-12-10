@@ -1,0 +1,20 @@
+{
+  "youtube": {
+    "video_id": "Ld_X7Le_HAI",
+    "url": "https://youtube.com/shorts/Ld_X7Le_HAI",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "public",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "madeForKids": false,
+      "selfDeclaredMadeForKids": false
+    },
+    "at": "2026-12-10T16:25:18+00:00"
+  },
+  "instagram": {
+    "media_id": "18398172763227759",
+    "url": "https://www.instagram.com/reel/DgxlFryh3Gu/"
+  }
+}

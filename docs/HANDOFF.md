@@ -37,5 +37,6 @@ finished video; the owner approves and posts. A run skips its channel while olde
 - Next improvement: one program for the whole Gemini step (send all prompts, wait, download, stage) that reports only at the end.
 
 ## Open items
-- Untold Narak next: S005 (what did Bhola steal?). Around 14 Dec: compare S004 shares/comments with S001-S003 (share-line test).
+- Untold Narak next: S005 (what did Bhola steal?). Owner's plan: 1 Bhola video a day, test Shorts only now and then.
+  Around 14 Dec: compare S004 with S001-S003 (share line) and with T01 adalat-chappal (hook test: youtube.com/shorts/Ld_X7Le_HAI , instagram.com/reel/DgxlFryh3Gu).
 - Later: move publish to GitHub Actions (phone button); maybe Gemini API for voice (~Rs 1/Short).
