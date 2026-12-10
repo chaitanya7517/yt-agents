@@ -9,7 +9,7 @@ Secrets only in the laptop `.env` - never ask for, print or commit tokens. Owner
 ## The 3 channels (state on 9 Dec 2026)
 | Channel | Where | Format | Voice | Last post |
 |---|---|---|---|---|
-| untold-narak ("Untold Story of Narak" + IG @untold.narak) | YouTube Shorts + Instagram Reels | 45 s, 9:16, "भोला की यमलोक यात्रा" cartoon cast, word captions | Gemini Puck (slower) | S003 barah-suraj: youtube.com/shorts/fUZSHZCBnjo , instagram.com/reel/Dgwl_x4Oyu2 ; S004 agla-janam ready, owner reviews and posts |
+| untold-narak ("Untold Story of Narak" + IG @untold.narak) | YouTube Shorts + Instagram Reels | 45 s, 9:16, "भोला की यमलोक यात्रा" cartoon cast, word captions | Gemini Puck (slower) | S004 agla-janam: youtube.com/shorts/yhtYbePG0fM , instagram.com/reel/DgxJjxWBkOc |
 | old-india "मिट्टी के किस्से" (@MittiKeKisseHindi) | YouTube | 5-6 min, FAST living paintings | Gemini Charon | Ep5 youtu.be/2cjzKoR2orM (poll comment: owner pins) |
 | dadi-ki-kahaniyan (@DadiKiKahaniyanSleep) | YouTube | 12 min bedtime, slow living paintings | Gemini (Dadi chat) | Ep1 youtu.be/gFW9IJsfXlM |
 
@@ -37,5 +37,5 @@ finished video; the owner approves and posts. A run skips its channel while olde
 - Next improvement: one program for the whole Gemini step (send all prompts, wait, download, stage) that reports only at the end.
 
 ## Open items
-- Untold Narak S004 waits for the owner's review and upload. Next: S005 (what did Bhola steal?).
+- Untold Narak next: S005 (what did Bhola steal?). Around 14 Dec: compare S004 shares/comments with S001-S003 (share-line test).
 - Later: move publish to GitHub Actions (phone button); maybe Gemini API for voice (~Rs 1/Short).
