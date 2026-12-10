@@ -14,6 +14,11 @@ youtube:
   category_id: 24
   handle: "@tinyversestudioasmr"
 
+instagram:
+  username: "tinyversestudioasmr"
+  user_id: ""              # filled in by: python -m ytagents insta-connect tinyverse-studio
+  token_secret: IG_TOKEN_TINYVERSE_STUDIO
+
 default_tags: [miniature world, tiny people, giant food, tiny factory, asmr, satisfying, miniature asmr, ai animation]
 description_footer: |
   🌍✨ TinyVerse Studio: where tiny people create extraordinary things. New miniature videos, every day.
