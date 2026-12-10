@@ -15,3 +15,10 @@ To be filled after reviewing the existing YouTube/Instagram posts with the owner
   "भोला को यमदूत कहाँ ले गए? अगले भाग में… वीडियो अच्छा लगा तो लाइक कीजिए… और Untold Narak को फ़ॉलो कीजिए।"
 - End card (`end_text` in short.json), two lines, no emoji (the font has none): "Untold Narak • भाग 3 कल\NLike और Follow करें"
 - Instagram caption also ends with a like + follow line. `ytagents short` warns if the like or follow is missing.
+
+## Share line in every Short (owner rule, 2026-12-10): "ये उस दोस्त को भेजो…"
+- One funny everyday twist near the end, then ONE send-it line just before the like/follow ending (line 10 of 11).
+  It names one type of friend everybody has ("जो फ्रिज से सबका खाना चुराता है") and is new every time. Never a plain "share करो".
+- The scripture fact stays serious and true; the joke is ours and must not sound like a verse.
+- Topics of grief or death rituals: no joke. Use a caring line: "ये उसे भेजिए, जिसने किसी अपने को खोया है।"
+- Pinned comment: a question that is easy to answer in one word.

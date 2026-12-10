@@ -1,0 +1,50 @@
+{
+ "suffix": "Upar wali character sheet jaisi BILKUL wahi style aur wahi kirdar (भोला ka chehra, uski halki neeli chamakti aatma, यमदूत). Poora kirdar frame ke andar, zyada zoom nahi. Portrait 9:16 vertical image, soft 3D painterly cartoon, gehra raat jaisa neela-kaala mahaul, aag ki naarangi roshni. Image mein koi bhi likhawat/text nahi.",
+ "images": [
+  [
+   "S01_RAT_HOOK",
+   "Raat ki rasoi mein ek mota pyaara cartoon chooha insaan ki tarah khada, dono haathon mein laddoo pakde, pakde jaane par hairaan badi aankhen, uske peeche deewar par ek insaan ki parchhai. Diye ki naarangi roshni, mazedaar drishya."
+  ],
+  [
+   "S02_KING",
+   "Kaale patthar ka vishal raaj darbaar, oonche singhasan par ek darawna raja - kaala chehra, kaala-laal mukut aur chola, chamakti laal aankhen (यमराज se alag kirdar, gada aur bhainsa nahi). Saamne chhoti neeli भोला ki aatma dar kar ek यमदूत ke peeche chhup rahi hai."
+  ],
+  [
+   "S03_ASK",
+   "Neeli भोला ki aatma haath jod kar, dari hui par masoom muskaan ke saath, lambe यमदूत se kuch pooch rahi hai. यमदूत kamar par haath rakh kar neeche use dekh raha hai. Andhera patthar ka galiyara, mashaal ki roshni. Halka mazaakiya mood."
+  ],
+  [
+   "S04_RAT",
+   "यमदूत zor se hans raha hai aur haath se ek chamakte jaadui dhuen ke gole ki taraf ishaara kar raha hai, gole ke andar ek chhota mota chooha roti kha raha hai. Neeli भोला ki aatma hairaan dekh rahi hai."
+  ],
+  [
+   "S05_OWL",
+   "Purane bazaar ki dukaan mein taraazu ke peeche ek bada cartoon ullu baitha hai, pagdi pehne dukaandaar jaisa, chaalaak muskaan, taraazu ek taraf jhuka hua. Raat, laalten ki naarangi roshni. Mazedaar."
+  ],
+  [
+   "S06_VULTURE",
+   "Pahaad ki sookhi chattaan par akela baitha ek udaas sharminda cartoon giddh, gale mein insaan jaisa gamchha, peeche bada chaand aur neela-kaala aasman, door do doston ki halki parchhai ek doosre se munh mode hue."
+  ],
+  [
+   "S07_LAUGH",
+   "Neeli भोला ki aatma pet pakad kar zor zor se hans rahi hai, aankhon mein hansi ke aansu, uske peeche hawa mein dhundhle dhuen mein teen chhote jaanwar - chooha, ullu aur giddh. Paas mein यमदूत bhaunh chadha kar dekh raha hai."
+  ],
+  [
+   "S08_LEDGER",
+   "चित्रगुप्त (reference sheet jaisa - pagdi, gol chashma, laal bahi, kalam) ek bade khule laal bahi-khaate ke peeche baithe, chashme ke upar se seedha ghoor rahe hain, kitaab se sunehri roshni nikal rahi hai. Panne par koi likhawat nahi. Saamne neeli भोला ki aatma ki hansi gayab, munh khula."
+  ],
+  [
+   "S09_TAIL",
+   "Neeli भोला ki aatma ghabra kar peeche mud kar patthar ki deewar dekh rahi hai, deewar par uski badi kaali parchhai hai jismein gol choohe ke kaan aur lambi choohe ki poonchh saaf dikh rahi hai. भोला ke apne shareer mein poonchh nahi. Mashaal ki roshni, mazedaar hairaani."
+  ],
+  [
+   "S10_FRIDGE",
+   "Aaj ka ghar, aadhi raat: ek 25 saal ka ladka (t-shirt) khule fridge ke saamne munh mein khaana bhare dabba pakde pakda gaya, badi hairaan aankhen, fridge ki roshni, peeche deewar par uski parchhai mein choohe ke kaan aur poonchh. Cartoon, bahut mazedaar."
+  ],
+  [
+   "S11_END",
+   "Andhera raasta: neeli भोला ki aatma apni peeth ke peeche ek chamakta laddoo chhupa rahi hai aur masoom ban kar muskura rahi hai, saamne यमदूत shak se jhuk kar dekh raha hai, door चित्रगुप्त ki kaali parchhai laal bahi ke saath."
+  ]
+ ],
+ "note": "S01_RAT_HOOK_B = S01 remade on a table, cropped closer; S09_TAIL_B = S09 with extra wall on the left so the tail is not cut."
+}

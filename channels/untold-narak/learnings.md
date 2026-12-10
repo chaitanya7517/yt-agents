@@ -32,3 +32,10 @@
 - `ytagents short` now also renders on the Windows laptop (ffmpeg broke on the "C:" in the subtitle path).
 - Check the automatic line times: lines 9/10 were split wrong, fixed with times_fixed.
 - Next part: Sauripura, ruled by king Jangama who looks like Death (research.md, fact 8).
+
+## S004 (10 Dec 2026) - first Short with a joke + "ये उस दोस्त को भेजो" line
+- Test: compare SHARES (Instagram) and comments with S001-S003 after 3-4 days; keep the share line only if shares go up.
+- Wrong automatic line times again (5, 6, 10, 11): faster-whisper word times fixed them (feed it a numpy array; new PyAV breaks its file reader).
+- The video trims about 5% on each side and the caption sits at 68% height: keep the joke detail (tail) and faces away from both.
+- Voice Send by JS click did nothing in the second tab; one real click sent it. A second click opens "Cancel response?" -> No.
+- Next part: what did Bhola steal? (laddoo behind his back); after Sauripura, see ch. II.
