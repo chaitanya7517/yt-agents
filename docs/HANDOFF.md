@@ -14,7 +14,7 @@ Secrets only in the laptop `.env` - never ask for, print or commit tokens. Owner
 | dadi-ki-kahaniyan (@DadiKiKahaniyanSleep) | YouTube | 12 min bedtime, slow living paintings | Gemini (Dadi chat) | Ep1 youtu.be/gFW9IJsfXlM |
 
 **TinyVerse Studio** (`tinyverse-studio`, @TinyVerseStudioASMR, English, ASMR): owner supplies finished videos; Claude only
-uploads and analyses. Channel created 10 Dec 2026; if .env has no YT_TOKEN_TINYVERSE_STUDIO, run connect.
+uploads and analyses. Channel created and connected 10 Dec 2026.
 
 Plan: Untold Narak 1 Short/day; Mitti 2/week; Dadi 1-2/week. Each channel: `channels/<ch>/style.md`, `voice.yaml`, `learnings.md`.
 
