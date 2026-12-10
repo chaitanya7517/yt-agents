@@ -40,8 +40,8 @@
 - Voice Send by JS click did nothing in the second tab; one real click sent it. A second click opens "Cancel response?" -> No.
 - Next part: what did Bhola steal? (laddoo behind his back); after Sauripura, see ch. II.
 
-## T01 (10 Dec 2026) - test Short "यमराज की अदालत: चप्पल चोर" (22 s, 3 voices, not part of the series)
-- Test: verdict shouted in the first 2 s. After 3 days compare Viewed vs swiped away, % watched and shares with S004.
-- Images: ask for "CLOSE-UP, kirdar frame ka zyadatar hissa bhare"; asking for an empty lower third gave tiny characters.
-- End text covers the top 14-25% of the last picture: keep that area empty. No hook text over a crown/face.
-- Court skit voices: new Gemini Task chat 3abf2b2df60ab934; Yamraj pitched down (rubberband 0.82) + light echo.
+## T01 (10 Dec 2026) - test Short "यमराज की अदालत: चप्पल चोर" (18 s, not part of the series)
+- Test: verdict in the first 2 s. After 3 days compare Viewed vs swiped away, % watched and shares with S004.
+- v1 (3 voices, pitched Yamraj, realistic close-ups, sheep with Bhola's face) was rejected: "not classy". v2 = usual voice + sheet cast.
+- New audio: send it to the owner to hear BEFORE rendering.
+- End text covers the top 14-25% of the last picture: keep that area empty.

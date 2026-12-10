@@ -22,3 +22,9 @@ To be filled after reviewing the existing YouTube/Instagram posts with the owner
 - The scripture fact stays serious and true; the joke is ours and must not sound like a verse.
 - Topics of grief or death rituals: no joke. Use a caring line: "ये उसे भेजिए, जिसने किसी अपने को खोया है।"
 - Pinned comment: a question that is easy to answer in one word.
+
+## Voice and cast are fixed (owner rule, 2026-12-10)
+- ONE voice only in every Short: the series Puck voice. No character voices, no pitch or echo effects. Say who speaks in the text ("भोला बोला…").
+- Only the cast of brand/characters_v1.jpg (भोला, यमदूत, यमराज, चित्रगुप्त), with the same soft round faces and clothes as the sheet.
+  No new characters. Realistic close-ups drift away from the sheet: use medium shots and describe the sheet clothes in the prompt
+  (see suffix_v3 in episodes/untold-narak/t01-adalat-chappal/prompts.json).

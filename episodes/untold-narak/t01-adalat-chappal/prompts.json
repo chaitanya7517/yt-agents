@@ -26,5 +26,6 @@
    "यमराज khush hokar ek khuli badi laal bahi aur pankh wali kalam pakde muskura rahe hain, unke paas ek mota safed pyaara bhed khada hai jiska chehra भोला jaisa hai - ganja sir, kaali moochh, gale mein laal gamchha - aur munh mein ek bhoori chappal. Bahut mazedaar."
   ]
  ],
- "note": "T01-T03 were remade as close-ups (..2): the first prompts ('lower third empty') gave tiny characters. T05/T06 are tighter crops. Voice: new Gemini Task chat 3abf2b2df60ab934 (3 voices); Yamraj's lines pitched to 0.82 + light echo in ffmpeg."
+ "note": "v3 images (T01_V3A, T02_V3B, T03_V3C, T05_V3D, T06_V3E) use the suffix below; T04_SHEEP is from the first set. Older ones rejected: characters did not match the sheet.",
+ "suffix_v3": "SABSE PEHLI character sheet ke bilkul wahi simple, gol-matol cartoon chehre aur kapde; realistic chehre NAHI. यमराज = gol chehra, sone ka mukut, PEELI-SUNEHRI dhoti, gada. चित्रगुप्त = patla saumya chehra, saadi cream pagdi, gol chashma, cream kurta, bhoori sleeveless jacket, laal bahi, koi moti-mala nahi. भोला = halki neeli chamakti aatma. यमदूत = baingani-neela, seeng, laal aankhen. Koi naya kirdar nahi. Medium shot."
 }
