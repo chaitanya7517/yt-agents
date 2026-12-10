@@ -1,0 +1,20 @@
+{
+  "youtube": {
+    "video_id": "fUZSHZCBnjo",
+    "url": "https://youtube.com/shorts/fUZSHZCBnjo",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "public",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "madeForKids": false,
+      "selfDeclaredMadeForKids": false
+    },
+    "at": "2026-12-10T07:13:51+00:00"
+  },
+  "instagram": {
+    "media_id": "18123378208770015",
+    "url": "https://www.instagram.com/reel/Dgwl_x4Oyu2/"
+  }
+}
