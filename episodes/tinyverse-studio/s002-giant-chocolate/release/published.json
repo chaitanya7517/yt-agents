@@ -1,0 +1,16 @@
+{
+  "youtube": {
+    "video_id": "ez6Lb0qZGsM",
+    "url": "https://youtube.com/shorts/ez6Lb0qZGsM",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "public",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "madeForKids": false,
+      "selfDeclaredMadeForKids": false
+    },
+    "at": "2026-12-11T02:51:52+00:00"
+  }
+}
