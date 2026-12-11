@@ -16,7 +16,8 @@ Tiny people, giant food, tiny factories, imaginative adventures. ASMR sound only
 The owner stays signed in to Instagram in the built-in browser. For each Reel:
 1. Claude opens Create new post; the owner picks the video file (Claude cannot use the file picker) and says yes to post.
 2. Claude sets the size to 9:16 (it starts as a square), adds `insta_caption` from meta.json, turns on "Add AI label", clicks Share.
-3. Sharing takes 1-2 minutes; check the Reels tab shows it once, then save the link in `release/published.json`.
+   Cover: in the Edit step drag the cover handle to the frame the owner names (no end text in it); drags under ~10 px are ignored.
+3. Sharing takes 1-3 minutes; check the Reels tab shows it once, then save the link in `release/published.json`.
 Automatic posting needs a Meta business portfolio on the "TinyVerse Publisher" app; the owner left that for later (10 Dec 2026).
 
 ## Analysis
