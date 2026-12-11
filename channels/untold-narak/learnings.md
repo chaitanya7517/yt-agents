@@ -45,3 +45,13 @@
 - v1 (3 voices, pitched Yamraj, realistic close-ups, sheep with Bhola's face) was rejected: "not classy". v2 = usual voice + sheet cast.
 - New audio: send it to the owner to hear BEFORE rendering.
 - End text covers the top 14-25% of the last picture: keep that area empty.
+
+## Check on 11 Dec 2026 (early: S004 19 h, T01 15 h old)
+- YouTube: S001 1294 views/63 likes, S002 427/22, S003 149/15, S004 527/21, T01 only 1 view (public and processed, reason unknown).
+- Instagram views/likes/saves/shares: S003 1592/41/3/4, S002 1097/23/1/5, S004 751/22/1/1, T01 656/12/0/0, S001 414/11/2/1.
+- The joke + "bhejo" line has NOT raised shares so far. Best recent Reels are practical family rituals: पंचक 28 saves, खाट से ज़मीन 24 saves/17 shares.
+  -> S005 goes back to family emotion with a caring share line. Final check of S004/T01 around 14 Dec.
+
+## S005 - production notes
+- Say "LAMBA, PATLA-DUBLA bada aadmi" for यमदूत, or Gemini draws a chubby child. Memory bubbles: keep them below the badge (top 12%).
+- The Gemini voice player appears only when its tab is in front.

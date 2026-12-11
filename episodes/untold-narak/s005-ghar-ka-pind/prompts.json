@@ -1,0 +1,50 @@
+{
+ "suffix": "STYLE aur KIRDAR: is chat ki SABSE PEHLI character sheet (भोला, यमदूत, यमराज, चित्रगुप्त) ke bilkul wahi simple, gol-matol cartoon chehre aur wahi kapde; realistic chehre NAHI. भोला = halki neeli chamakti aatma, kurta dhoti, kaali moochh. यमदूत = baingani-neela, seeng, laal aankhen, rassi. BETA (sirf jahan likha ho) = 30 saal, munda hua sir aur chhoti shikha, safed dhoti-kurta, भोला jaisa gol chehra. Koi naya kirdar nahi. Medium shot, kirdar bade par poore frame ke andar, kinaron par thodi khaali jagah. Portrait 9:16 vertical, soft 3D painterly cartoon, raat jaisa neela-kaala mahaul, garam naarangi roshni. Koi likhawat/text nahi.",
+ "images": [
+  [
+   "S01_HUNGER",
+   "Neeli भोला ki aatma andhere sunsaan raaste par akeli baithi, dono haath khaali pet par, bhookhi udaas badi aankhon se seedha darshak ki taraf dekh rahi hai, saamne ek khaali thaali."
+  ],
+  [
+   "S02_LADDOO",
+   "Neeli भोला ki aatma pakdi gayi: ek haath mein chamakta sunehra laddoo, sharminda muskaan; यमदूत kamar par haath rakhe jhuk kar ungli se laddoo ki taraf ishaara kar raha hai. Mazedaar."
+  ],
+  [
+   "S03_SMOKE",
+   "Neeli भोला ki aatma munh khol kar laddoo khaane hi waali hai, par uske haath ka laddoo sunehre dhuen mein badal kar ud raha hai, uski hairaan aankhen dhuen ko dekh rahi hain."
+  ],
+  [
+   "S04_NO_SALE",
+   "यमदूत ek haath se sunsaan lambe patthar ke raaste ki taraf ishaara karke samjha raha hai, raaste ke kinare ek purani band khaali dukaan jismein makdi ke jaale, neeli भोला ki aatma khaali hatheliyan dikha rahi hai."
+  ],
+  [
+   "S05_ONLY_HOME",
+   "Neeli भोला ki aatma upar dekh rahi hai: andhere aasman mein ek sunehri roshni ke gole ke andar uska gaon ka ghar, jahan BETA diye ke saamne baith kar thaali mein gol pind rakh raha hai. Bhaavuk."
+  ],
+  [
+   "S06_FOREST",
+   "Ek vishal bhayanak andhera jungle, tedhe-medhe ped, door chamakti aankhen, beech mein neeli भोला ki aatma zameen par ghutne pakde baithi bhookh se ro rahi hai, aansu chamak rahe hain. Halka kohra."
+  ],
+  [
+   "S07_GIFT",
+   "Usi andhere jungle mein neeli भोला ki aatma ke saamne sunehri roshni mein hawa se utarti hui ek thaali: gol chawal ke pind, ek taambe ka lota paani, aur taha kiya hua safed kapda. भोला khushi aur hairaani se haath badha raha hai."
+  ],
+  [
+   "S08_SON",
+   "Subah ka nadi ka ghaat: BETA ghutnon par baitha, dono hatheliyon mein gol pind, nam aankhen, gaal par ek aansu, saamne jalta diya. Uske peeche halki dhundhli neeli भोला ki aatma. Sunehri subah ki roshni."
+  ],
+  [
+   "S09_TEARS",
+   "Neeli भोला ki aatma pind wali thaali ko seene se lagaye ro rahi hai, aankhon mein aansu par halki muskaan, uske paas khada यमदूत bhi chupchaap sir jhukaye. Uske upar dhundhli sunehri yaad: chhota bachcha aur insaani भोला."
+  ],
+  [
+   "S10_CALL",
+   "Aaj ka samay, shaam: ek 30 saal ka aam ladka (kurta) ghar ki khidki ke paas baith kar phone kaan se lagaye pyaar se muskura raha hai, paas ki deewar par uske maa-papa ki frame wali tasveer, diye ki garam roshni."
+  ],
+  [
+   "S11_END",
+   "Ek vishal andheri chaudi nadi ka kinara, laal-naarangi chamak aur kohra, door ek khaali lakdi ki naav; kinare par peeth dikhaye neeli भोला ki aatma aur यमदूत use dekh rahe hain. Image ka oopari ek-chauthaai hissa khaali andhera aasman."
+  ]
+ ],
+ "note": "S05, S09, S11 remade: Yamdoot had become a chubby child. Say 'LAMBA, PATLA-DUBLA bada aadmi' for यमदूत. S05/S09: Bhola's skin came out human, recoloured to soul blue with OpenCV."
+}
