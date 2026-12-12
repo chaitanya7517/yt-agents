@@ -9,7 +9,7 @@ Secrets only in the laptop `.env` - never ask for, print or commit tokens. Owner
 ## The 3 channels (state on 9 Dec 2026)
 | Channel | Where | Format | Voice | Last post |
 |---|---|---|---|---|
-| untold-narak ("Untold Story of Narak" + IG @untold.narak) | YouTube Shorts + Instagram Reels | 45 s, 9:16, "भोला की यमलोक यात्रा" cartoon cast, word captions | Gemini Puck (slower) | S005 ghar-ka-pind: youtube.com/shorts/Cfku0W0fVf4 , instagram.com/reel/DgzU_nVB4bH/ |
+| untold-narak ("Untold Story of Narak" + IG @untold.narak) | YouTube Shorts + Instagram Reels | 45 s, 9:16, "भोला की यमलोक यात्रा" cartoon cast, word captions | Gemini Puck (slower) | S006 vaitarani-roti: youtube.com/shorts/CQWSFLXEacg , instagram.com/reel/Dg2aiC-SnqF/ |
 | old-india "मिट्टी के किस्से" (@MittiKeKisseHindi) | YouTube | 5-6 min, FAST living paintings | Gemini Charon | Ep5 youtu.be/2cjzKoR2orM (poll comment: owner pins) |
 | dadi-ki-kahaniyan (@DadiKiKahaniyanSleep) | YouTube | 12 min bedtime, slow living paintings | Gemini (Dadi chat) | Ep1 youtu.be/gFW9IJsfXlM |
 
@@ -37,8 +37,9 @@ finished video; the owner approves and posts. A run skips its channel while olde
 - Next improvement: one program for the whole Gemini step (send all prompts, wait, download, stage) that reports only at the end.
 
 ## Open items
-- Untold Narak S006 vaitarani-roti: YouTube youtube.com/shorts/CQWSFLXEacg scheduled 12 Dec 19:00 IST; Instagram by the one-time
-  Windows task UntoldNarak_S006_Instagram at 19:00 (log: logs/s006_insta.log). After it runs: commit release/published.json, delete scripts/post-s006-insta.bat. Next: S007 (does the mother's roti help Bhola? keep it honest: the text does not say so).
+- Untold Narak S006 vaitarani-roti published 12 Dec 19:00: youtube.com/shorts/CQWSFLXEacg , instagram.com/reel/Dg2aiC-SnqF/ .
+  S007 maa-ki-roti waits for the owner's review (v2: first 2 lines at natural speed; tests open loop + reveal pauses).
+  Next: S008 - why the boat stopped: ch. II v.67 (boat only for one's OWN cow gift); mother's food reached him, crossing needs his own merit.
   Gemini for Narak = 84 account at /u/1/. Owner's plan: 1 Bhola video a day, test Shorts only now and then. How we make a Narak Short now: `channels/untold-narak/workflow.md`.
   Around 14 Dec: compare S004 with S001-S003 (share line) and with T01 adalat-chappal (hook test: youtube.com/shorts/Ld_X7Le_HAI , instagram.com/reel/DgxlFryh3Gu).
 - Later: move publish to GitHub Actions (phone button); maybe Gemini API for voice (~Rs 1/Short).

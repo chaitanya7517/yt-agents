@@ -63,3 +63,9 @@
 - S006 adds: a hidden twist near the end (mother's first roti), 16 pictures for faster cuts, a follow line with a reason,
   and the owner's idea: last picture = Bhola with folded hands, end card "आपका भोला". Compare S006 with S005.
 - Gemini: the Narak chats are in the 84 account = /u/1/ now (the 55 account is /u/0/).
+
+## S007 (12 Dec 2026) - production notes
+- Gemini stretched the 55.8 s voice to 48 s (x1.16) and the hook sounded rushed (owner). v2: lines 1-2 at natural speed,
+  lines 3-4 x1.08, rest x1.16 (ffmpeg atempo on the natural take) -> 50.5 s. Keep the hook at natural speed.
+- Browser-pane downloads get blocked after a few quick ones; the owner has to press Allow. One download per real click works best.
+- Story vs fact: the boat stopping halfway is our story; part 8 explains it with ch. II v.67-68 (own gift needed).
