@@ -1,5 +1,5 @@
 # Untold Narak - style
-To be filled after reviewing the existing YouTube/Instagram posts with the owner.
+Step-by-step production (images, voice, timing, build, publish): see `workflow.md` in this folder.
 
 ## Theme (owner approved 2026-12-08): "भोला की यमलोक यात्रा"
 - Every Short follows our own recurring character भोला (50, round, white dhoti-kurta, red gamchha, small moustache)

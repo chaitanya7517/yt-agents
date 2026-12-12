@@ -1,0 +1,67 @@
+# Untold Narak - how we make one Short now (state 12 Dec 2026, S005/S006)
+
+Read together with `style.md` (rules), `learnings.md` (what worked) and `voice.yaml` (voice chat).
+Best example to copy: `episodes/untold-narak/s006-vaitarani-roti/` (S005 `s005-ghar-ka-pind` is the best result so far).
+
+## 0. Story choice (what makes people share and follow)
+- Formula that worked (S005: 14k IG views, 92 shares): family emotion + ONE true Garuda Purana fact + a concrete action the
+  viewer can do at home + a clear person to send it to. Joke formats (S004, T01) got 0-1 shares: use them only as rare tests.
+- Each part ends on an open question for the next part ("भाग 7 कल") so people follow.
+- Cast only from `brand/characters_v1.jpg`: भोला (blue soul), यमदूत, यमराज, चित्रगुप्त. One voice only (Puck).
+
+## 1. Research - `research.md`
+- Facts only from Garuda Purana (Wood & Subrahmanyam 1911). sacred-texts.com blocks bots; read the mirror
+  `neonvagabond.xyz/mirrors/sacred-texts/hin/gpu/gpu03.htm` (gpu04, gpu07 ...) through the web-fetch agent.
+- Write the chapter/verse for every fact. Mark our own story parts (e.g. the mother's roti) as "story, not scripture"
+  and never let the script claim the text says them.
+
+## 2. Script - `script.md` + `short.json`
+- 14-16 lines, about 45 s. Line 1 = hook (shock/emotion in 2 s). Near the end: one send-it line (style.md), then the
+  like + share + follow ending. Since S006 the last image is भोला with folded hands ("आपका भोला", owner idea).
+- `short.json` keys: `badge`, `hook_text`, `end_text` ("आपका भोला • भाग N कल\NLike, Share, Follow करें"), `end_from_line`,
+  `lines[{img, text}]`, later `times_fixed`. In Python write `\N` as `chr(92)+"N"` (heredoc breaks it).
+
+## 3. Images - Gemini web app in Claude's built-in browser (skill `gemini-web`)
+- Account: the 84 account = `gemini.google.com/u/1/` (u/0 is the 55 account, used for other pages).
+- Image chat: `https://gemini.google.com/u/1/app/3a15d03fa5f3a0de` (it holds the character sheet, so faces stay the same).
+  First page load is often empty: navigate a second time. Clear old drafts (selectAll + delete) before typing.
+- `prompts.json` = `suffix` + `[key, prompt]` list. The suffix (see S006) fixes the sheet faces, blue skin for भोला, a TALL THIN
+  यमदूत (else it comes out as a fat child), medium shot, top 12% empty (badge), 9:16, no text.
+- Download: an in-page JS loop saves each image via canvas; files arrive as `<uuid>.tmp` (in time order) or with real names.
+  Check the PNG header, rename to `images/<KEY>.png`.
+- Fix-ups with OpenCV when needed: crop/reframe, pad a side with a wall strip, recolour skin to soul-blue (HSV mask),
+  move thought bubbles below the badge. The render trims ~5% per side; captions sit at ~68% height, badge in top 12%,
+  end text at 14-25% from the top - keep faces out of those areas.
+
+## 4. Voice - Gemini "Puck" (voice.yaml)
+- Voice chat: `https://gemini.google.com/u/1/app/cf7814a3e2fe4eb6` - always the same chat so the voice stays the same.
+  Paste the prompt from voice.yaml + the full script text.
+- "Download track" shows only when the tab is in front and scrolled into view; it needs a REAL click (computer left_click on
+  the ref), a JS click does not download. If "Cancel response?" appears, click No.
+- Save as `audio/<EP>_puck.wav`. Listen for skipped/added words; redo the take if wrong.
+
+## 5. Timing - `times_fixed`
+- Automatic alignment is often wrong. Use faster-whisper (word times) + `ytagents.audio.silences(wav, -38, 0.12)` and set
+  `times_fixed` = `[[start, end], ...]` per line by hand. faster-whisper: feed a float32 16 kHz raw file
+  (`ffmpeg -f f32le`), the new PyAV breaks its own file reader.
+
+## 6. Build - `python -m ytagents short untold-narak <ep>`
+- Makes `output/short.mp4`: 1080x1920, 30 fps, living-painting motion per image, ASS word captions (Spacing 0,
+  shaping=complex), drone music, loudnorm. Check: length ~45 s, loudness about -14 to -17 LUFS, no caption on faces.
+- Send the mp4 to the owner (SendUserFile) for review. Nothing goes out without the owner's OK.
+
+## 7. Publish (after the owner says "post")
+1. `python -m ytagents approve untold-narak <ep> --by Chaitanya`
+2. Push the mp4 to the `reels` branch (git plumbing: temp GIT_INDEX_FILE, read-tree origin/reels, hash-object,
+   update-index, commit-tree, push `<commit>:refs/heads/reels`). Check
+   `https://raw.githubusercontent.com/chaitanya7517/yt-agents/reels/untold-narak/<ep>.mp4` returns 200 (Instagram needs it).
+3. `python -X utf8 -m ytagents publish-short untold-narak <ep> --yes` (run from the main folder, where `.env` is;
+   `--only youtube|insta` for one platform).
+   - Schedule YouTube: `"publish_at": "<UTC time>"` in `release/meta.json` (uploads private + publishAt).
+   - Schedule Instagram: no API schedule; a one-time Windows task runs the `--only insta` command at the time (as for S006).
+4. Commit `release/published.json`, give the owner both links, remind them to pin the comment (`pinned_comment` in meta.json).
+- Best time so far: 19:00 IST. 1 Bhola video a day; quality over count.
+
+## 8. After posting
+- Next day: `python -m ytagents stats` (YouTube) + (YouTube + `insta-stats`, run alone with a timeout), write numbers + lesson in `learnings.md`.
+  Watch shares, saves and follows more than views.

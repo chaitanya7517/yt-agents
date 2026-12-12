@@ -39,6 +39,6 @@ finished video; the owner approves and posts. A run skips its channel while olde
 ## Open items
 - Untold Narak S006 vaitarani-roti: YouTube youtube.com/shorts/CQWSFLXEacg scheduled 12 Dec 19:00 IST; Instagram by the one-time
   Windows task UntoldNarak_S006_Instagram at 19:00 (log: logs/s006_insta.log). After it runs: commit release/published.json, delete scripts/post-s006-insta.bat. Next: S007 (does the mother's roti help Bhola? keep it honest: the text does not say so).
-  Gemini for Narak = 84 account at /u/1/. Owner's plan: 1 Bhola video a day, test Shorts only now and then.
+  Gemini for Narak = 84 account at /u/1/. Owner's plan: 1 Bhola video a day, test Shorts only now and then. How we make a Narak Short now: `channels/untold-narak/workflow.md`.
   Around 14 Dec: compare S004 with S001-S003 (share line) and with T01 adalat-chappal (hook test: youtube.com/shorts/Ld_X7Le_HAI , instagram.com/reel/DgxlFryh3Gu).
 - Later: move publish to GitHub Actions (phone button); maybe Gemini API for voice (~Rs 1/Short).
