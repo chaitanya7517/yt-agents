@@ -69,3 +69,12 @@
   lines 3-4 x1.08, rest x1.16 (ffmpeg atempo on the natural take) -> 50.5 s. Keep the hook at natural speed.
 - Browser-pane downloads get blocked after a few quick ones; the owner has to press Allow. One download per real click works best.
 - Story vs fact: the boat stopping halfway is our story; part 8 explains it with ch. II v.67-68 (own gift needed).
+
+## D01 (12 Dec 2026) - friendship test: likes yes, shares no
+- First hours on IG: 1,372 views, 49 likes, 6 saves, 2 shares (0.15%), 0 comments. S005 got 0.52% shares, best ever 1.9%.
+- Why: (1) "यमदूत" is a bad label to send to a friend ("you are my Yamdoot" sounds like an insult), so nobody shares it as a tag.
+  (2) Hook was a quiz in 3rd person ("सच्चा दोस्त कौन?"); our share winners talk to "आप" about a real person in the first 2 s.
+  (3) The warm payoff (line 7) came at ~22 s, then a lecture plus a warning about fake friends turned the mood negative.
+  (4) Ending was "follow"; there was no line the viewer could send as their own message.
+- Next friendship episode: 2nd-person hook naming the friend type, say "दोस्त" not "यमदूत" in the viewer lines
+  ("हर किसी की ज़िंदगी में एक ऐसा दोस्त होता है, जैसा भोला का है"), payoff by ~12 s, no fake-friend warning, last line = the message to send.
