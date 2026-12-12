@@ -55,3 +55,11 @@
 ## S005 - production notes
 - Say "LAMBA, PATLA-DUBLA bada aadmi" for यमदूत, or Gemini draws a chubby child. Memory bubbles: keep them below the badge (top 12%).
 - The Gemini voice player appears only when its tab is in front.
+
+## 12 Dec 2026 - S005 is the best Bhola part so far
+- Instagram (21 h): 13,985 views, 423 likes, 92 shares, 28 saves. YouTube: 1,282 views; subscribers 40 -> 50.
+- What it had: family emotion (son's offering feeds Bhola), one true fact, a concrete action ("माँ-पापा को फ़ोन") and a clear
+  person to send it to (भाई-बहन). Jokes (S004, T01) got 0-1 shares. KEEP this formula.
+- S006 adds: a hidden twist near the end (mother's first roti), 16 pictures for faster cuts, a follow line with a reason,
+  and the owner's idea: last picture = Bhola with folded hands, end card "आपका भोला". Compare S006 with S005.
+- Gemini: the Narak chats are in the 84 account = /u/1/ now (the 55 account is /u/0/).

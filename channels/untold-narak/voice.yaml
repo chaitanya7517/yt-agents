@@ -2,8 +2,8 @@
 # Owner choice (2026-12-08, final): Gemini voice "Puck" - young (28-35) friendly explainer, energetic,
 # curiosity-driven, like viral Instagram explainer Reels; ~15% slower than Puck default (sample S001_G2).
 # Rejected: Charon/Fenrir/Kore (AI-like, dramatic), Iapetus pandit style (too slow).
-engine: gemini-app (Task chat, Pro account /u/0/)
-chat: https://gemini.google.com/u/0/app/cf7814a3e2fe4eb6   # keep using THIS chat so the voice stays the same
+engine: gemini-app (Task chat, 84 account /u/1/)
+chat: https://gemini.google.com/u/1/app/cf7814a3e2fe4eb6   # keep using THIS chat so the voice stays the same
 prompt: 'Bilkul ISI S001_G2 (Puck) wali awaaz, andaz aur raftaar mein ye script ka audio file banao. Aakhri 2 lines thodi dheemi aur pakki samaapti. Shabd bilkul wahi, kuch add/skip mat karo.'
 speaker: gemini-Puck-slow
 language: hi-IN
