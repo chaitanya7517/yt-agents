@@ -78,3 +78,10 @@
   (4) Ending was "follow"; there was no line the viewer could send as their own message.
 - Next friendship episode: 2nd-person hook naming the friend type, say "दोस्त" not "यमदूत" in the viewer lines
   ("हर किसी की ज़िंदगी में एक ऐसा दोस्त होता है, जैसा भोला का है"), payoff by ~12 s, no fake-friend warning, last line = the message to send.
+
+## S006 (12 Dec 2026) - low views after S005's 56k
+- After about 4 h: IG 526 views, 8 shares (1.5%, a good share rate), 0 saves; YT 494 views. Too early to judge; check after 48 h.
+- Likely causes: hook names no subject ("इस नदी पर…"), and S005's hook was a universal question ("मरने के बाद भी भूख…?").
+  The mother twist (the share trigger) came at ~35 s, so most viewers swiped before it. "Part 6" plus a cliffhanger is weak for non-followers.
+  D01 went out 3 h later on the same account, so the two posts split the first push.
+- Rule: one post per day per platform; put the emotional twist in the first 10 s; each part must stand alone.
