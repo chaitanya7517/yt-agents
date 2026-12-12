@@ -38,6 +38,7 @@ finished video; the owner approves and posts. A run skips its channel while olde
 
 ## Open items
 - Untold Narak S006 vaitarani-roti published 12 Dec 19:00: youtube.com/shorts/CQWSFLXEacg , instagram.com/reel/Dg2aiC-SnqF/ .
+  D01 sachcha-dost (new series 'दोस्ती की बात', test) published 12 Dec 21:46: youtube.com/shorts/IPG0b-xgdJg , instagram.com/reel/Dg2tn-WgAgP/ .
   S007 maa-ki-roti waits for the owner's review (v2: first 2 lines at natural speed; tests open loop + reveal pauses).
   Next: S008 - why the boat stopped: ch. II v.67 (boat only for one's OWN cow gift); mother's food reached him, crossing needs his own merit.
   Gemini for Narak = 84 account at /u/1/. Owner's plan: 1 Bhola video a day, test Shorts only now and then. How we make a Narak Short now: `channels/untold-narak/workflow.md`.
