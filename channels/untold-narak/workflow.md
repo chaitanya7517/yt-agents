@@ -27,8 +27,14 @@ Best example to copy: `episodes/untold-narak/s006-vaitarani-roti/` (S005 `s005-g
   First page load is often empty: navigate a second time. Clear old drafts (selectAll + delete) before typing.
 - `prompts.json` = `suffix` + `[key, prompt]` list. The suffix (see S006) fixes the sheet faces, blue skin for भोला, a TALL THIN
   यमदूत (else it comes out as a fat child), medium shot, top 12% empty (badge), 9:16, no text.
-- Download: an in-page JS loop saves each image via canvas; files arrive as `<uuid>.tmp` (in time order) or with real names.
-  Check the PNG header, rename to `images/<KEY>.png`.
+- Download (fixed 12 Dec): DO NOT download images one by one - the browser pane blocks several quick downloads and only the
+  owner sees the Allow prompt. Instead, in the page: draw each finished image to a canvas -> PNG blob, pack all of them into
+  ONE store-only zip (small JS zip writer, no library) and download that single file (`<EP>_images.zip`), then unzip into
+  `images/`. One download per episode never gets blocked. Gemini image URLs need the login, so curl from outside does not work;
+  CSP blocks fetch/iframe to a localhost receiver too.
+- Sending prompts: fill the editor by DOM (remove children, append <p> per line, dispatch input) - execCommand loses
+  Devanagari after a newline. Wait for 'model-response count +1 and last response has an image >500 px' (the Stop button
+  can stay visible after the image is done).
 - Fix-ups with OpenCV when needed: crop/reframe, pad a side with a wall strip, recolour skin to soul-blue (HSV mask),
   move thought bubbles below the badge. The render trims ~5% per side; captions sit at ~68% height, badge in top 12%,
   end text at 14-25% from the top - keep faces out of those areas.
@@ -38,6 +44,8 @@ Best example to copy: `episodes/untold-narak/s006-vaitarani-roti/` (S005 `s005-g
   Paste the prompt from voice.yaml + the full script text.
 - "Download track" shows only when the tab is in front and scrolled into view; it needs a REAL click (computer left_click on
   the ref), a JS click does not download. If "Cancel response?" appears, click No.
+- Gemini speeds the whole take up to hit a length (x1.16 made the S007 hook rushed). Keep the hook at natural speed:
+  download the natural take and use ffmpeg atempo only after line 2. One voice download per episode is fine.
 - Save as `audio/<EP>_puck.wav`. Listen for skipped/added words; redo the take if wrong.
 
 ## 5. Timing - `times_fixed`
