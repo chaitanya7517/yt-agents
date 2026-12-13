@@ -49,7 +49,8 @@ Best example to copy: `episodes/untold-narak/s006-vaitarani-roti/` (S005 `s005-g
 - If "Download track" gets blocked (13 Dec): in the voice tab, `fetch()` the `<video>` src of the last model-response
   (contribution.usercontent... URL, credentials included) to get the wav blob, send it to the image tab with a
   BroadcastChannel, and download it there inside a one-file zip with the same zip helper. Downloads can take a few
-  minutes to land in Downloads: wait before retrying.
+  minutes to land in Downloads. Seen 13 Dec: a download often lands only when the NEXT download starts, so
+  if it does not appear in ~1 min, call the download once more (then delete the duplicate).
 - Save as `audio/<EP>_puck.wav`. Listen for skipped/added words; redo the take if wrong.
 
 ## 5. Timing - `times_fixed`
