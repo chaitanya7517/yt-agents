@@ -25,4 +25,4 @@ Chosen: 1 (the 13.9M / 18.3M outliers used this exact question) with 2 as the li
 9. [S09_DAY13] और तेरहवें दिन… यमदूत उसे बाँधकर ले जाते हैं।
 10. [S10_ALONE] घर छोड़कर… बिल्कुल अकेले।
 11. [S11_SEND] भोला के ये तेरह दिन… पूरी कहानी देखनी है? भाग एक में है… लिंक नीचे और बायो में है।  (v2, owner 13 Dec: link to L01 instead of the grief send line)
-12. [S12_NAMASTE] आपके घर में तेरहवीं होती है? हाँ या ना लिखिए… लाइक कीजिए, और Untold Narak को फ़ॉलो कीजिए।
+12. [S12_NAMASTE] लाइक कीजिए, और Untold Narak को फ़ॉलो कीजिए।  (v3, owner: do not ask about terahvi)
