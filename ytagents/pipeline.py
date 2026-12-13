@@ -47,11 +47,11 @@ def script(e: Episode, minutes=None):
     res = e.path("research.md").read_text(encoding="utf-8") if e.path("research.md").exists() else ""
     d = e.load()
     from . import series
-    ans = llm.json_answer(prompt("script"), f"{channel_brief(p)}\n\n{series.brief(e.channel, e.slug)}\n\n"
+    ans = llm.json_answer(prompt("script") + "\n\n" + prompt("hooks"), f"{channel_brief(p)}\n\n{series.brief(e.channel, e.slug)}\n\n"
                           f"TARGET LENGTH: {minutes} minutes "
                           f"(~{int(minutes*120)} spoken Hindi words)\nTOPIC: {d.get('topic','')}\n\nRESEARCH NOTES:\n{res}")
     d.update({k: ans[k] for k in ("title_ideas", "chapters", "overlays", "images", "shots", "thumbnail",
-                                  "subscribe_badge", "end_card", "poll_card", "series") if k in ans})
+                                  "subscribe_badge", "end_card", "poll_card", "series", "hook_options") if k in ans})
     series.upsert(e.channel, e.slug, title=(ans.get("title_ideas") or [None])[0],
                   summary=(ans.get("series") or {}).get("summary"),
                   next_poll=(ans.get("series") or {}).get("next_poll"))

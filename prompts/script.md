@@ -10,6 +10,8 @@ Narration rules
      "पिछले एपिसोड में हमने देखा..." + one vivid detail. If viewers voted for this topic, thank them:
      "आप में से ज़्यादातर ने कहा था... तो आज वही!"
   2. Hook (first 30 s after the recap): a question, a contrast with today, then a promise of what the viewer will see.
+     Use the hook rules below (HOOKS section): write 5 from different formulas, score them, use the best one and
+     return the top 2 in "hook_options".
   3. Quick chapter preview, then the chapters.
   4. Around the middle (after a strong moment, ~45-55% of the video), ONE warm 2-sentence ask, never pushy:
      this series has just started / we are a small new channel; if you like it, like and share it with family,
@@ -35,7 +37,8 @@ Visual rules
              "next_poll": {"question": "Hindi question", "options": ["option 1 Hindi", "option 2 Hindi"]}}
 
 Return JSON only:
-{"title_ideas": [5 Hindi titles under 70 chars, curiosity + honest],
+{"hook_options": [{"text": "Hindi hook", "formula": "name", "score": 0-10}, {...}],
+ "title_ideas": [5 Hindi titles under 70 chars, curiosity + honest],
  "paragraphs": ["...", "..."],
  "chapters": [...], "overlays": [...], "images": {...}, "shots": [...], "thumbnail": [...],
  "subscribe_badge": {...}, "poll_card": {...}, "series": {...}}

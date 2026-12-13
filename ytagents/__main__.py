@@ -119,6 +119,15 @@ def main(argv=None):
     s.add_argument("channel")
     s = sub.add_parser("review", help="Analytics agent: stats + comments -> learnings.md")
     s.add_argument("channel")
+    s = sub.add_parser("outliers", help="Research: videos that beat their own channel's median views (lift)")
+    s.add_argument("channel", help="our channel (its token is used for the API)")
+    s.add_argument("--query", help="YouTube search; the channels found are checked")
+    s.add_argument("--handle", action="append", default=[], help="@handle of a channel to check (repeatable)")
+    fmt = s.add_mutually_exclusive_group()
+    fmt.add_argument("--shorts", dest="shorts", action="store_true", default=None, help="Shorts only")
+    fmt.add_argument("--long", dest="shorts", action="store_false", help="long videos only")
+    s.add_argument("--per", type=int, default=20, help="recent videos per channel (max 50)")
+    s.add_argument("--min-lift", type=float, default=2.0)
 
     a = ap.parse_args(argv)
     if a.cmd == "new-channel":
@@ -220,6 +229,10 @@ def main(argv=None):
         return
     if a.cmd == "review":
         P.review_channel(a.channel)
+        return
+    if a.cmd == "outliers":
+        from .outliers import run as outliers_run
+        outliers_run(a.channel, query=a.query, handles=a.handle, shorts=a.shorts, per=a.per, min_lift=a.min_lift)
         return
 
     e = Episode(a.channel, a.episode)

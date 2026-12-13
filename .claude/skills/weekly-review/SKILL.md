@@ -9,4 +9,7 @@ For each channel in `channels/` (skip `_template`) that has a token:
 2. Read the new section in `learnings.md`; trim duplicates so the file stays short.
 3. Message the owner (simple Hindi or English): subscribers and views this week, best and weakest video with
    average % watched, 3 changes for the next episode, 3 next topic ideas from comments, and the poll result (which option won, how many votes).
-4. Commit `channels/*/analytics/` and `learnings.md`.
+4. Once a month, or when picking new topics: `python -m ytagents outliers <channel> --query "<niche words>"` (add `--shorts`
+   for Shorts channels) -> analytics/outliers.md. Tell the owner the top 5 by lift, their shared pattern, and which one we
+   could make in our own style. Study only, never copy.
+5. Commit `channels/*/analytics/` and `learnings.md`.

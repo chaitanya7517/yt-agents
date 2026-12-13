@@ -111,3 +111,27 @@ def test_short_ending_asks_like_and_follow():
     assert missing_asks(ok) == []
     old = {"lines": [{"text": "Untold Narak को फ़ॉलो कीजिए।"}], "end_text": "भाग 3 कल • Follow करें"}
     assert missing_asks(old) == ["last spoken line: no like", "end_text: no like"]
+
+
+def test_outlier_lift_per_format_and_age():
+    import datetime as dt
+    from ytagents.outliers import iso_seconds, label, score
+    assert iso_seconds("PT1M5S") == 65 and iso_seconds("PT2H") == 7200 and iso_seconds("P1DT1S") == 86401
+    assert (label(6), label(3), label(1.6), label(1.0)) == ("huge", "strong", "mild", "")
+    now = dt.datetime(2026, 12, 13, tzinfo=dt.timezone.utc)
+    old = now - dt.timedelta(days=10)
+    v = lambda i, views, sec, pub=old: {"id": str(i), "title": str(i), "channel": "c", "views": views,
+                                         "seconds": sec, "published": pub}
+    vids = [v(1, 1000, 50), v(2, 1000, 50), v(3, 1000, 50), v(4, 9000, 50),
+            v(5, 50, 600), v(6, 100, 600), v(7, 100, 600),            # only 3 long videos -> no baseline
+            v(8, 99999, 40, now - dt.timedelta(days=1))]              # too young -> left out
+    out = {r["id"]: r for r in score(vids, now)}
+    assert set(out) == {"1", "2", "3", "4"}
+    assert out["4"]["lift"] == 9.0 and out["4"]["label"] == "huge" and out["1"]["baseline"] == 1000
+
+
+def test_hook_rules_reach_the_script_prompt():
+    from ytagents.pipeline import prompt
+    h = prompt("hooks")
+    assert "Write 5, keep 2" in h and "Story formula" in h
+    assert "hook_options" in prompt("script")

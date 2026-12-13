@@ -11,6 +11,11 @@ Rules for a good thumbnail:
 - Readable at 160x90 px (phone). Leave the bottom-right corner empty (YouTube shows the duration there).
 - Honest: the thumbnail must show something that is really in the video.
 
+Title + thumbnail are ONE unit (studied from public packaging skills):
+- Write 10 titles, keep the best 3. Title <= 60 chars, the subject in the first 40 (phone feed cuts there).
+- The thumbnail words must say something DIFFERENT from the title (same promise), max 3-4 words.
+- A number, a name, a place or a year beats any adjective. At most 2 words in capitals.
+
 Steps: write 2-3 variants in episode.json "thumbnail" (image, lines, side, badge, focus, zoom), run
 `python -m ytagents thumbnail <channel> <episode>`, look at release/thumbnail_*.jpg at small size,
 set "thumbnail_choice", re-run. Then finalise "meta" (title <= 70 chars, description, tags) and run `meta`.
