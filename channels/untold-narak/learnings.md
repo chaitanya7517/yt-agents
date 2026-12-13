@@ -106,3 +106,23 @@
   4. 30-40 s total; end on the answer or a twist line that loops to the start; no long outro.
   5. One Short per day per platform (already the rule) - never two the same day.
   6. Ask one easy comment question in the last line ("आपके घर में ये होता है? हाँ / ना") to start comments.
+
+## Instagram drop-off / growth check - 13 Dec 2026 (49 Reels, 10 Nov - 12 Dec, API insights)
+- Last 4 weeks: 133k views (99.9% Reels), +152 followers, -10 unfollows. Followers 320. Audience 25-44 (68%), men 46% /
+  women 32%, cities Delhi, Mumbai, Rajkot, Pune, Ahmedabad (Gujarat strong).
+- Two hits make 77% of all views: S005 "खाना कौन भेजता है" 62.8k views / 350 shares / 116 saves / 17.2 s avg watch,
+  and "आँसू" fact 39.3k / 760 shares / 224 saves / 19.6 s. Both = grief for a family member + "what YOU can do for them".
+  Shares are what push a Reel: hits 0.6-1.9% share rate, normal Reels 0-0.5%.
+- Avg watch time on 35-50 s Reels is 8-21 s (= people leave around the 40% mark). Best watch (18-21 s): मौत पास हो तो
+  क्या करें 20.7, आँसू 19.6, वैतरणी 19.1, खाट से ज़मीन 18.2. Worst (8-10 s): plain numbers (श्राद्ध गिनती 8.5,
+  84 लाख 10.2, अर्थी का फल 10.5), preta/king stories 8.0, the joke Reel चप्पल 11.1 (0 shares).
+- Bhola series on Instagram: S005 hit, S001 697, S002 1378, S003 1892, S004 1129, S006 वैतरणी 1047, D01 दोस्त 2137
+  (36 shares - share-friendly topic). Only parts with a family-emotion core break out.
+- Comments: 0-2 per Reel (mostly our own) on Instagram too. Follows per 1000 views are tiny (62k-view hit -> ~100 follows):
+  people do not see a reason to follow (series is not obvious from one Reel).
+- RULES for Instagram (on top of the 13 Dec YouTube rules):
+  1. Core of every Short = family emotion + a practical "आप अपने के लिए क्या कर सकते हैं" answer (the two hits).
+  2. Give one reason to send it ("जिसने अपना खोया है, उसे भेजो") only when the topic is grief/family - jokes did not get shares.
+  3. Caption first line = the hook claim; add "Part N | भोला की यमलोक यात्रा" so people see a series and follow.
+  4. Avoid pure number facts and preta stories.
+  5. Skip rate is only in the Instagram app (Reel -> View insights); check it for S005 vs S006 by hand.
