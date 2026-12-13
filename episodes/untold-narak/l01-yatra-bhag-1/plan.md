@@ -29,5 +29,6 @@ About 130 images at 16:9, a new image or camera move every 5-6 s; Puck voice in 
 ## Steps
 1. Characters sheet + 2 sample scenes -> owner OK (done 13 Dec)
 2. research.md (all rites with verses) - done
-3. script.md (chapter-wise Hindi narration) -> owner OK  <- now
+3. script.md -> owner OK (13 Dec, "दुकान खुलती… बंद होती" fix)
+   shots_plan.py + prompts.json: 103 images  <- now (images running)
 4. images (16:9), voice, render, thumbnail -> owner review
