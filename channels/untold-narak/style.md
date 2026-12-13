@@ -30,3 +30,14 @@ Step-by-step production (images, voice, timing, build, publish): see `workflow.m
 - Only the cast of brand/characters_v1.jpg (भोला, यमदूत, यमराज, चित्रगुप्त), with the same soft round faces and clothes as the sheet.
   No new characters. Realistic close-ups drift away from the sheet: use medium shots and describe the sheet clothes in the prompt
   (see suffix_v3 in episodes/untold-narak/t01-adalat-chappal/prompts.json).
+
+## Shorts format from S012 (owner OK 13 Dec 2026, after measuring @sochozaratv)
+- Every Short is a complete story on its own: a new viewer understands it without any earlier part. Bhola and family stay
+  as the cast, but no "भाग N" set-up and no "last time" recap.
+- 25-30 s. A NEW picture every 1.2-1.5 s: write the narration as 18-24 short lines (4-6 words each), one image per line.
+  No Veo/motion needed; the living-painting move stays.
+- Core: grief/family emotion + a practical "आप अपने के लिए क्या कर सकते हैं" answer from research.md. No pure number facts,
+  no preta/king fables, no jokes.
+- Seconds 0-1: the claim about "you / your family" in one line. By second 4: the first piece of the answer (never Bhola set-up).
+- Last 3 s: one bitter-truth or twist line people can quote, then "जिसने अपना खोया है, उसे ये भेजो" (no "भाग 1" ask in these).
+- Caption first line = the hook claim; then "भोला की यमलोक यात्रा"; pinned comment = L01 link.
