@@ -27,7 +27,7 @@ Rules: every rite checked in research.md (Garuda Purana chapter/verse); customs 
 About 130 images at 16:9, a new image or camera move every 5-6 s; Puck voice in 6 chunks; one subscribe ask at ~3:00.
 
 ## Steps
-1. Characters sheet + 2 sample scenes -> owner OK  <- now
-2. research.md (all rites with verses)
-3. script.md (chapter-wise Hindi narration) -> owner OK
+1. Characters sheet + 2 sample scenes -> owner OK (done 13 Dec)
+2. research.md (all rites with verses) - done
+3. script.md (chapter-wise Hindi narration) -> owner OK  <- now
 4. images (16:9), voice, render, thumbnail -> owner review
