@@ -17,19 +17,19 @@ from ytagents import audio  # noqa: E402
 SR = 44100
 L = json.loads((HERE / "episode.json").read_text(encoding="utf-8"))["paragraphs"]
 HOOKS = ["श्मशान में जो मटका फोड़ा जाता है… गरुड़ पुराण में उसका ज़िक्र तक नहीं है।",
-         "पर भोला की आत्मा… उस कच्चे मटके के पास क्यों आई? पूरी कहानी… भाग एक में। लिंक नीचे है।",
+         "पर भोला की आत्मा… उस कच्चे मटके के पास क्यों आई? पूरी कहानी… भाग एक में। लिंक… बायो में और कमेंट में है।",
          "मरते इंसान को… खाट से उतारकर ज़मीन पर क्यों लिटाते हैं?",
-         "उस रात भोला के दरवाज़े पर… कौन खड़ा था? पूरी कहानी… भाग एक में। लिंक नीचे है।",
+         "उस रात भोला के दरवाज़े पर… कौन खड़ा था? पूरी कहानी… भाग एक में। लिंक… बायो में और कमेंट में है।",
          "मरने के बाद… आत्मा का नया शरीर, चावल के पिंड से बनता है।",
-         "पर दसवें दिन… भोला को अपनी माँ की रोटी क्यों याद आई? पूरी कहानी… भाग एक में। लिंक नीचे है।"]
+         "पर दसवें दिन… भोला को अपनी माँ की रोटी क्यों याद आई? पूरी कहानी… भाग एक में। लिंक… बायो में और कमेंट में है।"]
 
 # slug, badge, hook_text, hook image, L01 line range, image per L01 line, cta image ; crop centre x per image
 SHORTS = [
-    ("s008-matka-sach", "गरुड़ पुराण · मटके का सच", "ये मटका किसके लिए?", "T1_POT_NIGHT", (59, 63),
+    ("s008-matka-sach", "गरुड़ पुराण | मटके का सच", "ये मटका किसके लिए?", "T1_POT_NIGHT", (59, 63),
      ["F11_POT_BREAK_TRAD", "F11_POT_BREAK_TRAD", "F12_RAW_POT", "F12_RAW_POT", "F13_POT_SOUL"], "T1_POT_NIGHT"),
-    ("s009-zameen-kyon", "गरुड़ पुराण · आख़िरी पल", "ज़मीन पर क्यों?", "D07_ON_GROUND", (29, 33),
+    ("s009-zameen-kyon", "गरुड़ पुराण | आख़िरी पल", "ज़मीन पर क्यों?", "D07_ON_GROUND", (29, 33),
      ["D05_AMMA_ORDERS", "D06_GOBAR_FLOOR", "D07_ON_GROUND", "D08_COT_SHADOW", "D09_TIL_KUSH_TULSI"], "A04_DOOR_SHADOWS"),
-    ("s010-pind-se-sharir", "गरुड़ पुराण · 10 दिन", "चावल से नया शरीर?", "G03_NEW_BODY", (70, 78),
+    ("s010-pind-se-sharir", "गरुड़ पुराण | 10 दिन", "चावल से नया शरीर?", "G03_NEW_BODY", (70, 78),
      ["G03_NEW_BODY", "G04_DAILY_PIND", "G05_FOUR_PARTS", "G06_HEAD", "G07_NECK_HEART", "G08_BACK_NAVEL",
       "G09_HIPS_THIGHS", "G10_FULL_BODY", "G11_HUNGER"], "G16_AMMA_ROTI_AGAIN"),
 ]
@@ -38,6 +38,7 @@ CX = {"T1_POT_NIGHT": .66, "F11_POT_BREAK_TRAD": .62, "F12_RAW_POT": .62, "F13_P
       "A04_DOOR_SHADOWS": .22, "G03_NEW_BODY": .6, "G04_DAILY_PIND": .5, "G05_FOUR_PARTS": .45, "G06_HEAD": .62,
       "G07_NECK_HEART": .65, "G08_BACK_NAVEL": .6, "G09_HIPS_THIGHS": .62, "G10_FULL_BODY": .7, "G11_HUNGER": .55,
       "G16_AMMA_ROTI_AGAIN": .42}
+Q_CUT = [3.79, 2.60, 3.58]   # seconds into each CTA clip where "पूरी कहानी" starts (quietest point)
 
 
 def sh(*c):
@@ -101,7 +102,11 @@ def main():
         # CTA
         c0, c1 = cuts[2 * n + 1]
         f = d / "build" / "a2.wav"
-        sh("ffmpeg", "-v", "error", "-y", "-ss", f"{c0}", "-to", f"{c1}", "-i", str(src), "-ac", "1", "-ar", str(SR), str(f))
+        # question part of the old CTA line + new tail "पूरी कहानी… भाग एक में। लिंक… बायो में और कमेंट में है।"
+        sh("ffmpeg", "-v", "error", "-y", "-ss", f"{c0}", "-to", f"{c0 + Q_CUT[n]}", "-i", str(src),
+           "-ss", "0", "-to", "3.5", "-i", str(HERE / "audio" / "SH_tail.wav"),
+           "-filter_complex", f"[0:a]aresample={SR},aformat=channel_layouts=mono,apad=pad_dur=0.2[q];"
+           f"[1:a]aresample={SR},aformat=channel_layouts=mono[t];[q][t]concat=n=2:v=0:a=1", str(f))
         parts += [gap, f]; t += 0.15
         dc = audio.duration(f)
         crop(cimg, d / "images" / "K99_CTA.png")
@@ -112,7 +117,7 @@ def main():
         sh("ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c:a", "pcm_s16le",
            str(d / "audio" / "voice.wav"))
         short = {"badge": badge, "hook_text": htxt,
-                 "end_text": "पूरी कहानी · भाग 1\\Nलिंक नीचे 👇", "end_from_line": len(lines) - 1,
+                 "end_text": "पूरी कहानी | भाग 1\\Nलिंक बायो और कमेंट में", "end_from_line": len(lines) - 1,
                  "lines": lines, "times_fixed": times, "source": "teaser of l01-yatra-bhag-1"}
         (d / "short.json").write_text(json.dumps(short, ensure_ascii=False, indent=1), encoding="utf-8")
         print(slug, f"{audio.duration(d / 'audio' / 'voice.wav'):.1f}s", len(lines), "lines")
