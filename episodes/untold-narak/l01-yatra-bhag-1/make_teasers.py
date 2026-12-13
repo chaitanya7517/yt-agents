@@ -25,8 +25,8 @@ HOOKS = ["श्मशान में जो मटका फोड़ा ज�
 
 # slug, badge, hook_text, hook image, L01 line range, image per L01 line, cta image ; crop centre x per image
 SHORTS = [
-    ("s008-matka-sach", "गरुड़ पुराण | मटके का सच", "ये मटका किसके लिए?", "T1_POT_NIGHT", (59, 63),
-     ["F11_POT_BREAK_TRAD", "F11_POT_BREAK_TRAD", "F12_RAW_POT", "F12_RAW_POT", "F13_POT_SOUL"], "T1_POT_NIGHT"),
+    ("s008-matka-sach", "गरुड़ पुराण | मटके का सच", "ये मटका किसके लिए?", "T1_POT_NIGHT", (61, 63),   # 59-60 repeat the hook -> cut (13 Dec drop-off rule)
+     ["F12_RAW_POT", "F12_RAW_POT", "F13_POT_SOUL"], "T1_POT_NIGHT"),
     ("s009-zameen-kyon", "गरुड़ पुराण | आख़िरी पल", "ज़मीन पर क्यों?", "D07_ON_GROUND", (29, 33),
      ["D05_AMMA_ORDERS", "D06_GOBAR_FLOOR", "D07_ON_GROUND", "D08_COT_SHADOW", "D09_TIL_KUSH_TULSI"], "A04_DOOR_SHADOWS"),
     ("s010-pind-se-sharir", "गरुड़ पुराण | 10 दिन", "चावल से नया शरीर?", "G03_NEW_BODY", (70, 78),
