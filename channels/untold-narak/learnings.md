@@ -85,3 +85,24 @@
   The mother twist (the share trigger) came at ~35 s, so most viewers swiped before it. "Part 6" plus a cliffhanger is weak for non-followers.
   D01 went out 3 h later on the same account, so the two posts split the first push.
 - Rule: one post per day per platform; put the emotional twist in the first 10 s; each part must stand alone.
+
+## YouTube Shorts drop-off check - 13 Dec 2026 (owner asked: why do people skip?)
+- Channel: 12.6k Shorts views since Oct; 96% from the Shorts feed, 4% search. India 95%, Nepal 3%. Age 25-44 = 64%, men 56%.
+- Stayed-to-watch (Studio, Shorts feed): S001 57.6, S002 61.0, S003 ~, S004 59.2, S005 67.2, S006 57.6, 247 योजन 58.0,
+  कड़वी चीज़ 56.1, 5JA555 story 63.5. So ~40% swipe away in the first second -> first frame + first words are weak.
+- Retention curve (audienceWatchRatio): Bhola parts hold ~1.0 to 4 s, then fall to 0.55-0.60 by 12 s (S001, S002,
+  S003, S004, xUgf fact). The old winners (247 योजन, कड़वी चीज़) fall gently (1.06 at 10 s, 0.94 at 17 s).
+  Relative retention: winners 0.65-0.70, Bhola parts 0.34-0.46 (below similar Shorts).
+- Cause seen in the scripts: the hook asks a question (0-4 s), then at 4-8 s the Short switches to story set-up
+  ("भोला पहुँचा अगले नगर…", "भोला पकड़ा गया…", "भोला पहुँचा वैतरणी के किनारे…") instead of moving toward the answer.
+  The viewer's question is parked -> swipe.
+- Last 10 s also drop hard (0.42 -> 0.13): "next part" outros end the watch; winners ended on the answer and looped.
+- Two Shorts on the same day (12 Dec: CQWS + IPG0 = 757 vs 4 views; 10 Dec: 3 Shorts) -> the second gets almost nothing.
+- Engagement: 0-1 comments per Short, ~0.5 subs per 100 views.
+- RULES for next Shorts:
+  1. First frame = the most striking picture of the Short (Yamdoot/soul close, big text), not a calm scene.
+  2. First sentence <= 2 s, a claim about YOU ("आपके मरने के बाद…"), not a question about Bhola.
+  3. 4-12 s must give the first piece of the answer (a number / object / rule). Bhola set-up max one short line, later.
+  4. 30-40 s total; end on the answer or a twist line that loops to the start; no long outro.
+  5. One Short per day per platform (already the rule) - never two the same day.
+  6. Ask one easy comment question in the last line ("आपके घर में ये होता है? हाँ / ना") to start comments.
