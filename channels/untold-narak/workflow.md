@@ -39,6 +39,15 @@ Best example to copy: `episodes/untold-narak/s006-vaitarani-roti/` (S005 `s005-g
   move thought bubbles below the badge. The render trims ~5% per side; captions sit at ~68% height, badge in top 12%,
   end text at 14-25% from the top - keep faces out of those areas.
 
+## 13 Dec 2026 (S011) - what changed
+- Sign-in order changed: the 84 account is `/u/0/` now (55 is `/u/1/`). Check the account label before sending.
+- The old voice chat cf7814a3e2fe4eb6 no longer loads (empty page, Send does nothing). S011 voice: NEW chat in Task mode
+  (29b22cef138184aa) asking for Gemini TTS "Puck", ~15% slower. Owner to confirm it sounds like the old Bhola voice.
+- Voice download that works: in the page `fetch(<audio src>, {credentials:'include'})` -> blob -> `<a download>`.
+- Images: keep the blobs in the page (`window.__p.blobs`), then ONE zip download. With the pane hidden the download waits
+  for the owner's Allow; ask once, then it lands.
+- faster-whisper is installed on the laptop now (word check + line times).
+
 ## 4. Voice - Gemini "Puck" (voice.yaml)
 - Voice chat: `https://gemini.google.com/u/1/app/cf7814a3e2fe4eb6` - always the same chat so the voice stays the same.
   Paste the prompt from voice.yaml + the full script text.
