@@ -12,6 +12,7 @@ Secrets only in the laptop `.env` - never ask for, print or commit tokens. Owner
 | untold-narak ("Untold Story of Narak" + IG @untold.narak) | YouTube Shorts + Instagram Reels | 45 s, 9:16, "भोला की यमलोक यात्रा" cartoon cast, word captions | Gemini Puck (slower) | S006 vaitarani-roti: youtube.com/shorts/CQWSFLXEacg , instagram.com/reel/Dg2aiC-SnqF/ |
 | old-india "मिट्टी के किस्से" (@MittiKeKisseHindi) | YouTube | 5-6 min, FAST living paintings | Gemini Charon | Ep5 youtu.be/2cjzKoR2orM (poll comment: owner pins) |
 | dadi-ki-kahaniyan (@DadiKiKahaniyanSleep) | YouTube | 12 min bedtime, slow living paintings | Gemini (Dadi chat) | Ep1 youtu.be/gFW9IJsfXlM |
+| jyotish-rahasya "ज्योतिष रहस्य" (@grahonkerahasya, 55 account, created 14 Dec) | YouTube Shorts (Insta next) | ~48 s graha thriller with a character, Gemini images (chat 0f6f45ee015c6768) + smooth mode (xfade, Gemini music, whooshes, voice_fx) | Gemini Algenib (chat 6463e80b826f43c5) | p01 rahu-ketu built, not posted |
 
 **TinyVerse Studio** (`tinyverse-studio`, @TinyVerseStudioASMR, English, ASMR): owner supplies finished videos; Claude only
 uploads and analyses. Channel created and connected 10 Dec 2026.

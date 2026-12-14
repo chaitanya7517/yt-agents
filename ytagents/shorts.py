@@ -109,12 +109,15 @@ def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, deta
     # a picture stays until the next line starts (pauses included)
     starts = [0.0] + [times[i + 1][0] for i in range(len(times) - 1)]
     ends = starts[1:] + [total + 0.6]
-    clips = e / "build" / "clips"; clips.mkdir(parents=True, exist_ok=True)
+    # optional smooth mode (short.json "xfade": seconds): every clip is xfade longer and pictures cross-dissolve
+    # around each line start; without the key the old hard-cut concat is used (Narak autopilot unchanged)
+    xf = float(d.get("xfade", 0) or 0)
+    clips = e / "build" / ("clips_xf" if xf else "clips"); clips.mkdir(parents=True, exist_ok=True)
     lst = []
     for i, ln in enumerate(d["lines"]):
         img = e / "images" / f"{ln['img']}.png"
         out = clips / f"{i:02d}_{ln['img']}.mp4"
-        frames = max(1, round((ends[i] - starts[i]) * FPS))
+        frames = max(1, round((ends[i] - starts[i] + xf) * FPS))
         if redo or not out.exists() or int(subprocess.run(
                 ["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v", "-show_entries",
                  "stream=nb_read_packets", "-of", "csv=p=0", str(out)], capture_output=True, text=True).stdout or 0) != frames:
@@ -132,15 +135,57 @@ def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, deta
     fonts = (ROOT / "assets" / "fonts").relative_to(ROOT).as_posix()
     ass = (e / "build" / "short.ass").relative_to(ROOT).as_posix()
     dur = total + 0.6
-    # soft low drone under the voice (no copyrighted music), voice to -14 LUFS
-    fc = (f"[0:v]ass='{ass}':fontsdir='{fonts}':shaping=complex,format=yuv420p[v];"
-          f"[1:a]aresample=48000,apad=pad_dur=0.6[vo];"
-          f"anoisesrc=color=brown:amplitude=0.5:d={dur},lowpass=f=180,volume=0.05[n];"
-          f"sine=f=55:d={dur},volume=0.025[s];"
-          f"[n][s]amix=inputs=2,afade=t=in:d=1.5,afade=t=out:st={dur - 1.5}:d=1.5[bed];"
-          f"[vo][bed]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(e / "build" / "clips.txt"),
-                    "-i", str(voice), "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-t", f"{dur:.2f}",
+    music = d.get("music")                       # optional music file (relative to the episode folder)
+    whoosh = d.get("whoosh")                     # optional: line numbers (1-based) that get a soft whoosh, or "all"
+    if xf:
+        # each clip i starts at starts[i] - xf/2 and dissolves into the next one, centred on the line start
+        ins = []
+        for x in lst:
+            ins += ["-i", x[6:-1]]
+        n = len(lst)
+        vf, prev = [], "0:v"
+        for k in range(1, n):
+            off = max(0.05, starts[k] - xf / 2)
+            vf.append(f"[{prev}][{k}:v]xfade=transition=fade:duration={xf}:offset={off:.3f}[x{k}]")
+            prev = f"x{k}"
+        vchain = ";".join(vf) + (";" if vf else "") + f"[{prev}]ass='{ass}':fontsdir='{fonts}':shaping=complex,format=yuv420p[v];"
+        ai = n                                   # voice is the input after the clips
+    else:
+        ins = ["-f", "concat", "-safe", "0", "-i", str(e / "build" / "clips.txt")]
+        vchain = f"[0:v]ass='{ass}':fontsdir='{fonts}':shaping=complex,format=yuv420p[v];"
+        ai = 1
+    ins += ["-i", str(voice)]
+    if music:
+        ins += ["-stream_loop", "-1", "-i", str(e / music)]
+        mvol = float(d.get("music_volume", 0.30))
+        # music under the voice, ducked while he speaks, gentle fades
+        bed = (f"[{ai + 1}:a]aresample=48000,atrim=0:{dur},volume={mvol},afade=t=in:d=1.0,"
+               f"afade=t=out:st={dur - 2.0}:d=2.0[mus];[vo0]asplit=2[vo][key];"
+               f"[mus][key]sidechaincompress=threshold=0.03:ratio=6:attack=40:release=450[bed];")
+    else:
+        # soft low drone under the voice (no copyrighted music)
+        bed = (f"anoisesrc=color=brown:amplitude=0.5:d={dur},lowpass=f=180,volume=0.05[n];"
+               f"sine=f=55:d={dur},volume=0.025[s];"
+               f"[n][s]amix=inputs=2,afade=t=in:d=1.5,afade=t=out:st={dur - 1.5}:d=1.5[bed];")
+    sfx, mix_n = "", 2
+    if whoosh:
+        pick = range(2, len(starts) + 1) if whoosh == "all" else [int(x) for x in whoosh]
+        hits = [starts[k - 1] for k in pick if 1 < k <= len(starts)]
+        if hits:
+            # a soft filtered-noise swell that peaks on the cut (synthesised, no third-party sound)
+            sfx = (f"anoisesrc=color=pink:amplitude=0.6:d=0.7:seed=7,highpass=f=300,lowpass=f=3500,"
+                   f"afade=t=in:d=0.45:curve=exp,afade=t=out:st=0.45:d=0.25,volume=0.10,asplit={len(hits)}"
+                   + "".join(f"[w{i}]" for i in range(len(hits))) + ";"
+                   + "".join(f"[w{i}]adelay={max(0, int((t - 0.45) * 1000))}:all=1[wd{i}];" for i, t in enumerate(hits))
+                   + "".join(f"[wd{i}]" for i in range(len(hits)))
+                   + f"amix=inputs={len(hits)}:normalize=0[sfx];")
+            mix_n = 3
+    # optional "voice_fx": extra ffmpeg audio filters for the voice only (warmth EQ, compression, light echo)
+    vfx = ("," + d["voice_fx"]) if d.get("voice_fx") else ""
+    fc = (vchain + f"[{ai}:a]aresample=48000{vfx},apad=pad_dur=0.6" + ("[vo0];" if music else "[vo];") + bed + sfx
+          + "[vo][bed]" + ("[sfx]" if sfx else "")
+          + f"amix=inputs={mix_n}:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-t", f"{dur:.2f}",
                     "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-maxrate", "14M", "-bufsize", "28M",
                     "-profile:v", "high", "-level", "4.1", "-r", str(FPS),
                     "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(outdir / "short.mp4")], check=True, cwd=ROOT)

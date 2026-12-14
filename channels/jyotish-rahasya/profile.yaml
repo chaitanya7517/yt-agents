@@ -30,9 +30,10 @@ subtitles:
   accent: "&H0000E5FF"
 
 youtube:
-  channel_id: ""             # not created yet
+  channel_id: "UCpAJCF6217vDN6RrK4j6pyA"
   token_secret: YT_TOKEN_JYOTISH_RAHASYA
   category_id: 27
+  handle: "@grahonkerahasya"
 
 default_tags: ["ज्योतिष", "राहु केतु", "नवग्रह", "jyotish", "rahu ketu", "hindu mythology", "shorts"]
 description_footer: "कथाएँ शास्त्रों से (स्रोत विवरण में)। यह चैनल भविष्यवाणी या उपाय नहीं बेचता।"
