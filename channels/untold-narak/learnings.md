@@ -144,3 +144,17 @@
 - Rules from this: Shorts 20-30 s and loopable (last line flows into the first); a text claim on frame 1; one Short a day
   at a fixed time; one format only (grief/family + answer). L01 long video: 67 views on day 1, as a Shorts-only
   audience does not click long videos. Link each Short to L01 (Studio "Related video") and lean on search titles.
+
+## S012 barahven-din-daan - first 6.5 h (14 Dec 2026, 20:30 IST) - first Short in the new 25-30 s format
+- Posted 14:00 IST (YouTube Yt1cCUb6OOI, Instagram Dg7B4O7z9r7). 33.6 s, 20 pictures (~1.7 s each), "you" hook, practical answer.
+- Instagram: 1,635 views, 1,299 reach, 43 likes, 33 shares, 6 saves, 1 comment. Avg watch 16.7 s = 50% of the Reel.
+  Share rate 2.0% = best ever (S005 hit 0.61%, आँसू hit 1.9%, S011 0.32%, D01 1.5%, S008 0.84%).
+  Watch share beats every older Short: S005 17.3/41 s = 42%, S011 18.3/48 s = 38%, S006 19.9/46 s = 43%, S008 13.3/30 s = 44%.
+- YouTube: 136 views, 7 likes, 1 comment (ours) in 6.5 h. S011 had 157 in 25.5 h, S006 806 in 49 h. Retention not in the API yet
+  (YouTube Analytics lags 1-2 days) - check `retention` on 16 Dec.
+- Same day S008 teaser went out 47 min earlier on Instagram (1,553 views, 13 shares, 13.3 s avg) -> two Reels in one hour split
+  the first push; rule "one post per day per platform" was broken by the teaser stop/start. S012 still out-shared it 2.5x.
+- Lesson so far: the S012 format (short lines, picture every ~1.5 s, "what YOU can do for your own" + emotional memory twist,
+  send line at the end) gives the best share rate and watch % we have measured. Keep it. Still to fix: length 33.6 s
+  (aim 28-30 s: one or two fewer lines, not faster voice).
+- Followers @untold.narak: 359 (320 on 12 Dec).
