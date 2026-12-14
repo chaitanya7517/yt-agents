@@ -131,3 +131,16 @@
 - The 3 L01 teaser Shorts (s008 matka, s009 zameen, s010 pind: L01 clips + hook + "link bio mein") gave a negative
   impression and looked low quality. s008 was deleted from YouTube the same day; s009/s010 removed from the queue.
 - Rule: no cut-down clips of the long video as Shorts. Every Short is made fresh in the new format (S012 onwards).
+
+## YouTube analysis - 14 Dec 2026 (API, 1 Nov - 12 Dec)
+- 64 videos, ~15K views, 54 subs. 91% of views come from the Shorts feed, 7% from search, subscribers 0.2%.
+- The same Short does far better on Instagram: S005 got 65.8K on IG vs 1.3K on YouTube; D01 got 2.3K on IG vs 12 on YouTube.
+  So the topic is fine; YouTube stops pushing after the first test group.
+- Watch time decides it: the best YouTube Shorts were 35-40 s with 90%+ viewed (247 yojan 93%, teen din 95%).
+  Most new ones are 41-48 s with 50-60% viewed (about 24 s watched). 1-2 minute Shorts got 24-50%, so they died.
+- Uploads were uneven and hurt us: 9 on 11 Nov, nothing from 26 Nov to 9 Dec, then 3-4 a day.
+  Mixed formats (facts / "भाग 20" / comedy 😂 / friend story / teasers) - comedy got 10 views, the friend story 12.
+- Audience: India (Nepal 2.5%), 25-44 makes 64%, almost all mobile, 6% TV.
+- Rules from this: Shorts 20-30 s and loopable (last line flows into the first); a text claim on frame 1; one Short a day
+  at a fixed time; one format only (grief/family + answer). L01 long video: 67 views on day 1, as a Shorts-only
+  audience does not click long videos. Link each Short to L01 (Studio "Related video") and lean on search titles.
