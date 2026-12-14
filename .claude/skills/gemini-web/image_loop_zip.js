@@ -1,6 +1,6 @@
 // Like image_loop.js, but keeps every image as a PNG blob in the page (no per-image download, which the pane blocks)
 // and then saves ALL of them in ONE store-only zip: window.__zip('<EP>_images.zip').
-// Replace __P__ with {suffix, images:[[NAME, prompt], ...]}. Progress: JSON.stringify({log:__p.log,done:__p.done,running:__p.running})
+// Replace the P placeholder below with {suffix, images:[[NAME, prompt], ...]}. Progress: JSON.stringify({log:__p.log,done:__p.done,running:__p.running})
 // Re-run only some names: set P.images to those entries (blobs already in window.__p.blobs are kept).
 const P = __P__;
 const prev = (window.__p && window.__p.blobs) || {};
