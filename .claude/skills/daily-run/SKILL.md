@@ -71,5 +71,7 @@ Order of the 07:30 run:
 ## 19:00 IST Instagram run (separate scheduled task)
 Instagram's API can not schedule. At 19:00 run, in the main folder:
 `python -m ytagents publish-short untold-narak <today's ep from posted.txt> --only insta --yes`, then comment the
-pinned_comment text (without the URL; "लिंक बायो में") on the Reel. Then commit release/published.json and push.
+pinned_comment text (without the URL; "लिंक बायो में") on the Reel.
+Also post the YouTube pinned_comment now if the morning run could not (YouTube refuses comments on a still-private
+scheduled video: 'insufficient permissions'; seen 14 Dec on S008). Then commit release/published.json and push.
 Token/login error -> report it and stop; never enter a password.
