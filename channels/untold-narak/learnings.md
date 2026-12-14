@@ -126,3 +126,8 @@
   3. Caption first line = the hook claim; add "Part N | भोला की यमलोक यात्रा" so people see a series and follow.
   4. Avoid pure number facts and preta stories.
   5. Skip rate is only in the Instagram app (Reel -> View insights); check it for S005 vs S006 by hand.
+
+## Teasers stopped - 14 Dec 2026 (owner)
+- The 3 L01 teaser Shorts (s008 matka, s009 zameen, s010 pind: L01 clips + hook + "link bio mein") gave a negative
+  impression and looked low quality. s008 was deleted from YouTube the same day; s009/s010 removed from the queue.
+- Rule: no cut-down clips of the long video as Shorts. Every Short is made fresh in the new format (S012 onwards).
