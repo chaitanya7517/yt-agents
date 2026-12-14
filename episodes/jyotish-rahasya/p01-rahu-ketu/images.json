@@ -1,0 +1,22 @@
+{
+ "style": "Indian miniature-painting meets cosmic night sky: deep indigo and black space, gold leaf stars and planet glows, saffron and vermilion accents, soft painted texture, dramatic rim light, vertical 9:16, no text, no letters, original characters only.",
+ "images": [
+  {"key": "P01_HOOK", "prompt": "Nine glowing planets in a ring in the night sky, two empty dark gaps in the ring glowing faintly"},
+  {"key": "P02_NAMES", "prompt": "Two dark shadowy forms in space: a fierce crowned serpent-haired head on the left, a smoky serpent tail with a flag on the right"},
+  {"key": "P03_OCEAN", "prompt": "Devas on one side and asuras on the other pulling a giant serpent wrapped around a mountain, churning a milky cosmic ocean"},
+  {"key": "P04_AMRIT", "prompt": "A golden pot of amrit rising out of the churning milky ocean, light pouring from it"},
+  {"key": "P05_MOHINI", "prompt": "An enchanting divine woman in silk serving nectar from a golden pot to a row of seated gods"},
+  {"key": "P06_DISGUISE", "prompt": "An asura in disguise quietly sitting in the row of gods, sly sideways glance, between a sun god and a moon god"},
+  {"key": "P07_SIP", "prompt": "Close-up of the disguised asura drinking glowing golden nectar from a cup"},
+  {"key": "P08_WITNESS", "prompt": "Radiant sun god and pale silver moon god pointing in alarm toward the asura"},
+  {"key": "P09_CHAKRA", "prompt": "A blazing spinning divine discus flying through the air, motion trails, the asura in shock (no gore)"},
+  {"key": "P10_SPLIT", "prompt": "A crowned floating head glowing in space and a separate headless serpent-like body drifting the other way, mythic, no blood"},
+  {"key": "P11_ECLIPSE", "prompt": "A giant shadow head opening its mouth over the sun, the sun half covered like an eclipse"},
+  {"key": "P12_SKY", "prompt": "Real starry night sky over an Indian village rooftop, the moon bright, calm and clear"},
+  {"key": "P13_PATHS", "prompt": "Two glowing golden orbit rings in space slightly tilted, crossing each other at two points, sun and moon on the rings"},
+  {"key": "P14_NODES", "prompt": "The two crossing points of the orbit rings glowing, one dark red, one smoky grey"},
+  {"key": "P15_ALIGN", "prompt": "Sun, moon and earth lined up at the glowing crossing point, the moon's shadow falling on earth"},
+  {"key": "P16_SHADOW", "prompt": "Two soft shadow spheres in space where planets would be, only outlines of light around them"},
+  {"key": "P17_NEXT", "prompt": "A dark blue planet with rings and a stern crowned figure on a crow in the distance, mysterious"}
+ ]
+}

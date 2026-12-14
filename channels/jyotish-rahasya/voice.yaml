@@ -1,0 +1,8 @@
+# DRAFT: final voice will be made in Gemini (like the other channels) once the owner picks one.
+# The pilot dummy used edge-tts hi-IN-MadhurNeural only to test timing.
+model: "bulbul:v3"
+speaker: aditya
+language: hi-IN
+pace: 0.9
+sample_rate: 24000
+pause: 0.6
