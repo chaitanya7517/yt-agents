@@ -129,6 +129,24 @@ class YouTube:
         print("  thumbnail set")
         return True
 
+    def set_banner(self, jpg):
+        """Upload a channel banner (2560x1440 jpg) and apply it; keeps the rest of brandingSettings."""
+        with open(jpg, "rb") as f:
+            r = requests.post(UPLOAD + "channelBanners/insert", data=f.read(),
+                              headers=self.h({"Content-Type": "image/jpeg"}), timeout=120)
+        if r.status_code >= 400:
+            raise SystemExit(f"banner upload failed {r.status_code}: {r.text[:300]}")
+        url = r.json()["url"]
+        ch = self.get("channels", part="brandingSettings", mine="true")["items"][0]
+        bs = ch.get("brandingSettings", {})
+        bs.setdefault("image", {})["bannerExternalUrl"] = url
+        r = requests.put(API + "channels?part=brandingSettings", json={"id": ch["id"], "brandingSettings": bs},
+                         headers=self.h(), timeout=60)
+        if r.status_code >= 400:
+            raise SystemExit(f"banner apply failed {r.status_code}: {r.text[:300]}")
+        print("  banner set")
+        return True
+
     def post_comment(self, video_id, text):
         body = {"snippet": {"videoId": video_id, "topLevelComment": {"snippet": {"textOriginal": text}}}}
         r = requests.post(API + "commentThreads?part=snippet", json=body, headers=self.h(), timeout=60)
