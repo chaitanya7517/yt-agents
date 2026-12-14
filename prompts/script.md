@@ -42,3 +42,13 @@ Return JSON only:
  "paragraphs": ["...", "..."],
  "chapters": [...], "overlays": [...], "images": {...}, "shots": [...], "thumbnail": [...],
  "subscribe_badge": {...}, "poll_card": {...}, "series": {...}}
+
+## Long videos (8+ min): first 60 seconds and the 4 parts
+First minute (most viewers leave here):
+- 0-5 s: the single most surprising true fact of the video, matching the thumbnail and title exactly. No greeting, no intro.
+- 5-20 s: make it sharper with one specific detail or number that raises the stakes for the viewer's own family.
+- 20-40 s: promise the full answer: say exactly what they will know by staying (concrete, not "aaj hum jaanenge").
+- 40-60 s: a second hook - an open question or contradiction that is only answered later.
+Then 4 parts: (1) hook as above; (2) set-up, minutes 1-3: who (Bhola's family), what is at stake, only what is needed;
+(3) core: build in steps, at least one turn at the midpoint, end each section on a small hook into the next;
+(4) last 2 minutes: answer the main question, then one last unexpected true detail. No generic summary.

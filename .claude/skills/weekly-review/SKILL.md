@@ -13,3 +13,8 @@ For each channel in `channels/` (skip `_template`) that has a token:
    for Shorts channels) -> analytics/outliers.md. Tell the owner the top 5 by lift, their shared pattern, and which one we
    could make in our own style. Study only, never copy.
 5. Commit `channels/*/analytics/` and `learnings.md`.
+
+## Growth checks (added 14 Dec 2026)
+- `python -m ytagents ypp <channel>`: distance to the Partner Program; put the table in the report.
+- Monthly: `python -m ytagents keywords <channel> --seed ...` (seeds = the channel's main topics) and refresh the
+  topic calendar (`channels/<ch>/calendar.md`) from the new phrases + what got shares that month.

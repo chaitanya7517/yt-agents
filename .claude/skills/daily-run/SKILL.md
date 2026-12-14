@@ -62,7 +62,9 @@ Order of the 07:30 run:
    - Post the pinned_comment text as a comment on the YouTube Short (API can not pin; fine).
    - Remove the line from queue.txt, append `<ep> <date>` to `channels/untold-narak/posted.txt`. Commit + push to main.
    - Queue empty -> make today's new Short first (step 3), then post it the same way.
-3. **Make tomorrow's Short** (new format in style.md "Shorts format from S012"): next number, research.md, short.json with
+3. **Make tomorrow's Short** (new format in style.md "Shorts format from S012"): topic = first open row of
+   `channels/untold-narak/calendar.md` (tick it), its search phrase in the title and first caption line; 10 titles per
+   `prompts/titles.md`, best one wins. Next number, research.md, short.json with
    18-24 short lines, images + voice via `gemini-web`, `python -m ytagents short`, QA until PASS. Append the slug to queue.txt.
    Commit text/json + push. QA fails twice -> do not queue it; report.
 4. Report in simple Hinglish (the owner will read it later, do not wait): what is scheduled tonight (title, link), what was made

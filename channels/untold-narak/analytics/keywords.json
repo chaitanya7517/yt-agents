@@ -1,0 +1,602 @@
+[
+ {
+  "phrase": "तेरहवीं क्यों की जाती है",
+  "score": 33,
+  "queries": 4
+ },
+ {
+  "phrase": "मरने के बाद क्या होता है",
+  "score": 29,
+  "queries": 3
+ },
+ {
+  "phrase": "तेरहवीं का कार्ड कैसे बनाएं",
+  "score": 26,
+  "queries": 3
+ },
+ {
+  "phrase": "मरने के बाद आत्मा का क्या होता है",
+  "score": 23,
+  "queries": 3
+ },
+ {
+  "phrase": "पिंडदान क्या होता है",
+  "score": 21,
+  "queries": 3
+ },
+ {
+  "phrase": "मरने के बाद क्या होता है गरुड़ पुराण",
+  "score": 20,
+  "queries": 3
+ },
+ {
+  "phrase": "आत्मा क्यों भटकती है",
+  "score": 20,
+  "queries": 2
+ },
+ {
+  "phrase": "पिंडदान क्यों किया जाता है",
+  "score": 20,
+  "queries": 2
+ },
+ {
+  "phrase": "गरुड़ पुराण की कथा",
+  "score": 19,
+  "queries": 2
+ },
+ {
+  "phrase": "आत्मा का घर",
+  "score": 19,
+  "queries": 2
+ },
+ {
+  "phrase": "यमलोक में क्या होता है",
+  "score": 19,
+  "queries": 2
+ },
+ {
+  "phrase": "मरने के बाद आत्मा कहां जाती है",
+  "score": 18,
+  "queries": 2
+ },
+ {
+  "phrase": "यमलोक कार्टून",
+  "score": 18,
+  "queries": 2
+ },
+ {
+  "phrase": "पिंडदान क्यों करते हैं",
+  "score": 18,
+  "queries": 2
+ },
+ {
+  "phrase": "गरुड़ पुराण की कहानी",
+  "score": 17,
+  "queries": 2
+ },
+ {
+  "phrase": "आत्मा की फिल्म",
+  "score": 17,
+  "queries": 2
+ },
+ {
+  "phrase": "यमलोक की कहानी",
+  "score": 17,
+  "queries": 2
+ },
+ {
+  "phrase": "गरुड़ पुराण क्या है",
+  "score": 16,
+  "queries": 2
+ },
+ {
+  "phrase": "मरने के बाद क्या होगा",
+  "score": 16,
+  "queries": 2
+ },
+ {
+  "phrase": "आत्मा क्या है",
+  "score": 16,
+  "queries": 2
+ },
+ {
+  "phrase": "पिंडदान क्यों होता है",
+  "score": 16,
+  "queries": 2
+ },
+ {
+  "phrase": "गरुड़ पुराण में क्या होता है",
+  "score": 15,
+  "queries": 2
+ },
+ {
+  "phrase": "आत्मा के बारे में",
+  "score": 14,
+  "queries": 2
+ },
+ {
+  "phrase": "पिंडदान कैसे करते हैं",
+  "score": 14,
+  "queries": 2
+ },
+ {
+  "phrase": "गरुड़ पुराण क्या कहता है",
+  "score": 13,
+  "queries": 2
+ },
+ {
+  "phrase": "गरुड़ पुराण क्या होता है",
+  "score": 13,
+  "queries": 2
+ },
+ {
+  "phrase": "आत्मा की पिक्चर",
+  "score": 13,
+  "queries": 2
+ },
+ {
+  "phrase": "तेरहवीं का खाना",
+  "score": 13,
+  "queries": 2
+ },
+ {
+  "phrase": "गरुड़ पुराण का पहला भाग",
+  "score": 12,
+  "queries": 2
+ },
+ {
+  "phrase": "मरने के बाद का गाना",
+  "score": 12,
+  "queries": 2
+ },
+ {
+  "phrase": "मरने के बाद आत्मा कितने दिन तक रहती है",
+  "score": 12,
+  "queries": 2
+ },
+ {
+  "phrase": "क्या मरने के बाद आत्मा भटकती है",
+  "score": 12,
+  "queries": 2
+ },
+ {
+  "phrase": "गरुड़ पुराण का कथा",
+  "score": 11,
+  "queries": 2
+ },
+ {
+  "phrase": "मरने के बाद में आत्मा कहां जाती है",
+  "score": 11,
+  "queries": 2
+ },
+ {
+  "phrase": "आत्मा क्या होता है",
+  "score": 11,
+  "queries": 2
+ },
+ {
+  "phrase": "पिंडदान कैसे करें",
+  "score": 11,
+  "queries": 2
+ },
+ {
+  "phrase": "श्राद्ध में पिंडदान कैसे करें",
+  "score": 11,
+  "queries": 2
+ },
+ {
+  "phrase": "गरुड़ पुराण",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "गरुड़ पुराण कैसे पढ़ा जाता है",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "गरुड़ पुराण कब पढ़ना चाहिए",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "गरुड़ पुराण मृत्यु के बाद क्या होता है",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "गरुड़ पुराण में",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "गरुड़ पुराण में मरने के बाद क्या होता है",
+  "score": 10,
+  "queries": 2
+ },
+ {
+  "phrase": "गरुड़ पुराण का रहस्य",
+  "score": 10,
+  "queries": 2
+ },
+ {
+  "phrase": "गरुड़ पुराण के अनुसार",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "garud puran kitne din ka hota hai",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "गरुड़ पुराण की सच्चाई",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "गरुड़ पुराण रहस्य",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "kya garud puran padhna chahiye",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "मरने के बाद यमराज कैसे ले जाते हैं",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "मरने के बाद कब्र में क्या होता है",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "मरने के बाद की दुनिया",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "मरने के बाद के गाने",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "मरने के बाद कितने दिन बाद जन्म मिलता है",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "आत्मा",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "आत्मा का घर 2",
+  "score": 10,
+  "queries": 2
+ },
+ {
+  "phrase": "आत्मा क्या है आचार्य प्रशांत",
+  "score": 10,
+  "queries": 2
+ },
+ {
+  "phrase": "आत्मा कैसे",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "आत्मा कब तक भटकती है",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "आत्मा मरने के बाद",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "आत्मा में",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "आत्मा कितने दिन तक घर में रहती है",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "आत्मा सच में होती है क्या",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "आत्मा रहस्य",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "क्या आत्मा सच में होती है",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "यमलोक",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "यमलोक का कार्टून",
+  "score": 10,
+  "queries": 2
+ },
+ {
+  "phrase": "yamlok kya hota hai",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "यमलोक कैसे जाते हैं",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "yamlok kab aaenge",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "यमलोक के कार्टून",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "तेरहवीं",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "tervi me kya hota hai",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "tervi ke bhajan",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "पिंडदान",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "पिंडदान कब है",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "पिंडदान में क्या-क्या लगता है",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "पिंडदान का मंत्र",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "पिंडदान की विधि",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "पिंडदान के मंत्र",
+  "score": 10,
+  "queries": 1
+ },
+ {
+  "phrase": "गरुड़ पुराण कैसे पढ़े",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "गरुड़ पुराण कब सुनना चाहिए",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "गरुड़ पुराण मरने के बाद क्या होता है",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "गरुड़ पुराण में कितने अध्याय होते हैं",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "गरुड़ पुराण के",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "garud puran kitne din ki hoti hai",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "गरुड़ पुराण का सच",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "kya garud puran sach hai",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "मरने के बाद प्यार हुआ",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "मरने के बाद क्या होता",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "मरने के बाद कब्र में क्या होगा",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "मरने के बाद की दुआ",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "मरने के बाद के भजन",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "आत्मा क्या होती है",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "aatma kyu roti hai",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "आत्मा कैसे निकलती है",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "कब्रिस्तान आत्मा",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "के बाद आत्मा कहां जाती है",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "आत्मा में परमात्मा शैतान",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "आत्मा का घर मूवी",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "आत्मा के भजन",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "आत्मा कितने दिन तक रहती है",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "सच्ची आत्मा",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "atma rahasya",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "क्या आत्मा होती है",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "यमलोक मूवी",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "yamlok kaise le jaate hain",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "यमलोक में",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "यमलोक की फिल्म",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "यमलोक के वीडियो",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "तेरहवीं संस्कार विधि सामग्री",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "tervi kyu manate hai",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "रामप्रसाद की तेरहवीं मूवी",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "tervi ke gane",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "पिंडदान सॉन्ग",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "पिंडदान क्या है",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "पिंडदान कब किया जाता है",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "पिंडदान में क्या क्या सामान लगता है",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "पिंडदान का गाना",
+  "score": 9,
+  "queries": 1
+ },
+ {
+  "phrase": "पिंडदान की कथा",
+  "score": 9,
+  "queries": 1
+ }
+]

@@ -119,6 +119,10 @@ def main(argv=None):
     s.add_argument("channel")
     s = sub.add_parser("review", help="Analytics agent: stats + comments -> learnings.md")
     s.add_argument("channel")
+    s = sub.add_parser("keywords", help="Research: real search phrases from YouTube search suggestions")
+    s.add_argument("channel"); s.add_argument("--seed", action="append", required=True); s.add_argument("--hl", default="hi")
+    s = sub.add_parser("ypp", help="Analytics: distance to the YouTube Partner Program")
+    s.add_argument("channel")
     s = sub.add_parser("outliers", help="Research: videos that beat their own channel's median views (lift)")
     s.add_argument("channel", help="our channel (its token is used for the API)")
     s.add_argument("--query", help="YouTube search; the channels found are checked")
@@ -229,6 +233,14 @@ def main(argv=None):
         return
     if a.cmd == "review":
         P.review_channel(a.channel)
+        return
+    if a.cmd == "keywords":
+        from .growth import keywords
+        keywords(a.channel, a.seed, a.hl)
+        return
+    if a.cmd == "ypp":
+        from .growth import ypp
+        ypp(a.channel)
         return
     if a.cmd == "outliers":
         from .outliers import run as outliers_run

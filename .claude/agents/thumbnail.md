@@ -22,3 +22,8 @@ set "thumbnail_choice", re-run. Then finalise "meta" (title <= 70 chars, descrip
 
 Default style (owner's favourite, Ep2): collage - `"tiles": [[IMAGE, label, [fx,fy]], ...]` (4-7 tiles) plus
 `image`, `lines` (2 lines), `badge`. The main image must show young, attractive lead characters.
+
+## Brief per variant (added 14 Dec 2026)
+For each variant write: background, main subject (place + size), text (max 4 words), the ONE emotion it must
+trigger at a glance (curiosity / shock / sadness / fear) and why, 2-3 colours, and the one CTR risk for this video
+(what would make people scroll past). Two variants must test different ideas (e.g. face vs object), not just colours.
