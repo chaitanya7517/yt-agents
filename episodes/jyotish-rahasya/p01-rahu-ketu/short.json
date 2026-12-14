@@ -1,8 +1,8 @@
 {
  "badge": "ज्योतिष रहस्य | राहु-केतु",
  "hook_text": "इतिहास की सबसे बड़ी चोरी",
- "end_text": "अगली कहानी: शनि\\Nलाइक और फ़ॉलो करें",
- "end_from_line": 19,
+ "end_text": "ऐसी ही अनसुनी कहानियाँ\\Nलाइक और फ़ॉलो करें",
+ "end_from_line": 21,
  "source": "Mahabharata Adi Parva 17-19; Bhagavata Purana 8.9; Rigveda 5.40 (research.md)",
  "lines": [
   {
@@ -82,10 +82,35 @@
    "text": "अगली बार ग्रहण देखो… तो याद रखना, ये बदला है।"
   },
   {
+   "img": "V20_GAZE",
+   "text": "अगली कहानी… उस ग्रह की, जिसकी एक नज़र पड़ते ही… एक भगवान का सिर धड़ से अलग हो गया।"
+  },
+  {
    "img": "V20_NEXT",
-   "text": "अगली कहानी… शनि की। लाइक करें… और फ़ॉलो करें।"
+   "text": "वो ग्रह कौन है?… अगले वीडियो में।"
+  },
+  {
+   "img": "V22_FOLLOW",
+   "text": "ऐसी ही अनसुनी कहानियों के लिए… ज्योतिष रहस्य को फ़ॉलो कर लीजिए… और लाइक ज़रूर कीजिए।"
   }
  ],
+ "voice_note": "Gemini Algenib v2 take (to 43.9 s) + P01_ending take (3 teaser/follow lines), chat 6463e80b826f43c5",
+ "duration": 56.40425,
+ "xfade": 0.35,
+ "whoosh": [
+  2,
+  5,
+  10,
+  11,
+  14,
+  16,
+  18,
+  20,
+  22
+ ],
+ "music": "audio/music.wav",
+ "music_volume": 0.07,
+ "voice_fx": "highpass=f=70,equalizer=f=180:t=q:w=1:g=2,equalizer=f=3500:t=q:w=1.5:g=-1.5,acompressor=threshold=-20dB:ratio=2.5:attack=15:release=200:makeup=2,aecho=0.85:0.5:45|90:0.12|0.06",
  "times_fixed": [
   [
    0,
@@ -164,11 +189,18 @@
    43.65
   ],
   [
-   44.3,
-   47.11
+   44.35,
+   49.43
+  ],
+  [
+   49.76,
+   51.68
+  ],
+  [
+   51.93,
+   56.4
   ]
  ],
- "voice_note": "Gemini TTS Algenib v2 smooth take (chat 6463e80b826f43c5), 47.1 s; music = Gemini instrumental P01_music",
  "times": [
   [
    0,
@@ -247,23 +279,16 @@
    43.65
   ],
   [
-   44.3,
-   47.11
+   44.35,
+   49.43
+  ],
+  [
+   49.76,
+   51.68
+  ],
+  [
+   51.93,
+   56.4
   ]
- ],
- "duration": 47.11,
- "xfade": 0.35,
- "whoosh": [
-  2,
-  5,
-  10,
-  11,
-  14,
-  16,
-  18,
-  20
- ],
- "music": "audio/music.wav",
- "music_volume": 0.28,
- "voice_fx": "highpass=f=70,equalizer=f=180:t=q:w=1:g=2,equalizer=f=3500:t=q:w=1.5:g=-1.5,acompressor=threshold=-20dB:ratio=2.5:attack=15:release=200:makeup=2,aecho=0.85:0.5:45|90:0.12|0.06"
+ ]
 }

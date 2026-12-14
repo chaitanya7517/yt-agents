@@ -26,3 +26,6 @@ Topic: राहु और केतु कौन हैं, और आकाश
 - Seated between Sun and Moon, recognised by them (Bhagavata 8.9.24-26; Mahabharata Adi 19).
 - Head immortal because amrit touched the mouth/throat; eternal enmity -> swallows Sun/Moon (Mahabharata Adi 19).
 - "No throat/body, so the Sun comes out again" = popular tradition, NOT a verse: script says "कहते हैं".
+
+## v4 ending (owner 14 Dec): next-episode teaser + follow ask
+- Teaser = Shani's gaze severs baby Ganesha's head: Brahma Vaivarta Purana, Ganapati Khanda ch. 11-12. Not named in this Short (curiosity); told in p02.
