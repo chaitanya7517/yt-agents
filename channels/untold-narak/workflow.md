@@ -47,8 +47,8 @@ Best example to copy: `episodes/untold-narak/s006-vaitarani-roti/` (S005 `s005-g
 - Images: keep the blobs in the page (`window.__p.blobs`), then ONE zip download. With the pane hidden the download waits
   for the owner's Allow; ask once, then it lands.
 - 14 Dec: the pane download opens a Windows "Save As" dialog (File name prefilled, folder Downloads) on the laptop; the file
-  lands only after Save. Owner (14 Dec): "ye aap khud hi kiya karo" -> after `__zip(...)`, use computer-use (screenshot,
-  then press Enter / click Save on that dialog). Trigger the zip ONCE; a second call opens a duplicate dialog.
+  lands only after Save. Owner (14 Dec): "ye aap khud hi kiya karo", but computer-use is never allowed on the Claude app window (refused
+  14 Dec), so the owner clicks Save; ask in one line right after `__zip(...)`. Trigger the zip ONCE; a second call opens a duplicate dialog.
 - faster-whisper is installed on the laptop now (word check + line times).
 
 ## 4. Voice - Gemini "Puck" (voice.yaml)
