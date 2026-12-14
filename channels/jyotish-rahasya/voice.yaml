@@ -1,8 +1,7 @@
-# DRAFT: final voice will be made in Gemini (like the other channels) once the owner picks one.
-# The pilot dummy used edge-tts hi-IN-MadhurNeural only to test timing.
-model: "bulbul:v3"
-speaker: aditya
+# Same voice for every Short of this channel (pilot p01, 14 Dec 2026 - owner still to confirm by ear).
+# Gemini TTS "Algenib": deep, slightly raspy male, thriller storyteller, natural (no filmy drama).
+engine: gemini-app (Task mode chat, 55 account /u/0/, Ultra)
+chat: https://gemini.google.com/u/0/app/6463e80b826f43c5   # keep using THIS chat so the voice stays the same
+prompt: "Isi chat wali 'Algenib' awaaz aur andaz mein ye script ka AUDIO FILE (wav) banao: gehri, thodi raspy mardana awaaz, thriller kahani - rahasya aur suspense, natural, koi over-acting nahi. '…' par chhota ruk. Shabd bilkul wahi, kuch add/skip mat karo."
+speaker: gemini-Algenib
 language: hi-IN
-pace: 0.9
-sample_rate: 24000
-pause: 0.6

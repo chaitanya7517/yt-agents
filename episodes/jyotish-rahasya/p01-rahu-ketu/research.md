@@ -19,3 +19,10 @@ Topic: राहु और केतु कौन हैं, और आकाश
 
 ## Check before the real (non-dummy) episode
 - Exact verse numbers in a Ganguli / Gita Press edition; "Svarbhanu" name source.
+
+## v2 (14 Dec, owner: "thriller + character") - story frame
+- Told as a heist: "देवताओं की सभा में एक चोर". Main character = the asura स्वर्भानु (name: Rigveda 5.40 Svarbhanu
+  darkens the Sun; later Puranas call the cut head Rahu). Cast: स्वर्भानु, मोहिनी, सूर्य, चंद्र, विष्णु's chakra (no gore).
+- Seated between Sun and Moon, recognised by them (Bhagavata 8.9.24-26; Mahabharata Adi 19).
+- Head immortal because amrit touched the mouth/throat; eternal enmity -> swallows Sun/Moon (Mahabharata Adi 19).
+- "No throat/body, so the Sun comes out again" = popular tradition, NOT a verse: script says "कहते हैं".
