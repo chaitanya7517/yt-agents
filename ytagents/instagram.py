@@ -30,9 +30,14 @@ def _api(tok):
     return API_FB if tok.startswith("EAA") else API_IG
 
 
-def _me(tok):
-    """Instagram account behind the token: {'user_id','username',...} for both token kinds."""
+def _me(tok, ig_id=None):
+    """Instagram account behind the token: {'user_id','username',...} for both token kinds.
+    ig_id: for a Meta Business system-user token (EAA..., no Facebook Page) the Instagram account id from profile.yaml."""
     q = urllib.parse.quote(tok)
+    if tok.startswith("EAA") and ig_id:
+        ig = _req("GET", f"{API_FB}/{ig_id}?fields=id,username,followers_count,media_count&access_token={q}")
+        return {"user_id": ig["id"], "username": ig.get("username"), "account_type": "business system user",
+                "followers_count": ig.get("followers_count"), "media_count": ig.get("media_count")}
     if not tok.startswith("EAA"):
         return _req("GET", f"{API_IG}/me?fields=user_id,username,account_type,followers_count,media_count&access_token={q}")
     pages = _req("GET", f"{API_FB}/me/accounts?fields=name,instagram_business_account{{id,username,followers_count,media_count}}&access_token={q}")
@@ -90,7 +95,7 @@ def connect(channel):
         tok = _clipboard()
     if len(tok) < 40:
         raise SystemExit("No token found. Copy the token (Ctrl+C), run this again and just press Enter.")
-    me = _me(tok)
+    me = _me(tok, p.get("instagram", {}).get("user_id"))
     if not tok.startswith("EAA"):   # refresh = longer life for Instagram-Login tokens (ignore if not allowed)
         try:
             ll = _req("GET", f"https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token={urllib.parse.quote(tok)}")
@@ -107,7 +112,7 @@ def connect(channel):
 
 def check(channel):
     tok = _token(channel)
-    me = _me(tok)
+    me = _me(tok, profile(channel).get("instagram", {}).get("user_id"))
     want = profile(channel).get("instagram", {}).get("username")
     print(f"OK: @{me.get('username')} ({me.get('account_type')}), {me.get('followers_count')} followers, "
           f"{me.get('media_count')} posts" + ("" if not want or want == me.get("username") else f"  !! expected @{want}"))
