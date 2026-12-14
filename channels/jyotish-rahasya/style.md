@@ -19,7 +19,10 @@ reference-style agent rewrites this and the owner approves.
 - Miniature painting + night sky (see `image_style` in profile.yaml). Gods drawn respectfully, never as jokes.
 
 ## Voice and music
-- Calm, deep male storyteller, slightly slow. Soft low drone, no copyrighted music.
+- Owner (14 Dec): NO background music at all (short.json "music": "none"). Voice only + soft whooshes on key cuts,
+  picture crossfades ("xfade": 0.35), voice_fx warmth. Voice = Gemini Algenib (voice.yaml).
+- Ending: teaser of the NEXT story without naming it (curiosity) + "ऐसी ही अनसुनी कहानियों के लिए… फ़ॉलो… लाइक".
+- Deep male storyteller, smooth and flowing (few long pauses).
 
 ## Words to use / avoid
 - Say "पुराण कहते हैं", "कथा है" for stories; say "आकाश में असल में" for astronomy.

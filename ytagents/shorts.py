@@ -155,7 +155,11 @@ def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, deta
         vchain = f"[0:v]ass='{ass}':fontsdir='{fonts}':shaping=complex,format=yuv420p[v];"
         ai = 1
     ins += ["-i", str(voice)]
-    if music:
+    if music == "none":
+        # owner choice (jyotish-rahasya, 14 Dec): no background bed at all, voice (+ whooshes) only
+        music = None
+        bed = f"anullsrc=r=48000:cl=stereo:d={dur}[bed];"
+    elif music:
         ins += ["-stream_loop", "-1", "-i", str(e / music)]
         mvol = float(d.get("music_volume", 0.30))
         # music under the voice, ducked while he speaks, gentle fades
