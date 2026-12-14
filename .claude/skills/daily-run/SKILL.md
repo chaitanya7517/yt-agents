@@ -48,16 +48,16 @@ do not ask questions mid-run. When blocked, stop and report what the owner must 
 - A step failed twice -> stop, say which step and what is already done, so the next run can continue.
 
 ## Untold Narak AUTOPILOT (owner, 13 Dec 2026: "pura automate, mujhe interfere nahi karna")
-For untold-narak only, steps 3 changes: the run DOES post, one Short per day, at 19:00 IST on YouTube and Instagram.
+For untold-narak only, steps 3 changes: the run DOES post, one Short per day, at 13:00 IST on YouTube and Instagram (owner 14 Dec: 1 PM instead of 7 PM).
 Order of the 07:30 run:
 1. Checks as above (pull, other work, space, Gemini). Step 1.3 does not apply to Narak.
 2. **Today's post first** (so a failed production never leaves a day empty): take the first line of
    `channels/untold-narak/queue.txt`. Its `output/short.mp4` must exist and QA must PASS.
    - No `release/meta.json` -> write it like S011's (title with emoji + #shorts, description with the L01 link
      https://youtu.be/AJBlmiLOfBM, source line, "चित्र और आवाज़ AI से बनाए गए हैं।", insta_caption with "लिंक बायो में और कमेंट में",
-     pinned_comment). `publish_at` = today 13:30:00Z (19:00 IST). If it is already past 19:00 IST, use tomorrow.
+     pinned_comment). `publish_at` = today 07:30:00Z (13:00 IST). If it is already past 13:00 IST, use tomorrow.
    - `python -m ytagents approve untold-narak <ep> --by autopilot`, then
-     `python -m ytagents publish-short untold-narak <ep> --only youtube --yes` (YouTube holds it private until 19:00).
+     `python -m ytagents publish-short untold-narak <ep> --only youtube --yes` (YouTube holds it private until 13:00).
    - Put the mp4 on the `reels` branch as `untold-narak/<ep>.mp4` (as earlier Shorts) so Instagram can fetch it.
    - Post the pinned_comment text as a comment on the YouTube Short (API can not pin; fine).
    - Remove the line from queue.txt, append `<ep> <date>` to `channels/untold-narak/posted.txt`. Commit + push to main.
@@ -68,8 +68,8 @@ Order of the 07:30 run:
 4. Report in simple Hinglish (the owner will read it later, do not wait): what is scheduled tonight (title, link), what was made
    for tomorrow, anything the owner must do (login only). Send the short preview file.
 
-## 19:00 IST Instagram run (separate scheduled task)
-Instagram's API can not schedule. At 19:00 run, in the main folder:
+## 13:00 IST Instagram run (separate scheduled task)
+Instagram's API can not schedule. At the 13:00 run, in the main folder:
 `python -m ytagents publish-short untold-narak <today's ep from posted.txt> --only insta --yes`, then comment the
 pinned_comment text (without the URL; "लिंक बायो में") on the Reel.
 Also post the YouTube pinned_comment now if the morning run could not (YouTube refuses comments on a still-private

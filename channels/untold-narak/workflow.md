@@ -85,7 +85,7 @@ Best example to copy: `episodes/untold-narak/s006-vaitarani-roti/` (S005 `s005-g
    - Schedule YouTube: `"publish_at": "<UTC time>"` in `release/meta.json` (uploads private + publishAt).
    - Schedule Instagram: no API schedule; a one-time Windows task runs the `--only insta` command at the time (as for S006).
 4. Commit `release/published.json`, give the owner both links, remind them to pin the comment (`pinned_comment` in meta.json).
-- Best time so far: 19:00 IST. 1 Bhola video a day; quality over count.
+- Posting time: 13:00 IST since 14 Dec 2026 (owner); before that 19:00 IST. 1 Bhola video a day; quality over count.
 
 ## 8. After posting
 - Next day: `python -m ytagents stats` (YouTube) + (YouTube + `insta-stats`, run alone with a timeout), write numbers + lesson in `learnings.md`.
