@@ -88,8 +88,8 @@ Steps 1-3 above apply, with these changes. Posting still needs the owner's yes f
   "ऐसी ही अनसुनी कहानियों के लिए… फ़ॉलो… लाइक"; next calendar row only on the end card. 35-45 s. Follow style.md "Pace and punch".
 - short.json keeps `"music": "none"`, `"xfade": 0.45` with per-line transitions (style.md "Transitions"), the p01 `voice_fx`, and `whoosh` on key cuts. Never add background music.
 - Gemini is the 55 account (/u/0/): image chat and voice chat links are in style.md and voice.yaml. New character -> character sheet first.
-  Voice needs Task mode. All pictures in ONE zip, the voice as one wav. Trigger each download once; not in Downloads after 10 min ->
-  stop and report that a Save window is waiting.
+  Voice needs Task mode. Pictures + voice in ONE zip through Claude in
+  Chrome and a fresh tab (`gemini-web` -> "Saving files with nobody at the laptop"). Never ask the owner to click Save.
 - Line times: faster-whisper words + `audio.silences`, then `times_fixed`. Check every image, the transcript, loudness and end frames.
 - release/meta.json with title, description (sources + AI note), tags, insta_caption, pinned_comment, contains_synthetic_media true.
 - Commit text/json and push to main. Send the owner a small phone copy and ask for a yes to post at the next free 13:00 IST slot

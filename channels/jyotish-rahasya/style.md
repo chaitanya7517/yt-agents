@@ -63,3 +63,9 @@ short.json: `"xfade": 0.45`, then per line `"trans"` + `"xf"` (how the picture o
   line and WRITTEN (name fs86, verse numbers fs56) from that line to the end (`end_from_line` = number of lines - 2). Model: q01-punarjanm.
 - Image chat (Aarav, his warrior self, Krishna, Arjuna, Dushyanta, Gautama, yogi): https://gemini.google.com/u/0/app/7fd7f15cb48af26d
 - Voice: Gemini may swallow a word when asked for a fast take ("आप" was missing in line 1). Transcribe the first 2 s on its own before building.
+- The two last pictures (books line + ending) need an EMPTY DARK UPPER HALF: ask "kirdar frame ke NICHLE AADHE hisse mein, upar wala aadha khaali",
+  otherwise the book names cover a face (q02).
+- Nazar (q02/q03, owner: "we don't lie"): written in the Veda, not proved by science. Never say "haan, nazar lagti hai, saabit hai". Safety line for home customs.
+- Red chilli powder on a hand looks like blood: ask for whole dried chillies.
+- Image chat q02/q03 (Meera, baby, Dadi, rishi, Yashoda, baby Krishna, Plutarch): https://gemini.google.com/u/1/app/c92f3d630e6aa21b
+  Gemini gave "I encountered an error" again and again in the first chat after ~10 pictures: new chat + upload the sheet, then it works.

@@ -45,7 +45,15 @@ Prompt rules: start "Image banao:", add the channel suffix (same style + same ch
 "Allow"). Do not save images one by one: when all are done, put every image (canvas -> PNG blob) into ONE store-only zip in the
 page and download that one file, then unzip. See `channels/untold-narak/workflow.md` step 3 for the details.
 
-## Images without any download (15 Dec 2026, worked for r004) - use when the owner is not at the laptop
+## Saving files with nobody at the laptop (15 Dec 2026, tested) - USE THIS FIRST, never ask the owner for a Save click
+Owner, 15 Dec: "ye dobara nahi hona chahiye, file aap hi download karoge."
+- Work in **Claude in Chrome** (owner's Brave), not the built-in pane. `gemini.google.com/u/1/app` = 55 account (Ultra); check the label.
+- Brave lets a page download ONE file per tab without asking, then silently blocks. So: one zip = one fresh tab. Code: `zip_tab.js`.
+- The file arrives complete in Downloads as `<uuid>.tmp`; `grab_zip.py <size> <episode folder>` finds it by size, checks it and puts
+  PNGs in images/, WAVs in audio/. Close the fresh tab afterwards.
+- Do not reload the image tab before the zip is saved: the pictures live only in that page.
+
+## Images without any download (15 Dec 2026, worked for r004) - only if the way above fails
 Why downloads stick: the built-in browser opens a Windows Save window for every file; Claude may not click it and the app has no
 setting for it. In Claude in Chrome (owner's own browser) files stayed `<uuid>.tmp` or did not arrive at all.
 1. Claude in Chrome -> `gemini.google.com/u/1/app` = 55 account (Ultra). The 84 account (chai couple chat) is not signed in there; `/u/2/` is
