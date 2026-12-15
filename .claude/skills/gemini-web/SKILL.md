@@ -45,6 +45,16 @@ Prompt rules: start "Image banao:", add the channel suffix (same style + same ch
 "Allow"). Do not save images one by one: when all are done, put every image (canvas -> PNG blob) into ONE store-only zip in the
 page and download that one file, then unzip. See `channels/untold-narak/workflow.md` step 3 for the details.
 
+## Images without any download (15 Dec 2026, worked for r004) - use when the owner is not at the laptop
+Why downloads stick: the built-in browser opens a Windows Save window for every file; Claude may not click it and the app has no
+setting for it. In Claude in Chrome (owner's own browser) files stayed `<uuid>.tmp` or did not arrive at all.
+1. Claude in Chrome -> `gemini.google.com/u/1/app` = 55 account (Ultra). The 84 account (chai couple chat) is not signed in there; `/u/2/` is
+   Sakshi's, do not use. New chat: attach a reference picture with `file_upload` on the image file input (the one whose accept has "image").
+2. Run the image loop, but keep the PNG blobs in `window.__p.blobs[name]` instead of downloading.
+3. Run `page_tiles.js`, then batch: `__tile(k,q)` + screenshot for q=0..3 (4 per picture). Each result names the saved jpg.
+4. `python join_tiles.py out.png t0 t1 t2 t3 <box width / page width>` -> 1564x2776 picture, seams not visible.
+Cost: 4 screenshots per picture, so for many pictures (more than ~6) still ask the owner for one Save click on a zip.
+
 ## Voice (narration) - step by step
 1. Read the channel's `voice.yaml`: chat id + `prompt` (keeps the SAME voice, pace, style). Never switch chats.
 2. Script text: for Shorts the whole script; for long videos split by `part_chars` (~2000 chars) at paragraph ends
