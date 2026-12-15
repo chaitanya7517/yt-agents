@@ -34,3 +34,13 @@ reference-style agent rewrites this and the owner approves.
 - First 2 s = two close-ups (an action, then eyes), never a group sitting still; do not show who it is. `hook_from: 0`, `hook_to_line: 2`.
 - Action line = 2 pictures with a flash: second one `"trans": "fadewhite"`, `"push"` 0.18-0.26 and short `"xf"` 0.1-0.2. Other lines push ~0.11.
 - Voice: `ytagents/tighten.py` (pauses 0.16-0.36 s, tempo 1.05) gives the new line times; check the words with whisper after it.
+
+## Transitions (owner 15 Dec: like the reference reel in references.md; from p02 on)
+short.json: `"xfade": 0.45`, then per line `"trans"` + `"xf"` (how the picture of THAT line comes in). Model: episodes p01 v5 timing.
+- `"wipe"` 0.35-0.4 s: new place or time. Soft glowing edge from right to left.
+- `"circle"` 0.4 s: a reveal, a birth, a face or vision opening from the centre.
+- `"pillar"` 0.45 s: entering or leaving a hall/palace; at most 2 per video.
+- `"fadewhite"` 0.2 s: the one strike moment. Plain short dissolve (no trans, xf 0.2) when the same moment goes on.
+- Every transition has a meaning; never the same one 3 times in a row. Whoosh on wipe, circle and pillar lines.
+- Pictures that follow each other in one place: ask Gemini for the same place, same camera and same light, only the people change.
+- After the render look at the frames from 8 before to 8 after each cut (noise, half pictures).

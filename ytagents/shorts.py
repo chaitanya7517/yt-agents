@@ -16,6 +16,23 @@ W, H, FPS = 1080, 1920, 30
 FONT = "Noto Sans Devanagari"
 
 
+# Own transitions for smooth mode (per line "trans"), besides every ffmpeg xfade name. P runs 1 -> 0.
+#   wipe   = next scene comes in from the right behind a soft, slightly glowing edge (new place / time)
+#   circle = next scene opens softly from the centre (reveal, birth, vision)
+#   pillar = wipe hidden behind a pillar passing in front of the camera (entering / leaving a hall)
+# No st()/ld() in these: xfade runs the formula in several threads that share those variables (gives coloured noise).
+_E = "((1-P)*(1-P)*(1+2*P))"
+_D = f"(X/W-1.15+1.3*{_E})"                       # distance from the moving edge
+_K = f"clip({_D}/0.15+0.5,0,1)"
+_C = f"clip(({_E}*0.95-hypot((X/W-0.5)*0.5625,Y/H-0.42))/0.18,0,1)"
+CUSTOM_TRANS = {
+    "wipe": f"A+(B-A)*{_K}+if(eq(PLANE,0),38*exp(-pow({_D}/0.07,2)),0)",
+    "pillar": f"A+(B-A)*{_K}",
+    "circle": f"A+(B-A)*{_C}",
+}
+PILLAR = "assets/transitions/pillar.png"
+
+
 def _ts(t):
     t = max(0.0, t); h, r = divmod(t, 3600); m, s = divmod(r, 60)
     return f"{int(h)}:{int(m):02d}:{s:05.2f}"
@@ -143,14 +160,28 @@ def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, deta
         for x in lst:
             ins += ["-i", x[6:-1]]
         n = len(lst)
-        vf, prev = [], "0:v"
+        vf, prev, pillars = [], "0:v", []
         for k in range(1, n):
             # optional per line: "xf" (shorter dissolve = harder cut, at most xfade) and "trans" (e.g. fadewhite = flash)
             ln = d["lines"][k]
             xk = min(xf, float(ln.get("xf", xf)))
             off = max(0.05, starts[k] - xk / 2)
-            vf.append(f"[{prev}][{k}:v]xfade=transition={ln.get('trans', 'fade')}:duration={xk}:offset={off:.3f}[x{k}]")
+            tr = ln.get("trans", "fade")
+            how = f"transition=custom:expr='{CUSTOM_TRANS[tr]}'" if tr in CUSTOM_TRANS else f"transition={tr}"
+            if tr == "pillar":
+                pillars.append((off, xk))
+            vf.append(f"[{prev}][{k}:v]xfade={how}:duration={xk}:offset={off:.3f}[x{k}]")
             prev = f"x{k}"
+        if pillars:
+            # one still per pass, moved with the same easing as the wipe so it always covers the edge
+            for j, (off, xk) in enumerate(pillars):
+                q = f"clip((t-{off:.3f})/{xk},0,1)"
+                x = f"W*(1.15-1.3*({q}*{q}*(3-2*{q})))-w/2"
+                vf.append(f"[{{P}}:v]format=rgba[pl{j}]" if len(pillars) == 1 else
+                          (f"[{{P}}:v]format=rgba,split={len(pillars)}" + "".join(f"[pl{i}]" for i in range(len(pillars))) if j == 0 else "null"))
+                vf.append(f"[{prev}][pl{j}]overlay=x='{x}':y=0:eval=frame:enable='between(t,{off:.3f},{off + xk:.3f})'[xp{j}]")
+                prev = f"xp{j}"
+            vf = [x for x in vf if x != "null"]
         vchain = ";".join(vf) + (";" if vf else "") + f"[{prev}]ass='{ass}':fontsdir='{fonts}':shaping=complex,format=yuv420p[v];"
         ai = n                                   # voice is the input after the clips
     else:
@@ -192,6 +223,9 @@ def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, deta
     fc = (vchain + f"[{ai}:a]aresample=48000{vfx},apad=pad_dur=0.6" + ("[vo0];" if music else "[vo];") + bed + sfx
           + "[vo][bed]" + ("[sfx]" if sfx else "")
           + f"amix=inputs={mix_n}:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]")
+    if "[{P}:v]" in fc:                          # pillar picture = last input
+        fc = fc.replace("[{P}:v]", f"[{ins.count('-i')}:v]")
+        ins += ["-i", PILLAR]
     subprocess.run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-t", f"{dur:.2f}",
                     "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-maxrate", "14M", "-bufsize", "28M",
                     "-profile:v", "high", "-level", "4.1", "-r", str(FPS),
