@@ -50,3 +50,10 @@ short.json: `"xfade": 0.45`, then per line `"trans"` + `"xf"` (how the picture o
   same name to the end card. `ytagents short` does both by itself: do not write them in short.json. One file for YouTube and Instagram.
 - It is the name, not a handle, because the handles differ (YouTube @grahonkerahasya, Instagram @jyotish__rahasya).
 - QA: the name must be readable on the first, a middle and the last frame. Keep that spot free of important picture detail.
+
+## Series "सपनों का राज़" (s01-s03, owner 15 Dec 2026: "attractive, badhiya, not scary")
+- Same badge, voice, captions, transitions and watermark. hook_text "सपनों का राज़".
+- Look: pearl-white moonlight, lavender blue, warm gold; calm and full of wonder. No dark, no blood, no monsters, no threats.
+- Image chat (character sheet: Maya, Shuddhodana, Siddhartha, deva, white elephant): https://gemini.google.com/u/0/app/91e4ffbeac6e8797
+- Voice prompt adds: "andaz garam, pyaara aur hairat bhara, darawna nahi".
+- A dream from an old text told as a story. Never "if you dream X, Y will happen to you".

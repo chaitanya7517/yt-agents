@@ -7,7 +7,7 @@ description: Unattended daily production of ONE episode for ONE channel, up to a
 | Channel | Days | Start |
 |---|---|---|
 | untold-narak | every day | 07:30 (AUTOPILOT, see end) |
-| jyotish-rahasya | every day from 16 Dec 2026 | 09:30 (owner approves, see end) |
+| jyotish-rahasya | every day from 16 Dec 2026 | 08:00, posts 13:00 (owner approves, see end) |
 | old-india (Mitti) | Mon, Wed, Fri | 14:30 |
 | dadi-ki-kahaniyan | Tue, Thu, Sat | 17:00 |
 
@@ -92,7 +92,8 @@ Steps 1-3 above apply, with these changes. Posting still needs the owner's yes f
   stop and report that a Save window is waiting.
 - Line times: faster-whisper words + `audio.silences`, then `times_fixed`. Check every image, the transcript, loudness and end frames.
 - release/meta.json with title, description (sources + AI note), tags, insta_caption, pinned_comment, contains_synthetic_media true.
-- Commit text/json and push to main. Send the owner a small phone copy and ask for a yes to post at 19:00 IST.
-- After his yes in that chat: publish_at = 13:30:00Z that day (next day if past 18:30 IST), `approve --by Chaitanya`,
-  `publish-short --only youtube --yes`, mp4 on the `reels` branch, and a one-time 19:00 task for the Reel + comments
+- Commit text/json and push to main. Send the owner a small phone copy and ask for a yes to post at the next free 13:00 IST slot
+  (owner 15 Dec: start 08:00, one video a day, posted at 13:00; one video per slot).
+- After his yes in that chat: publish_at = 07:30:00Z (13:00 IST) of the next free day (today only if it is before 12:30 IST), `approve --by Chaitanya`,
+  `publish-short --only youtube --yes`, mp4 on the `reels` branch, and a one-time 13:00 task for the Reel + comments
   (model: scheduled task `jyotish-p01-insta-7pm`). Then tick the row and commit published.json.

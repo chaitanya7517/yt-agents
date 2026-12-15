@@ -3,6 +3,13 @@ The daily run takes the first open row and ticks it. The end card of each Short 
 "Source to check" is a starting point only: confirm it in research.md first. Story not supported -> change the angle or skip the row.
 
 - [x] p01 राहु-केतु: अमृत की चोरी (posts 15 Dec)
+
+## Series "सपनों का राज़" (owner, 15 Dec 2026: 2-3 dream videos first, attractive and never scary; look in style.md)
+- [ ] s01 रानी माया का सफ़ेद हाथी (posts 16 Dec 13:00) - Nidanakatha; made 15 Dec
+- [ ] s02 त्रिजटा का सपना: लंका में एक रात - Valmiki Ramayana, Sundara Kanda 27 (gentle version, no scary pictures)
+- [ ] s03 सुबह का सपना सच होता है? रात के चार पहर - Agni Purana 229/228 (check the third watch and dawn first)
+
+## Graha stories (after the dreams)
 - [ ] p02 शनि: एक नज़र और गणेश का सिर (promised at the end of p01) - Brahma Vaivarta Purana, Ganapati Khanda
 - [ ] p03 चंद्र: दक्ष का श्राप, चाँद घटता-बढ़ता क्यों है - Mahabharata, Shalya Parva
 - [ ] p04 बुध: चंद्र, तारा और वो बच्चा जिसके पिता पर युद्ध हुआ - Vishnu Purana 4.6, Bhagavata Purana 9.14
