@@ -3,8 +3,8 @@ DRAFT for the pilot (14 Dec 2026). Not approved yet: the owner gives 2-3 referen
 reference-style agent rewrites this and the owner approves.
 
 ## Format
-- YouTube Shorts + Instagram Reels, 40-50 s, 9:16, 15-22 lines, one picture per line.
-- Badge on top: "ज्योतिष रहस्य | <topic>". Word-by-word yellow captions (same builder as Narak: `python -m ytagents short`).
+- YouTube Shorts + Instagram Reels, 35-45 s, 9:16, 15-22 lines, one picture per line.
+- Badge on top: only "ज्योतिष रहस्य" (no "|", "-" or Latin: they make the box uneven, and the topic spoils the mystery). Word-by-word yellow captions (same builder as Narak: `python -m ytagents short`).
 
 ## Story (owner, 14 Dec: "thriller, character, people must stay from second 1")
 - Every Short is a mini-thriller with a CHARACTER (the graha's own story), not a fact list. Hook = crime/mystery line
@@ -21,10 +21,16 @@ reference-style agent rewrites this and the owner approves.
 ## Voice and music
 - Owner (14 Dec): NO background music at all (short.json "music": "none"). Voice only + soft whooshes on key cuts,
   picture crossfades ("xfade": 0.35), voice_fx warmth. Voice = Gemini Algenib (voice.yaml).
-- Ending: teaser of the NEXT story without naming it (curiosity) + "ऐसी ही अनसुनी कहानियों के लिए… फ़ॉलो… लाइक".
+- Ending (owner 15 Dec, replaces the 12 s teaser): at most ~4 s spoken, only "ऐसी ही अनसुनी कहानियों के लिए… फ़ॉलो… लाइक";
+  the next story is named on the end card only ("अगली कहानी: शनि की नज़र").
 - Deep male storyteller, smooth and flowing (few long pauses).
 
 ## Words to use / avoid
 - Say "पुराण कहते हैं", "कथा है" for stories; say "आकाश में असल में" for astronomy.
 - Never: fear ("वरना बर्बाद हो जाओगे"), predictions, paid remedies, "100% सच".
 - Ending: ask to like + follow (spoken last line and end card).
+
+## Pace and punch (p01 v5, 15 Dec - owner asked for these changes)
+- First 2 s = two close-ups (an action, then eyes), never a group sitting still; do not show who it is. `hook_from: 0`, `hook_to_line: 2`.
+- Action line = 2 pictures with a flash: second one `"trans": "fadewhite"`, `"push"` 0.18-0.26 and short `"xf"` 0.1-0.2. Other lines push ~0.11.
+- Voice: `ytagents/tighten.py` (pauses 0.16-0.36 s, tempo 1.05) gives the new line times; check the words with whisper after it.

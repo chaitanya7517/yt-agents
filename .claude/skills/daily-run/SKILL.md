@@ -84,8 +84,8 @@ Steps 1-3 above apply, with these changes. Posting still needs the owner's yes f
 - Not before 16 Dec 2026. Two finished videos waiting for approval -> make no more, remind the owner.
 - Topic = first open row of `channels/jyotish-rahasya/calendar.md`. Read style.md, voice.yaml, learnings.md, and use
   p01-rahu-ketu (short.json, prompts.json, release/meta.json) as the model.
-- Thriller with the graha as a CHARACTER, hook in second 1, twist near the end, facts only from research.md. Last lines: unnamed teaser of
-  the next calendar row, then "ऐसी ही अनसुनी कहानियों के लिए… फ़ॉलो… लाइक". 40-57 s.
+- Thriller with the graha as a CHARACTER, hook in second 1, twist near the end, facts only from research.md. Ending max ~4 s:
+  "ऐसी ही अनसुनी कहानियों के लिए… फ़ॉलो… लाइक"; next calendar row only on the end card. 35-45 s. Follow style.md "Pace and punch".
 - short.json keeps `"music": "none"`, `"xfade": 0.35`, the p01 `voice_fx`, and `whoosh` on key cuts. Never add background music.
 - Gemini is the 55 account (/u/0/): image chat and voice chat links are in style.md and voice.yaml. New character -> character sheet first.
   Voice needs Task mode. All pictures in ONE zip, the voice as one wav. Trigger each download once; not in Downloads after 10 min ->

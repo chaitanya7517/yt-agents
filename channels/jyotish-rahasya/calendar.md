@@ -1,5 +1,5 @@
 # Story calendar - ज्योतिष रहस्य (one Short a day from 16 Dec 2026)
-The daily run takes the first open row and ticks it. The ending of each Short teases the NEXT open row without naming the graha.
+The daily run takes the first open row and ticks it. The end card of each Short names the NEXT open row.
 "Source to check" is a starting point only: confirm it in research.md first. Story not supported -> change the angle or skip the row.
 
 - [x] p01 राहु-केतु: अमृत की चोरी (posts 15 Dec)

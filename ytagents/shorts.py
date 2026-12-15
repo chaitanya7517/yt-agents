@@ -77,7 +77,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     end_t = times[d.get("end_from_line", len(times) - 1)][0]
     out.append(f"Dialogue: 2,{_ts(0)},{_ts(end_t)},Badge,,0,0,0,,{d['badge']}\n")
     if d.get("hook_text"):
-        out.append(f"Dialogue: 3,{_ts(0.2)},{_ts(times[0][1])},Hook,,0,0,0,,"
+        out.append(f"Dialogue: 3,{_ts(d.get('hook_from', 0.2))},{_ts(times[d.get('hook_to_line', 1) - 1][1])},Hook,,0,0,0,,"
                    r"{\fad(150,200)\t(0,250,\fscx115\fscy115)\t(250,450,\fscx100\fscy100)}" + d["hook_text"] + "\n")
     out.append(f"Dialogue: 3,{_ts(end_t)},{_ts(total)},End,,0,0,0,,{{\\fad(300,0)}}{d['end_text']}\n")
     for t0, t1, st, txt in _captions(d["lines"], times, total):
@@ -122,7 +122,7 @@ def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, deta
                 ["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v", "-show_entries",
                  "stream=nb_read_packets", "-of", "csv=p=0", str(out)], capture_output=True, text=True).stdout or 0) != frames:
             living.render(str(img), str(out), frames / FPS, seed=i + 1, size=(W, H), fps=FPS, frames=frames,
-                          energy=energy, embers=embers, detail_zoom=detail_zoom, detail_span=detail_span, push=push, headroom=1.06, drift=(0.0, -0.015), fireflies=0, water_amp=0, sway_amp=1.5,
+                          energy=energy, embers=embers, detail_zoom=detail_zoom, detail_span=detail_span, push=float(ln.get("push", push)), headroom=1.06, drift=(0.0, -0.015), fireflies=0, water_amp=0, sway_amp=1.5,
                           preset="veryfast", crf=15, vignette=True)
             print(f"  clip {i + 1}/{len(d['lines'])} {ln['img']} {frames / FPS:.1f}s")
         lst.append(f"file '{out.as_posix()}'")
@@ -145,8 +145,11 @@ def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, deta
         n = len(lst)
         vf, prev = [], "0:v"
         for k in range(1, n):
-            off = max(0.05, starts[k] - xf / 2)
-            vf.append(f"[{prev}][{k}:v]xfade=transition=fade:duration={xf}:offset={off:.3f}[x{k}]")
+            # optional per line: "xf" (shorter dissolve = harder cut, at most xfade) and "trans" (e.g. fadewhite = flash)
+            ln = d["lines"][k]
+            xk = min(xf, float(ln.get("xf", xf)))
+            off = max(0.05, starts[k] - xk / 2)
+            vf.append(f"[{prev}][{k}:v]xfade=transition={ln.get('trans', 'fade')}:duration={xk}:offset={off:.3f}[x{k}]")
             prev = f"x{k}"
         vchain = ";".join(vf) + (";" if vf else "") + f"[{prev}]ass='{ass}':fontsdir='{fonts}':shaping=complex,format=yuv420p[v];"
         ai = n                                   # voice is the input after the clips
