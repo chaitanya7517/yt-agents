@@ -1,0 +1,25 @@
+{
+ "suffix": ". Character sheet wale HI kirdar (same chehra, same kapde), same style: cinematic 3D animated film look, painterly texture, gehra neela, sunehra aur halka laal rang. Vertical 9:16 portrait. Koi text, akshar, number ya watermark nahi.",
+ "prompts": {
+  "B01_FIST": "EXTREME CLOSE-UP: दादी ki khulti hui hatheli, usme namak, kaali raai aur teen sookhi laal mirch, diye ki roshni, gehra andhera",
+  "B02_RECAP": "मीरा god mein bachcha liye, saamne hawa mein tairti chamakti taadpatra pothi ko dekh rahi hai, sunehri roshni, neeli raat",
+  "B03_PROOF": "aaj ki prayogshala, safed coat mein Indian mahila vaigyanik khaali kaanch ki pleat ko dekh rahi hai, neeli roshni",
+  "B04_HOMES": "raat ko Indian mohalla upar se, har ghar ki khidki mein diye ki garam roshni, ek khidki mein दादी aur मीरा ki parchhai",
+  "B05_OLD": "laal kapde mein lipti pracheen pothi khul rahi hai, usme se gokul gaon ka chhota sunehra drishya ubhar raha hai, koi akshar nahi",
+  "B06_YASHODA": "CLOSE-UP यशोदा ka ghabraya chehra, नन्हे कृष्ण unke kandhe se lage, peeche chintit gopiyan, sandhya",
+  "B07_TAIL": "safed gaay ke paas यशोदा नन्हे कृष्ण ko god mein liye, ek gopi gaay ki poonch pyaar se unke sir ke upar ghuma rahi hai, sunehri roshni ka gol ghera",
+  "B08_DUST": "gokul mein sandhya, gaayon ka jhund sunehri dhool udaata hua laut raha hai, saamne यशोदा haath mein thodi dhool liye नन्हे कृष्ण ke maathe par laga rahi hain",
+  "B09_NAMES": "नन्हे कृष्ण yashoda ki god mein peeli dhoti pehne, unke chaaron taraf baarah chhoti sunehri roshni ki bindiyan chamakti hui, gopiyan haath jode",
+  "B10_HAND": "aaj ki rasoi, दादी peetal ke dibbe se namak, raai aur sookhi laal mirch mutthi mein le rahi hain, garam roshni",
+  "B11_CIRCLE": "दादी मीरा ki god mein baithe bachche ke upar band mutthi gol ghuma rahi hain, haath ke peeche sunehri roshni ka gol rasta, bachcha hairan hokar dekh raha hai",
+  "B12_FIRE": "aangan mein mitti ki chhoti angeethi, दादी ke haath se laal mirch aur namak aag mein gir rahe hain, chingariyan, raat, aas paas koi bachcha nahi",
+  "B13_SMELL": "दादी angeethi ke patle dhuen ko dhyan se dekhti aur soonghti hui, bhauhein uthi hui, laal roshni chehre par",
+  "B14_FOLK": "ek hi aangan mein teen peedhiyan: purani sepia roshni mein ek boodhi aurat, uske saamne दादी, aur unke saamne मीरा, haath se haath mein laal kapde ki potli deti hui",
+  "B15_SMOKE": "मीरा bachche ko god mein lekar dhuen se door, khuli khidki ke paas taazi hawa mein, door aangan mein angeethi ka halka dhuan",
+  "B16_KAJAL": "CLOSE-UP mez par khuli kajal ki chhoti dibbi, uske upar halki laal chetavni jaisi roshni, peeche dhundhla sota hua bachcha",
+  "B17_DOCTOR": "ek Indian mahila doctor muskurate hue मीरा ki god mein baithe bachche ko stethoscope se dekh rahi hai, roshan saaf clinic",
+  "B18_LOVE": "दादी bachche ke maathe ko choom rahi hain, bachcha khilkhila raha hai, मीरा muskura rahi hai, sunehri garam roshni",
+  "B19_BOOK": "laal kapde par rakhi ek pracheen pothi, mor pankh aur jalta diya, koi akshar nahi, upar khaali gehri jagah",
+  "B20_FOLLOW": "raat ka aangan, दादी, मीरा aur hansta hua bachcha diye ke saath camera ki taraf dekhkar muskura rahe hain, upar taare"
+ }
+}

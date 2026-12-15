@@ -1,0 +1,23 @@
+{
+ "suffix": ". Character sheet wale HI kirdar (same chehra, same kapde), same style: cinematic 3D animated film look, painterly texture, gehra neela, sunehra aur halka laal rang. Vertical 9:16 portrait. Koi text, akshar, number ya watermark nahi.",
+ "prompts": {
+  "A01_EYE": "EXTREME CLOSE-UP: ek insaan ki ek badi aankh, putli mein ek hanste hue chhote bachche ka pratibimb, gehra neela andhera, sunehri kinare ki roshni, rahasya",
+  "A02_CRY": "मीरा ki god mein uska 1 saal ka bachcha (safed jhabla pehne) achanak rone laga, मीरा hairan aur chintit, raat ka gharelu kamra, diye ki roshni",
+  "A03_DADI": "CLOSE-UP दादी ka gambhir chehra, chashma, ungli uthakar kuch keh rahi hain, peeche dhundhli मीरा aur bachcha, diye ki roshni",
+  "A04_SEARCH": "मीरा raat ko purane pustakalaya mein, haath mein diya, oonchi almariyan taadpatra ki pothiyon se bhari, rahasyamay neeli roshni",
+  "A05_VEDA": "lakdi ke stand par ek pracheen taadpatra pothi khulti hui, usme se sunehri roshni nikalti hai, panne par koi padhne layak akshar nahi, sirf dhundhli lakeerein",
+  "A06_RISHI": "वैदिक ऋषि yagya ki vedi ke paas, hathelion mein kaale anjan ki chhoti mitti ki katori uthaye, aankhein band, bhor ka neela aakash, sunehri aag",
+  "A07_EVIL": "andhere badalon mein ek vishaal laal-sunehri chamakti aankh, neeche chhota sa वैदिक ऋषि haath uthaye, uske chaaron taraf sunehra raksha gher",
+  "A08_AGES": "pracheen vaidik gaon raat mein, ghaas ki jhopdiyan, darwazon par jalte diye, upar taron bhara aakash, parivaar apne chhote bachche ko god mein liye hue",
+  "A09_KRISHNA": "यशोदा नन्हे कृष्ण ko seene se lagaye, ghabrayi hui, aas paas teen gopiyan chintit, gokul ka aangan, sandhya ki sunehri roshni",
+  "A10_TAIL": "यशोदा ki god mein muskurate नन्हे कृष्ण, ek gopi safed gaay ki poonch pyaar se unke upar ghuma rahi hai, sunehre kan hawa mein, gokul ka aangan",
+  "A11_GLOBE": "raat ka samudra, door pracheen yunani mandir pahaadi par, ek lakdi ki naav jiske aage ek badi aankh bani hai, chaand ki roshni",
+  "A12_PLUTARCH": "यूनानी दार्शनिक प्लूटार्क raat ke bhoj ki mez par, unki baat ke upar hawa mein ek chamakti aankh se patle hare roshni ke teer nikalte hue, yunani sambhe, mashaal",
+  "A13_SCIENCE": "aaj ki prayogshala, safed coat mein ek Indian mahila vaigyanik microscope ke paas sochti hui, neeli roshni, saaf aadhunik kamra",
+  "A14_TEST": "CLOSE-UP wahi Indian mahila vaigyanik ki hairan aankhein, chashme mein neeli screen ki roshni",
+  "A15_HELP": "aadhunik office ka galiyara, ek nau-jawan Indian ladka jhukkar doosre naaraz ladke ki zameen par giri pensilein uthane mein madad kar raha hai, garam roshni",
+  "A16_TRUTH": "मीरा khidki ke paas khadi, god mein sota hua bachcha, ek taraf sunehri pothi ki roshni, doosri taraf neela chaand, shaant aur sochta chehra",
+  "A17_BOOKS": "mez par teen puraani kitabein: ek taadpatra pothi, ek laal kapde mein bandhi pothi, ek yunani papyrus ka goolaa, beech mein jalta diya, koi akshar nahi, upar khaali gehri jagah",
+  "A18_NEXT": "दादी ki band mutthi camera ki taraf badhi hui, ungliyon ke beech se namak aur laal mirch jhalakti hai, peeche दादी ki rahasyamay muskaan, diye ki roshni"
+ }
+}
