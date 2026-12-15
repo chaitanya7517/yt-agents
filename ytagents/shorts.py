@@ -73,7 +73,7 @@ def _captions(lines, times, total):
     return ev
 
 
-def _ass(d, times, total, mark=None, name=None):
+def _ass(d, times, total, mark=None):
     hdr = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -98,8 +98,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         out.append(f"Dialogue: 3,{_ts(d.get('hook_from', 0.2))},{_ts(times[d.get('hook_to_line', 1) - 1][1])},Hook,,0,0,0,,"
                    r"{\fad(150,200)\t(0,250,\fscx115\fscy115)\t(250,450,\fscx100\fscy100)}" + d["hook_text"] + "\n")
     end_text = d["end_text"]
-    if mark and name and name.lower() not in end_text.lower():
-        end_text += r"\N{\fs66\c&HFFFFFF&}" + name       # channel name on every end card
+    if mark and mark.lower() not in end_text.lower():
+        end_text += r"\N{\fs66\c&HFFFFFF&}" + mark       # channel name on every end card
     out.append(f"Dialogue: 3,{_ts(end_t)},{_ts(total)},End,,0,0,0,,{{\\fad(300,0)}}{end_text}\n")
     if mark:
         # channel name for the whole video, right under the captions: cropping it off cuts the picture and the captions
@@ -153,7 +153,7 @@ def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, deta
             print(f"  clip {i + 1}/{len(d['lines'])} {ln['img']} {frames / FPS:.1f}s")
         lst.append(f"file '{out.as_posix()}'")
     (e / "build" / "clips.txt").write_text("\n".join(lst), encoding="utf-8")
-    (e / "build" / "short.ass").write_text(_ass(d, times, total, prof.get("watermark"), prof.get("name")), encoding="utf-8")
+    (e / "build" / "short.ass").write_text(_ass(d, times, total, prof.get("watermark")), encoding="utf-8")
     d["times"] = times; d["duration"] = total
     (e / "short.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
     outdir = e / "output"; outdir.mkdir(exist_ok=True)

@@ -43,6 +43,6 @@ Step-by-step production (images, voice, timing, build, publish): see `workflow.m
 - Caption first line = the hook claim; then "भोला की यमलोक यात्रा"; pinned comment = L01 link.
 
 ## Watermark (owner, 15 Dec 2026)
-- `watermark` in profile.yaml puts "@untold.narak" on every Short for its full length, right under the captions, and adds
-  "Untold Narak" to the end card. `ytagents short` does both by itself: do not write them in short.json.
+- `watermark` in profile.yaml puts "Untold Story of Narak" (same name on YouTube and Instagram; the handles differ) on every Short for its full length, right under the captions, and adds
+  the same name to the end card. `ytagents short` does both by itself: do not write them in short.json.
 - QA: the name must be readable on the first, a middle and the last frame. Keep that spot free of important picture detail.
