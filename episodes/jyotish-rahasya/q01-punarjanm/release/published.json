@@ -1,0 +1,22 @@
+{
+  "youtube": {
+    "video_id": "GSyo9TdsA1U",
+    "url": "https://youtube.com/shorts/GSyo9TdsA1U",
+    "status": {
+      "uploadStatus": "processed",
+      "privacyStatus": "public",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "madeForKids": false,
+      "selfDeclaredMadeForKids": false
+    },
+    "at": "2026-12-15T16:05:11+00:00",
+    "comment_id": "UgydmtCBDOF7fFdwbip4AaABAg"
+  },
+  "instagram": {
+    "media_id": "18126106597822564",
+    "url": "https://www.instagram.com/reel/Dg-atWshSia/",
+    "comment_id": "18383261812208091"
+  }
+}

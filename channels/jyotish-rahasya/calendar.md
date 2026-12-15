@@ -5,10 +5,10 @@ The daily run takes the first open row and ticks it. The end card of each Short 
 - [x] p01 राहु-केतु: अमृत की चोरी (posts 15 Dec)
 
 ## Owner's question (15 Dec 2026 evening: "this reel must go tomorrow")
-- [ ] q01 मेरा पुनर्जन्म हुआ है या नहीं? (takes the 16 Dec 13:00 slot) - Gita, Nyaya Sutra, Yoga Sutra, Shakuntalam; episode q01-punarjanm; books named at the end
+- [x] q01 मेरा पुनर्जन्म हुआ है या नहीं? (posted 15 Dec 21:36 on the owner's word) - Gita, Nyaya Sutra, Yoga Sutra, Shakuntalam; episode q01-punarjanm; books named at the end
 
 ## Series "सपनों का राज़" (owner, 15 Dec 2026: 2-3 dream videos first, attractive and never scary; look in style.md)
-- [ ] s01 रानी माया का सफ़ेद हाथी (moves to 17 Dec 13:00, q01 took the 16 Dec slot) - Nidanakatha; made 15 Dec
+- [ ] s01 रानी माया का सफ़ेद हाथी (16 Dec 13:00 slot, after the owner's yes; pictures + voice are in Downloads/s01_maya_all.zip, video not built yet) - Nidanakatha; made 15 Dec
 - [ ] s02 त्रिजटा का सपना: लंका में एक रात - Valmiki Ramayana, Sundara Kanda 27 (gentle version, no scary pictures)
 - [ ] s03 सुबह का सपना सच होता है? रात के चार पहर - Agni Purana 229/228 (check the third watch and dawn first)
 

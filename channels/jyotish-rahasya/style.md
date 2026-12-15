@@ -57,3 +57,9 @@ short.json: `"xfade": 0.45`, then per line `"trans"` + `"xf"` (how the picture o
 - Image chat (character sheet: Maya, Shuddhodana, Siddhartha, deva, white elephant): https://gemini.google.com/u/0/app/91e4ffbeac6e8797
 - Voice prompt adds: "andaz garam, pyaara aur hairat bhara, darawna nahi".
 - A dream from an old text told as a story. Never "if you dream X, Y will happen to you".
+
+## Question Shorts (q01, owner 15 Dec 2026: "also tell where you took it from")
+- The viewer's own question, answered from old books; say plainly what science has not proved. Book names are SPOKEN in the second-last
+  line and WRITTEN (name fs86, verse numbers fs56) from that line to the end (`end_from_line` = number of lines - 2). Model: q01-punarjanm.
+- Image chat (Aarav, his warrior self, Krishna, Arjuna, Dushyanta, Gautama, yogi): https://gemini.google.com/u/0/app/7fd7f15cb48af26d
+- Voice: Gemini may swallow a word when asked for a fast take ("आप" was missing in line 1). Transcribe the first 2 s on its own before building.
