@@ -7,10 +7,10 @@ The daily run takes the first open row and ticks it. The end card of each Short 
 ## Owner's question (15 Dec 2026 evening: "this reel must go tomorrow")
 - [x] q01 मेरा पुनर्जन्म हुआ है या नहीं? (posted 15 Dec 21:36 on the owner's word) - Gita, Nyaya Sutra, Yoga Sutra, Shakuntalam; episode q01-punarjanm; books named at the end
 - [x] q02 क्या सच में नज़र लगती है? (भाग 1, posted 15 Dec 22:30 on the owner's word) - Atharvaveda 4.9.6, Bhagavata 10.6.19, Plutarch; episode q02-nazar
-- [ ] q03 नज़र कैसे उतारते हैं? (भाग 2; being made 15 Dec night, post after the owner's yes) - Bhagavata 10.6.19-21, home custom; episode q03-nazar-utarna
+- [ ] q03 नज़र कैसे उतारते हैं? (भाग 2; video READY, planned 16 Dec 13:00, waits for the owner's yes) - Bhagavata 10.6.19-21, home custom; episode q03-nazar-utarna
 
 ## Series "सपनों का राज़" (owner, 15 Dec 2026: 2-3 dream videos first, attractive and never scary; look in style.md)
-- [ ] s01 रानी माया का सफ़ेद हाथी (16 Dec 13:00 slot, after the owner's yes; pictures + voice are in Downloads/s01_maya_all.zip, video not built yet) - Nidanakatha; made 15 Dec
+- [ ] s01 रानी माया का सफ़ेद हाथी (video READY, planned 17 Dec 13:00, waits for the owner's yes) - Nidanakatha; made 15 Dec
 - [ ] s02 त्रिजटा का सपना: लंका में एक रात - Valmiki Ramayana, Sundara Kanda 27 (gentle version, no scary pictures)
 - [ ] s03 सुबह का सपना सच होता है? रात के चार पहर - Agni Purana 229/228 (check the third watch and dawn first)
 
