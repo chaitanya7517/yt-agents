@@ -41,3 +41,8 @@ Step-by-step production (images, voice, timing, build, publish): see `workflow.m
 - Seconds 0-1: the claim about "you / your family" in one line. By second 4: the first piece of the answer (never Bhola set-up).
 - Last 3 s: one bitter-truth or twist line people can quote, then "जिसने अपना खोया है, उसे ये भेजो" (no "भाग 1" ask in these).
 - Caption first line = the hook claim; then "भोला की यमलोक यात्रा"; pinned comment = L01 link.
+
+## Watermark (owner, 15 Dec 2026)
+- `watermark` in profile.yaml puts "@untold.narak" on every Short for its full length, right under the captions, and adds
+  "Untold Narak" to the end card. `ytagents short` does both by itself: do not write them in short.json.
+- QA: the name must be readable on the first, a middle and the last frame. Keep that spot free of important picture detail.

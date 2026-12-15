@@ -73,7 +73,7 @@ def _captions(lines, times, total):
     return ev
 
 
-def _ass(d, times, total):
+def _ass(d, times, total, mark=None, name=None):
     hdr = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -86,6 +86,7 @@ Style: Cap,{FONT},104,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,1,0,0,0,100,10
 Style: Badge,{FONT},80,&H00FFFFFF,&H000000FF,&H001A2BD8,&H001A2BD8,1,0,0,0,100,100,0,0,3,16,0,8,60,60,120,1
 Style: Hook,{FONT},104,&H0000E5FF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,8,4,8,60,60,330,1
 Style: End,{FONT},96,&H0000E5FF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,8,4,8,60,60,260,1
+Style: Mark,{FONT},46,&H6EFFFFFF,&H000000FF,&H8C000000,&HFF000000,1,0,0,0,100,100,0,0,1,3,0,2,60,60,470,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -96,7 +97,13 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     if d.get("hook_text"):
         out.append(f"Dialogue: 3,{_ts(d.get('hook_from', 0.2))},{_ts(times[d.get('hook_to_line', 1) - 1][1])},Hook,,0,0,0,,"
                    r"{\fad(150,200)\t(0,250,\fscx115\fscy115)\t(250,450,\fscx100\fscy100)}" + d["hook_text"] + "\n")
-    out.append(f"Dialogue: 3,{_ts(end_t)},{_ts(total)},End,,0,0,0,,{{\\fad(300,0)}}{d['end_text']}\n")
+    end_text = d["end_text"]
+    if mark and name and name.lower() not in end_text.lower():
+        end_text += r"\N{\fs66\c&HFFFFFF&}" + name       # channel name on every end card
+    out.append(f"Dialogue: 3,{_ts(end_t)},{_ts(total)},End,,0,0,0,,{{\\fad(300,0)}}{end_text}\n")
+    if mark:
+        # channel name for the whole video, right under the captions: cropping it off cuts the picture and the captions
+        out.append(f"Dialogue: 0,{_ts(0)},{_ts(total + 0.6)},Mark,,0,0,0,,{mark}\n")
     for t0, t1, st, txt in _captions(d["lines"], times, total):
         out.append(f"Dialogue: 1,{_ts(t0)},{_ts(t1)},{st},,0,0,0,,{txt}\n")
     return "".join(out)
@@ -114,9 +121,11 @@ def missing_asks(d):
 
 
 def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, detail_span=0.07, push=0.07):
+    from .config import profile
     from . import audio, living   # OpenCV/numpy only needed for rendering, not for publishing
     e = ROOT / "episodes" / channel / ep
     d = json.loads((e / "short.json").read_text(encoding="utf-8"))
+    prof = profile(channel)
     for m in missing_asks(d):
         print(f"  WARNING {m} (see style.md, ending)")
     voice = e / "audio" / "voice.wav"
@@ -144,7 +153,7 @@ def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, deta
             print(f"  clip {i + 1}/{len(d['lines'])} {ln['img']} {frames / FPS:.1f}s")
         lst.append(f"file '{out.as_posix()}'")
     (e / "build" / "clips.txt").write_text("\n".join(lst), encoding="utf-8")
-    (e / "build" / "short.ass").write_text(_ass(d, times, total), encoding="utf-8")
+    (e / "build" / "short.ass").write_text(_ass(d, times, total, prof.get("watermark"), prof.get("name")), encoding="utf-8")
     d["times"] = times; d["duration"] = total
     (e / "short.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
     outdir = e / "output"; outdir.mkdir(exist_ok=True)
