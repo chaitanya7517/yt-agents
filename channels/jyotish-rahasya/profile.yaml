@@ -38,6 +38,8 @@ youtube:
 default_tags: ["ज्योतिष", "राहु केतु", "नवग्रह", "jyotish", "rahu ketu", "hindu mythology", "shorts"]
 description_footer: "कथाएँ शास्त्रों से (स्रोत विवरण में)। यह चैनल भविष्यवाणी या उपाय नहीं बेचता।"
 intro_chapter: "शुरुआत"
+watermark: "Jyotish Rahasya"   # the name, not a handle (YouTube @grahonkerahasya, Instagram @jyotish__rahasya); on every Short (owner, 15 Dec 2026)
+
 instagram:
   token_secret: "IG_TOKEN_JYOTISH_RAHASYA"
   user_id: "17841451469836270"

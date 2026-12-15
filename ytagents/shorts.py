@@ -100,7 +100,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     end_text = d["end_text"]
     if mark and mark.lower() not in end_text.lower():
         end_text += r"\N{\fs66\c&HFFFFFF&}" + mark       # channel name on every end card
-    out.append(f"Dialogue: 3,{_ts(end_t)},{_ts(total)},End,,0,0,0,,{{\\fad(300,0)}}{end_text}\n")
+    out.append(f"Dialogue: 3,{_ts(end_t)},{_ts(total + 0.6)},End,,0,0,0,,{{\\fad(300,0)}}{end_text}\n")
     if mark:
         # channel name for the whole video, right under the captions: cropping it off cuts the picture and the captions
         out.append(f"Dialogue: 0,{_ts(0)},{_ts(total + 0.6)},Mark,,0,0,0,,{mark}\n")

@@ -44,3 +44,9 @@ short.json: `"xfade": 0.45`, then per line `"trans"` + `"xf"` (how the picture o
 - Every transition has a meaning; never the same one 3 times in a row. Whoosh on wipe, circle and pillar lines.
 - Pictures that follow each other in one place: ask Gemini for the same place, same camera and same light, only the people change.
 - After the render look at the frames from 8 before to 8 after each cut (noise, half pictures).
+
+## Watermark (owner, 15 Dec 2026)
+- `watermark` in profile.yaml puts "Jyotish Rahasya" on every Short for its full length, right under the captions, and adds the
+  same name to the end card. `ytagents short` does both by itself: do not write them in short.json. One file for YouTube and Instagram.
+- It is the name, not a handle, because the handles differ (YouTube @grahonkerahasya, Instagram @jyotish__rahasya).
+- QA: the name must be readable on the first, a middle and the last frame. Keep that spot free of important picture detail.
