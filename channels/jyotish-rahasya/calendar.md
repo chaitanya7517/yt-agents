@@ -7,7 +7,7 @@ The daily run takes the first open row and ticks it. The end card of each Short 
 ## Owner's question (15 Dec 2026 evening: "this reel must go tomorrow")
 - [x] q01 मेरा पुनर्जन्म हुआ है या नहीं? (posted 15 Dec 21:36 on the owner's word) - Gita, Nyaya Sutra, Yoga Sutra, Shakuntalam; episode q01-punarjanm; books named at the end
 - [x] q02 क्या सच में नज़र लगती है? (भाग 1, posted 15 Dec 22:30 on the owner's word) - Atharvaveda 4.9.6, Bhagavata 10.6.19, Plutarch; episode q02-nazar
-- [ ] q03 नज़र कैसे उतारते हैं? (भाग 2; owner said YES, SCHEDULED 16 Dec 13:00: YouTube by publish_at, Reel by task jyotish-q03-insta-1pm; the 16 Dec slot is TAKEN) - Bhagavata 10.6.19-21, home custom; episode q03-nazar-utarna
+- [x] q03 नज़र कैसे उतारते हैं? (भाग 2, posted 16 Dec 13:00) - Bhagavata 10.6.19-21, home custom; episode q03-nazar-utarna
 
 ## NEXT - new order from 17 Dec 2026 (owner: "fix what is wrong, from tomorrow"; rules: style.md "Rules from 17 Dec")
 - [ ] p02 शनि की एक नज़र… और गणेश जी का सिर कट गया (17 Dec 13:00 slot) - Brahma Vaivarta Purana, Ganapati Khanda (check chapter). Hook: "शनि ने एक बार देखा… और गणेश जी का सिर कट गया।"
