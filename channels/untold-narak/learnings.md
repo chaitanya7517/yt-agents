@@ -158,3 +158,19 @@
   send line at the end) gives the best share rate and watch % we have measured. Keep it. Still to fix: length 33.6 s
   (aim 28-30 s: one or two fewer lines, not faster voice).
 - Followers @untold.narak: 359 (320 on 12 Dec).
+
+## Instagram research 16 Dec 2026 (owner's question: are our topics too familiar?)
+- Owner's link: @tantra.gatha Dg7rv17Nb7l (14 Dec) "अर्थी को सिर्फ़ 4 कंधे क्यों? आधे रास्ते में क्यों रुकते हैं?": 4.6M views, 209K likes, 25.4K shares
+  in 2 days, 66 s. Account: 35.6K followers, 52 posts since 23 Nov. Painted stills, red/white word captions, badge, question title on frame 1.
+- Its 40 Reels with views read: median about 14K, 7 above 200K. So most of its Reels are ordinary too; a few topics carry the page.
+  Customs people see at a death, asked as "क्यों": arthi 4.6M, tears 1.3M, bed to floor 703K, matka 280K, Ganga/tulsi 231K, kapal kriya 90K,
+  no cremation at night 39K, mundan 31K. Other myths (Ravana, Kamakhya, Shankaracharya, seven worlds) mostly 3-17K.
+  Exceptions: 16 cities 1M, Kalki 208K, 7 chiranjeevi 85K.
+- Other accounts, same topics (likes): 16 cities @shlokrahasya 512K and @raokuldeepsingh01 268K; crying near the dying @granthkasach 219K;
+  13 days at home @katha.lok.hindi 218K and @peepalkatha 104K; akal mrityu @arkaduhita 75K; 4 signs of death @the_divya_tales 62K.
+- Length of the five hits measured: 58, 74, 81, 91, 95 s. Ours are 30-34 s. Not proof (only winners were looked at), so test it.
+- Ours: S012 41.4K views, 748 shares (1.8%); S005 75.4K; tears 42K; S013 16.0K; S008 8.4K. S014: 996 views, 2 shares after 5.5 h (too early).
+- Why S014 is likely weaker: it opened with a general claim and then listed five rites in 20 s, none explained. The 4.6M Reel uses the same two
+  facts (shoulder = debt, half-way halt) but takes ONE visible custom and answers "why" slowly.
+- Rules: one custom per Short; frame 1 = that custom + a "क्यों?" title; the reason, then one thing nobody told you; keep the father/son emotion.
+  Do not copy their script, pictures or lines. They say "मान्यता है" for things not in the text (4 shoulders): we do the same or skip it.
