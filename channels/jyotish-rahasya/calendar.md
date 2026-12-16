@@ -10,7 +10,14 @@ The daily run takes the first open row and ticks it. The end card of each Short 
 - [x] q03 नज़र कैसे उतारते हैं? (भाग 2, posted 16 Dec 13:00) - Bhagavata 10.6.19-21, home custom; episode q03-nazar-utarna
 
 ## NEXT - new order from 17 Dec 2026 (owner: "fix what is wrong, from tomorrow"; rules: style.md "Rules from 17 Dec")
-- [ ] p02 शनि की एक नज़र… और गणेश जी का सिर कट गया (17 Dec 13:00 slot) - Brahma Vaivarta Purana, Ganapati Khanda (check chapter). Hook: "शनि ने एक बार देखा… और गणेश जी का सिर कट गया।"
+(Order changed 16 Dec 21:00 after the viral research: research-2026-12-16-viral.md)
+- [ ] q04 क्या अकाल मृत्यु सच में होती है? (owner's own question, 17 Dec 13:00 slot, 50-60 s) - Garuda Purana Preta Kalpa 24.1-2, Charaka Vimana 3.38 + 3.24, Manusmriti 1.83 (sources and
+  texts in research-2026-12-16-viral.md). Hook: "गरुड़ ने विष्णु से पूछा… वेद कहते हैं, समय से पहले कोई नहीं मरता। फिर लोग जल्दी क्यों चले जाते हैं?" Then the cart axle (full time / breaks early),
+  then 400-300-200-100 years, twist: it began with people eating too much. Gentle, no fear, no remedy, no suicide.
+- [ ] p02 शनि की एक नज़र… और गणेश जी का सिर कट गया (18 Dec, 30-35 s) - Brahma Vaivarta Purana, Ganapati Khanda (check chapter). Hook: "शनि ने एक बार देखा… और गणेश जी का सिर कट गया।"
+- [ ] p12 व्रत में प्याज-लहसुन क्यों नहीं खाते? (राहु-केतु) - probably लोककथा: find the text first, say लोककथा if none
+- [ ] p13 रात में कुत्ता क्यों रोता है? यमराज के दो कुत्ते - Rigveda 10.14.10-12 (the dogs are there; the crying is folk belief: say so)
+- [ ] p14 शनिदेव लंगड़ाकर धीरे क्यों चलते हैं? - find the text first (पिप्पलाद / यम-छाया versions differ)
 - [ ] p09 गणेश चतुर्थी पर चाँद क्यों नहीं देखते? - Bhagavata Purana 10.56-57 (Syamantaka) + the curse story (find the text first)
 - [ ] p05 शुक्राचार्य ने अपनी आँख क्यों खोई? (वामन और राजा बलि) - check which text has the eye episode
 - [ ] p10 शनिवार को शनि देव पर तेल क्यों चढ़ाते हैं? (हनुमान जी) - probably लोककथा: say so if no Purana has it

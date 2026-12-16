@@ -20,3 +20,7 @@ The Analytics agent adds a dated section here after each review.
 - Changed from 17 Dec: style.md "Rules from 17 Dec", calendar order, text size in profile.yaml `short:`.
 - Judge after 7 Shorts with the new rules (24 Dec), not before: Instagram avg watch >= 50% of the length, shares >= 1% of views, YouTube viewed >= 70%.
   Under that -> change hook and topic type first, not the voice or the art.
+
+## Viral research - 16 Dec 2026, 21:00 IST
+Full numbers: research-2026-12-16-viral.md. Short: 22-231 views is the usual start for channels under 1,000 subs; hits come from things people see at home + the story behind it;
+our people leave at 12-16 s whatever the length, so fix the opening first. The fixed 30-35 s rule is dropped for a length test.

@@ -4,9 +4,12 @@ reference-style agent rewrites this and the owner approves.
 
 ## Rules from 17 Dec 2026 (owner: "check what is wrong and implement it"; reasons in learnings.md). They win over anything older below.
 1. ONE post a day, 13:00 IST, both apps. Never a second one the same day, never late at night. No "भाग 1 / भाग 2": each Short stands alone.
-2. Topic = a "क्यों" question about a god/graha everybody knows, or a habit at home (शनि, गणेश, हनुमान, चाँद, ग्रहण, शनिवार का तेल). Known name in the title,
+2. Best kind of topic (viral research 16 Dec): something the viewer has SEEN or DONE at home (प्याज-लहसुन, शनिवार का तेल, रात में कुत्ते का रोना) and the graha/god story behind it.
+   Hook text = that thing as a question, first picture = exactly that moment. Death customs belong to Narak, not here.
+   Otherwise: a "क्यों" question about a god/graha everybody knows, or a habit at home (शनि, गणेश, हनुमान, चाँद, ग्रहण, शनिवार का तेल). Known name in the title,
    in the hook text and in the first spoken line. Unknown names only later, with one word of explanation.
-3. Length 30-35 s: 14-18 lines, ~75-90 words. Over 36 s -> cut lines, do not speed the voice up.
+3. Length: as long as every 4-5 s brings something new (changed 16 Dec evening: the market does not support a fixed 30-35 s). Test: q04 at 50-60 s, p02 at 30-35 s, then alternate;
+   compare avg watch seconds and shares. Never longer than 60 s until people stay past 25 s.
 4. Line 1 (<= 2 s) = the shocking fact with the known name, on the strongest picture (face close-up or the action). Never people sitting still, never set-up.
    `hook_text` = 3-6 words, `hook_from` 0, `hook_to_line` 2. The text is big now: first picture needs its top 40% calm, the face in the lower part.
 5. By 8 s the first part of the answer. A new fact, turn or picture every line. Twist by ~22 s.
