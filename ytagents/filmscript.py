@@ -99,7 +99,7 @@ def main(channel, episode):
                 lv = (lv + 1) % 3
             last = (n, lv); is_face = all((ep / "images" / f"{n}_{v}.png").exists() for v in ("closed", "half", "open", "blink")); flip ^= 1
             if is_face and n not in faces:
-                faces[n], sh, sp = face_boxes(ep, n); print(f"  face {n}: shift {sh}px, change {sp}", "  <-- CHECK" if sh > .6 or sp > 9 else "")
+                by_hand = cfg.get("faces", {}).get(n); faces[n], sh, sp = (by_hand, 0, 0) if by_hand else face_boxes(ep, n); print(f"  face {n}: shift {sh}px, change {sp}", "  <-- CHECK" if sh > .6 or sp > 9 else "")
             fx = {}
             if is_face:
                 ey = faces[n]["eyes"]; x, y = ey[0], ey[1] + .07; a, b = FACE[lv]; v = [x * .7 + .15 if lv == 0 else x, y, a, x * .7 + .15 if lv == 0 else x, y, b]

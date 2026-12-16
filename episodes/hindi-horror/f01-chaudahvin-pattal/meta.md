@@ -21,3 +21,16 @@
 **Upload settings:** altered/synthetic content = yes; not made for kids; language Hindi; category Film & Animation.
 
 CHAPTERS
+
+00:00 तेरह मेहमान
+01:15 बंसी का घर
+02:41 हवेली का फाटक
+04:31 रसोई
+06:24 मेहमान आ गए
+08:05 भागो!
+08:51 हल्दी का पंजा
+11:47 सीढ़ियाँ
+13:51 ऊपर का कमरा
+14:58 चौदहवीं पत्तल
+17:40 भोर
+18:34 आख़िरी थाली
