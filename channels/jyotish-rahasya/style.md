@@ -56,6 +56,10 @@ short.json: `"xfade": 0.45`, then per line `"trans"` + `"xf"` (how the picture o
 - Look: pearl-white moonlight, lavender blue, warm gold; calm and full of wonder. No dark, no blood, no monsters, no threats.
 - Image chat (character sheet: Maya, Shuddhodana, Siddhartha, deva, white elephant): https://gemini.google.com/u/0/app/91e4ffbeac6e8797
 - Voice prompt adds: "andaz garam, pyaara aur hairat bhara, darawna nahi".
+- Owner, 15 Dec evening on s01 v1: "audio not audible, I could not follow it". So from s02: full simple sentences (no broken "…" pieces),
+  soft clear voice, NO echo (voice_fx of s02). Model: s02-trijata-sapna (not yet confirmed by the owner's ear).
+- Image chat s02 (Trijata, Sita, Rama, Lakshmana, Hanuman, rakshasi guards): https://gemini.google.com/u/1/app/4e797c3eae56e172
+- The render crops the sides of a picture: what the line names must stay in the middle ~60% of the width.
 - A dream from an old text told as a story. Never "if you dream X, Y will happen to you".
 
 ## Question Shorts (q01, owner 15 Dec 2026: "also tell where you took it from")
