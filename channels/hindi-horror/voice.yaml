@@ -1,0 +1,5 @@
+# NOT CHOSEN YET. Pick after the owner hears samples in the pilot, then keep fixed.
+engine: gemini-app
+language: hi-IN
+speaker: ""        # narrator
+characters: {}     # role -> voice

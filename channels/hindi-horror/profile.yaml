@@ -1,0 +1,37 @@
+name: "Sirhaane"             # working name, owner has not confirmed
+niche: "Original animated Hindi horror-suspense films, one complete story per video"
+language: hi
+audience: "Hindi viewers 16+ who watch horror stories at night on the phone"
+promise: "A complete story with a fair twist and an ending that explains itself"
+made_for_kids: false
+contains_synthetic_media: false   # drawn animation, no real people or events
+
+video:
+  minutes: 20
+  fps: 25
+  crossfade: 0.0             # hard cuts between shots
+  vignette: true
+  crf: 21
+
+image_style: >-
+  Adult 2D animated film still, clean dark ink outlines, flat cel shading with soft painted background,
+  deep indigo night palette with one warm lamp light, realistic Indian faces and clothes, cinematic 16:9
+  framing, tense and quiet mood, no blood, no text, no watermark.
+use_style_anchor: true
+
+music:
+  volume: 0.12
+  loudness: -15
+
+subtitles:
+  size: 54
+  accent: "&H0033C4FF"
+
+youtube:
+  channel_id: ""
+  token_secret: YT_TOKEN_HINDI_HORROR
+  category_id: 24
+
+default_tags: ["hindi horror story", "horror story in hindi", "animated horror story", "horror stories", "darawni kahani", "suspense story hindi"]
+description_footer: "यह कहानी पूरी तरह काल्पनिक है और मनोरंजन के लिए बनाई गई है। यह बच्चों के लिए नहीं है।"
+intro_chapter: "शुरुआत"
