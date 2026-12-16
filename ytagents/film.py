@@ -21,7 +21,9 @@ from pathlib import Path
 
 import cv2
 import numpy as np
+from scipy.fft import irfft, next_fast_len, rfft, rfftfreq
 
+from .audio import _pluck
 from .config import ROOT
 
 W, H, FPS, SR = 1920, 1080, 25, 48000
@@ -38,15 +40,24 @@ def read_wav(p):
     return np.interp(np.arange(n) * sr / SR, np.arange(len(a)), a).astype(np.float32)
 
 
+_wav = {}
+
+
 def timeline(d, ep):
     """Start/end of every line and the voice of every line."""
     t, out = d.get("lead", 0.8), []
     for ln in d["lines"]:
-        a = read_wav(ep / "audio" / ln["file"])
+        a = _wav.setdefault(str(ep / "audio" / ln["file"]), None)
+        if a is None:
+            a = _wav[str(ep / "audio" / ln["file"])] = read_wav(ep / "audio" / ln["file"])
         s, e = (int(x * SR) for x in ln["cut"])
         seg = a[max(0, s):e].copy()
         loud = np.where(np.abs(seg) > 0.012)[0]
         seg = seg[max(0, loud[0] - 1200): loud[-1] + 4800]
+        if ln.get("tempo"):                            # say a slow line a little faster, same pitch
+            raw = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"atempo={ln['tempo']}",
+                                  "-f", "f32le", "-"], input=seg.tobytes(), capture_output=True, check=True).stdout
+            seg = np.frombuffer(raw, np.float32).copy()
         f = min(400, len(seg) // 4)
         seg[:f] *= np.linspace(0, 1, f); seg[-f:] *= np.linspace(1, 0, f)
         seg *= 0.11 / (np.sqrt(np.mean(seg[np.abs(seg) > 0.02] ** 2)) + 1e-6) * ln.get("vol", 1.0)
@@ -56,8 +67,10 @@ def timeline(d, ep):
 
 
 def _lp(x, hz):
-    X = np.fft.rfft(x); f = np.fft.rfftfreq(len(x), 1 / SR)
-    return np.fft.irfft(X / (1 + (f / hz) ** 4), len(x)).astype(np.float32)
+    m = next_fast_len(len(x), real=True)
+    X = rfft(np.asarray(x, np.float32), m); f = rfftfreq(m, 1 / SR).astype(np.float32)
+    X /= 1 + (f / hz) ** 4
+    return irfft(X, m)[: len(x)].astype(np.float32)
 
 
 def _band(x, lo, hi):
@@ -78,12 +91,37 @@ def sound(d, lines, total, shots, out):
     voice += _lp(wet, 2600)
 
     bed = np.zeros(n, np.float32); hit = np.zeros(n, np.float32)
-    noise = rng.standard_normal(n).astype(np.float32)
+    m60 = 61 * SR; loop = rng.standard_normal(m60).astype(np.float32); loop = _band(loop, 160, 650)
+    x1 = np.linspace(0, 1, SR, dtype=np.float32); loop[:SR] = loop[:SR] * np.sqrt(x1) + loop[-SR:] * np.sqrt(1 - x1); loop = loop[:-SR]
+    noise = np.resize(loop, n)
     gust = 0.55 + 0.45 * np.sin(2 * np.pi * t / 11 + 1) * np.sin(2 * np.pi * t / 4.7)
-    bed += _band(noise, 160, 650) * gust * 0.035
+    bed += (noise * gust * 0.035).astype(np.float32)
     drone = sum(np.sin(2 * np.pi * f * t + p) * a for f, p, a in ((55, 0, .5), (55.4, 1, .5), (82.6, 2, .25), (110.9, 0, .12)))
     rise = np.interp(t, *zip(*d.get("tension", [[0, .4], [total, 1]])))
     bed += (drone * 0.028 * rise).astype(np.float32)
+    for b in d.get("beds", []):                       # crickets outside, fire near the stove, soft plucked notes
+        a0, a1 = int(_at(b["at"], lines) * SR), min(n, int(_at(b["to"], lines) * SR)); m = a1 - a0
+        if m < SR:
+            continue
+        x = np.arange(m) / SR; g = b.get("vol", 1)
+        if b["kind"] == "crickets":
+            z = sum(np.sin(2 * np.pi * f * x) * np.clip(np.sin(2 * np.pi * r * x + p), 0, 1) ** 2 * np.clip(np.sin(2 * np.pi * q * x + p) * 3, 0, 1)
+                    for f, r, q, p in ((4310, 27, .9, 0), (4720, 31, .63, 2), (3980, 24, .41, 4))) * .0035
+        elif b["kind"] == "fire":
+            z = np.resize(loop, m) * .012
+            for j in rng.integers(0, m - 900, int(m / SR * 8)):
+                z[j:j + 900] += rng.standard_normal(900) * np.exp(-np.arange(900) / 130) * rng.uniform(.015, .07)
+        else:                                          # pluck: a slow, sparse minor phrase
+            z = np.zeros(m + 6 * SR, np.float32)
+            for k, note in enumerate(b.get("notes", [0, 3, 7, 10, 7, 3, 2, 0])  * 40):
+                j = int((k * b.get("step", 1.9) + .04 * rng.standard_normal()) * SR) + 2000
+                if j >= m - SR:
+                    break
+                p = _pluck(b.get("sa", 146.8) * 2 ** (note / 12), 5, SR, .9975, k) ; p = p / (np.abs(p).max() + 1e-6)
+                z[j:j + len(p)] += p[: len(z) - j] * .05
+            z = _lp(z, 2400)[:m]
+        ff = min(m // 3, int(1.5 * SR)); z = np.asarray(z, np.float32); z[:ff] *= np.linspace(0, 1, ff); z[-ff:] *= np.linspace(1, 0, ff)
+        bed[a0:a1] += z * g
     quiet = np.ones(n, np.float32)
     for q in d.get("silence", []):                    # real silence before a scare
         a, b = _at(q["at"], lines), _at(q["to"], lines)
@@ -112,6 +150,18 @@ def sound(d, lines, total, shots, out):
             for j in rng.integers(0, m - 900, int(m / SR * 9)):
                 z[j:j + 900] += rng.standard_normal(900) * np.exp(-np.arange(900) / 130) * rng.uniform(.02, .10)
             z *= np.minimum(1, np.minimum(np.arange(m), m - np.arange(m)) / 12000)
+        elif s["kind"] == "file":                     # a recorded sound, for example a cough; far = heard through a wall
+            z = read_wav(Path(s["path"])); z = z / (np.abs(z).max() + 1e-6) * .35
+            if s.get("far"):
+                z = _lp(z, 900) * 1.3; e = np.zeros(len(z) + SR, np.float32)
+                for dl, g2 in ((0, 1), (.09, .5), (.17, .4), (.31, .25)):
+                    e[int(dl * SR):int(dl * SR) + len(z)] += z * g2
+                z = e
+        elif s["kind"] == "steps":                    # slow bare feet on stone
+            m = int(s.get("len", 4) * SR); z = np.zeros(m + SR, np.float32)
+            for b in np.arange(0, s.get("len", 4), s.get("step", .95)):
+                x = np.arange(int(.3 * SR)) / SR; j = int(b * SR)
+                z[j:j + len(x)] += (np.sin(2 * np.pi * 70 * x) * np.exp(-x * 30) * .3 + _lp(rng.standard_normal(len(x)), 900) * np.exp(-x * 45) * .5)
         elif s["kind"] == "leaf":
             m = int(.35 * SR); x = np.arange(m) / m
             z = _band(rng.standard_normal(m).astype(np.float32), 1500, 7000) * np.exp(-x * 5) * (.5 + .5 * np.sin(x * 60)) * .12
@@ -174,6 +224,9 @@ def mouth_track(lines, who, t0, n):
 
 def render_shot(args):
     k, ep, d, lines, t0, t1, out, stills = args
+    cv2.setNumThreads(1)                                # the pool already uses every core
+    if d["shots"][k]["pic"] == "__title__":
+        return title_card(d, Path(ep), t1 - t0, out, round(t1 * FPS) - round(t0 * FPS))
     s = d["shots"][k]; ep = Path(ep); n = max(1, round(t1 * FPS) - round(t0 * FPS)); fx = s.get("fx", {})
     face = d["faces"].get(s.get("face", "")); rng = np.random.default_rng(k + 5)
     if face:
@@ -201,7 +254,7 @@ def render_shot(args):
     fog = sum((x - x.min()) / (x.max() - x.min()) for x in fog) / 2
     emb = rng.random((fx.get("embers", 0), 4))
     cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-           "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-pix_fmt", "yuv420p", str(out)]
+           "-c:v", "libx264", "-threads", "2", "-preset", "medium", "-crf", "16", "-pix_fmt", "yuv420p", str(out)]
     pipe = None if stills else subprocess.Popen(cmd, stdin=subprocess.PIPE)
     todo = [n // 2] if stills else range(n)
     for f in todo:
@@ -240,6 +293,8 @@ def render_shot(args):
             cv2.circle(im, (ex, ey), 2 + int(e * 2), (40 * (1 - q), 140 * (1 - q) + 30, 255 * (1 - q * .6)), -1, cv2.LINE_AA)
         if "dark" in fx:
             im *= fx["dark"][0] + (fx["dark"][1] - fx["dark"][0]) * u
+        if fx.get("fadeout") and n - 1 - f < fx["fadeout"] * FPS:
+            im *= (n - 1 - f) / (fx["fadeout"] * FPS)
         if f < fx.get("fadein", 0) * FPS:
             im *= f / (fx["fadein"] * FPS)
         im *= vig
@@ -256,7 +311,7 @@ def render_shot(args):
     return k
 
 
-def title_card(d, ep, secs, out):
+def title_card(d, ep, secs, out, n=None):
     # libass (with HarfBuzz) draws the Hindi title: PIL without raqm breaks conjuncts such as "त्त"
     work = Path(out).parent
     (work / "title.ass").write_text(
@@ -273,7 +328,7 @@ def title_card(d, ep, secs, out):
     g = cv2.GaussianBlur(a, (0, 0), 26)[..., None]
     p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                           "-c:v", "libx264", "-crf", "16", "-pix_fmt", "yuv420p", str(out)], stdin=subprocess.PIPE)
-    n = round(secs * FPS)
+    n = n or round(secs * FPS)
     for f in range(n):
         t = f / FPS; k = min(1, max(0, t - .1) / .4) * min(1, (secs - t) / .9); z = 1 + .03 * t / secs
         M = cv2.getRotationMatrix2D((W / 2, H / 2), 0, z)
@@ -287,21 +342,26 @@ def build(channel, episode, only=None, stills=False):
     bd, od = ep / "build", ep / "output"; bd.mkdir(exist_ok=True); od.mkdir(exist_ok=True)
     lines, total = timeline(d, ep)
     starts = [0.0] + [_at(s["at"], lines) for s in d["shots"][1:]]
-    title_at = _at(d["title_at"], lines); total = title_at + d.get("title_len", 4)
+    if "title_at" in d:
+        title_at = _at(d["title_at"], lines); total = title_at + d.get("title_len", 4)
+    else:
+        title_at = total
     ends = starts[1:] + [title_at]
     for k, (a, b) in enumerate(zip(starts, ends)):
         print(f"  shot {k + 1:2d} {a:6.2f}-{b:6.2f} ({b - a:4.1f}s) {d['shots'][k]['pic']}")
         if b - a < .4:
             raise SystemExit(f"shot {k + 1} is too short or out of order")
-    jobs = [(k, str(ep), d, lines, starts[k], ends[k], bd / f"shot{k + 1:03d}.mp4", stills)
+    near = lambda k: [ln for ln in lines if ln["start"] < ends[k] + 1 and ln["start"] + len(ln["wav"]) / SR > starts[k] - 1]   # not the whole film to every worker
+    jobs = [(k, str(ep), d, near(k), starts[k], ends[k], bd / f"shot{k + 1:03d}.mp4", stills)
             for k in range(len(starts)) if not only or k + 1 in only]
-    with ProcessPoolExecutor(4) as ex:
+    with ProcessPoolExecutor(6) as ex:
         list(ex.map(render_shot, jobs))
     if stills or (only and only != {0}):
         return print("  done, in", bd)
-    title_card(d, ep, total - round(title_at * FPS) / FPS, bd / "title.mp4")
+    if "title_at" in d:
+        title_card(d, ep, total - round(title_at * FPS) / FPS, bd / "title.mp4")
     sound(d, lines, total, d["shots"], bd / "mix.wav")
-    (bd / "list.txt").write_text("".join(f"file 'shot{k + 1:03d}.mp4'\n" for k in range(len(starts))) + "file 'title.mp4'\n")
+    (bd / "list.txt").write_text("".join(f"file 'shot{k + 1:03d}.mp4'\n" for k in range(len(starts))) + ("file 'title.mp4'\n" if "title_at" in d else ""))
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(bd / "list.txt"), "-i", str(bd / "mix.wav"),
                     "-c:v", "copy", "-af", "loudnorm=I=-15:TP=-1.5:LRA=9", "-ar", "48000", "-c:a", "aac", "-b:a", "192k",
                     "-movflags", "+faststart", "-shortest", str(od / "film.mp4")], check=True)

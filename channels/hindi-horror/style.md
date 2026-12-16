@@ -1,4 +1,4 @@
-# Style guide - Hindi horror channel (working name: सिरहाने / Sirhaane) - DRAFT, owner must approve after the pilot
+# Style guide - Hindi horror channel (working name: सिरहाने / Sirhaane) - look and voices approved by the owner with the pilot, 16 Dec 2026
 
 ## Promise
 One complete, original Hindi horror-suspense film in 18-22 minutes. The fear comes from a human wrong, and the end explains itself.

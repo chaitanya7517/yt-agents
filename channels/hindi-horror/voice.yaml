@@ -1,5 +1,14 @@
-# NOT CHOSEN YET. Pick after the owner hears samples in the pilot, then keep fixed.
-engine: gemini-app
+# Approved by the owner with the pilot (16 Dec 2026). Keep fixed.
+engine: gemini-app          # Gemini web app, chat in Task mode; one wav per voice and scene block, 1.5 s silence between lines
 language: hi-IN
-speaker: ""        # narrator
-characters: {}     # role -> voice
+speaker: Enceladus          # narrator, every film
+characters:                 # voices of film 1; pick by role type for the next films
+  hero_man: Orus            # Bansi
+  young_man: Fenrir         # Chhotu: low voice, NOT whisper (whispered "तेरह" sounds like "तेरा")
+  old_lady: Gacrux          # Thakurain
+  ghost_old_man: Algieba    # Harihar
+  clerk: Iapetus            # Munshi
+  wife: Sulafat             # Kamla
+  sick_old_man: Schedar     # Rudrapratap
+  guest_1: Umbriel
+  guest_2: Sadaltager
