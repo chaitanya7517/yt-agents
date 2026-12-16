@@ -1,0 +1,31 @@
+{
+ "suffix": "STYLE aur KIRDAR: is chat mein di gayi character sheet (reference image) ke bilkul wahi simple, gol-matol cartoon chehre aur kapde; realistic chehre NAHI. भोला = halki neeli chamakti aatma, gol chehra, ganja sir, kaali moochh, kurta dhoti (twacha bhi NEELI). यमदूत = character sheet jaisa LAMBA, PATLA-DUBLA bada aadmi, lambi patli baahein-taangein, bade mude seeng, baingani-neela rang, laal aankhen, bhoori dhoti, rassi; bachcha ya mota NAHI. Koi naya kirdar nahi. Medium shot, kirdar poore frame ke andar, kinaron par thodi khaali jagah, image ka oopari 12 pratishat hissa saada. Portrait 9:16 vertical, soft 3D painterly cartoon, roshni har scene ke hisaab se (yam ka rasta = tapta laal-naarangi registan; ghar = diye ki garam roshni). Koi likhawat/text nahi. Jawaan beta aur budhi maa doosri reference image jaise hi.",
+ "prompts": {
+  "S01_HOOK": "Ghar ka kamra, raat, jawaan beta (safed kurta) khuli lakdi ki almari ke saamne khada, haathon mein pita ka tah kiya hua safed kurta aur laal gamchha seene se lagaye, udaas. Peeche halki neeli भोला ki aatma use dekh rahi hai. Diye ki roshni, bahut bhavuk.",
+  "S02_BURN": "Ghar ke aangan mein mitti ke chulhe jaisi chhoti aag, uske paas zameen par purane kapdon ki gathri rakhi hai, halka dhuan, shaam. Koi insaan nahi.",
+  "S03_RIVER": "Subah ki nadi, paani par ek purana safed kurta aur gende ke phool door behte ja rahe hain, halka kohra. Koi insaan nahi. Udaas, sundar.",
+  "S04_LOCK": "Purani lakdi ki almari ke band darwaze, us par peetal ka purana taala, darwaze ki daraar se laal gamchhe ka kona bahar nikla hua, dhool, ek patli roshni ki kiran. Close shot.",
+  "S05_BOOK": "Ek purani moti pothi laal kapde par khuli, panno par sirf dhundhli lakeerein (koi akshar nahi), paas mein tah kiye kapde aur diya, sunehri roshni.",
+  "S06_CLOTH": "Close shot: lakdi ke palang par pyaar se tah kiya safed kurta, dhoti aur laal gamchha, khidki se subah ki naram roshni. Koi insaan nahi.",
+  "S07_RIDE": "Ghar ke aangan mein ek purani bailgaadi, uske paas lakdi ke dabbe mein chaandi ki anguthi aur kada, subah ki sunehri roshni. Koi insaan nahi.",
+  "S08_GRAIN": "Budhi maa (safed saree) apne haathon se ek peetal ke bartan mein chawal aur gehun bhar rahi hai, halki yaad bhari muskaan, rasoi, diye ki roshni.",
+  "S09_DAY11": "Ghar ke aangan mein saaf chadar par ek ke baad ek saman saja hai: tah kiye kapde, peetal ke bartan, anaaj ki tokri, chhaata, chappal; jawaan beta haath jode baitha hai. Subah.",
+  "S10_BED": "Ek sundar lakdi ka palang, saaf safed chadar, takiya, us par tah kiye kapde aur gende ki maala, charon taraf diye, pavitra sunehri roshni. Koi insaan nahi.",
+  "S11_WHY": "Jawaan beta haath mein laal gamchha liye seedha humari taraf dekh raha hai, aankhon mein sawaal, diye ki roshni. Close medium shot.",
+  "S12_PATH": "Neeli भोला ki aatma yamlok ke lambe sunsaan raaste ki shuruaat par khadi, aage laal-naarangi registan aur door pahaad. Peeche se shot, vishaal.",
+  "S13_WIND": "Tez barfeeli hawa mein neeli भोला ki aatma khud ko baahon se lapet kar kaanp rahi hai, hawa mein barf aur dhool ke kan, andhera pahaadi raasta. Bhavuk, medium shot.",
+  "S14_SHAWL": "Wahi barfeela raasta, ab neeli भोला ki aatma sunehri chamakti garam shawl odhe sukoon se chal rahi hai, muskaan, shawl se garam roshni.",
+  "S15_THORN": "Yam ka raasta bade-bade kaale nukeele kaanton se bhara, laal aasmaan, neeli भोला ki aatma kinare par ruki hui ghabra kar kaanton ko dekh rahi hai.",
+  "S16_HORSE": "Neeli भोला ki aatma ek sundar safed chamakte ghode par baithi kaanton ke upar se nikal rahi hai, khush aur hairaan chehra, sunehri roshni. Jaadui.",
+  "S17_SUN": "Tapta laal registan, aasmaan mein bahut bada jalta sooraj, neeli भोला ki aatma maathe par haath rakhe thaki hui chal rahi hai, hawa garmi se lehra rahi hai.",
+  "S18_UMBRELLA": "Wahi tapta registan, ab neeli भोला ki aatma ek sunehri chamakte chhaate ke neeche thandi chhaanv mein muskurati chal rahi hai.",
+  "S19_WATER": "Registan mein neeli भोला ki aatma peetal ke chamakte lote se paani pee rahi hai, paani ki boondein hawa mein chamakti hain, sukoon bhara chehra. Close medium shot.",
+  "S20_REACH": "Neeche ghar ke aangan mein jawaan beta ek garib buzurg ko garam shawl odha raha hai, us shawl se sunehri roshni ki dhaara upar uth kar aasmaan mein neeli भोला ki aatma ke kandhon tak ja rahi hai. Bahut bhavuk.",
+  "S21_ALL": "Khaali khuli almari ke saamne budhi maa (safed saree) ek purana laal gamchha haath mein liye soch rahi hai, aankhen nam, diye ki roshni.",
+  "S22_KEEP": "Close shot: budhi maa ke jhurriyon wale haath laal gamchhe ko pyaar se ek chhote lakdi ke sandook mein rakh rahe hain, paas mein diya. Koi chehra nahi.",
+  "S23_OPEN": "Jawaan beta almari ke dono darwaze khol raha hai, andar se sunehri subah ki roshni bahar aa rahi hai, andar tah kiye kapde. Umeed bhara.",
+  "S24_COLD": "Sardi ki raat, sadak kinare ek garib buzurg aadmi (saade purane kapde) patli chadar mein simta baitha hai, kohra, door peeli roshni. Samman bhara, bhavuk.",
+  "S25_HIM": "Thandi neeli raat, kohre mein neeli भोला ki aatma akeli khadi khud ko baahon se lapet kar humari taraf dekh rahi hai, udaas naram aankhen. Close medium shot, bahut bhavuk.",
+  "S26_FOLLOW": "Neeli भोला ki aatma sunehri garam shawl odhe haath jode namaste kar rahi hai, naram muskaan, kirdar frame ke neeche wale do-tihai hisse mein, upar ka ek-tihai saada andhera."
+ }
+}

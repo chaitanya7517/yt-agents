@@ -1,0 +1,30 @@
+{
+ "suffix": "STYLE aur KIRDAR: is chat mein di gayi character sheet (reference image) ke bilkul wahi simple, gol-matol cartoon chehre aur kapde; realistic chehre NAHI. भोला = halki neeli chamakti aatma, gol chehra, ganja sir, kaali moochh, kurta dhoti (twacha bhi NEELI). यमदूत = character sheet jaisa LAMBA, PATLA-DUBLA bada aadmi, lambi patli baahein-taangein, bade mude seeng, baingani-neela rang, laal aankhen, bhoori dhoti, rassi; bachcha ya mota NAHI. Koi naya kirdar nahi. Medium shot, kirdar poore frame ke andar, kinaron par thodi khaali jagah, image ka oopari 12 pratishat hissa saada. Portrait 9:16 vertical, soft 3D painterly cartoon, roshni har scene ke hisaab se (yam ka rasta = tapta laal-naarangi registan; ghar = diye ki garam roshni). Koi likhawat/text nahi. Jawaan beta aur budhi maa doosri reference image jaise hi.",
+ "prompts": {
+  "S01_HOOK": "Shaam, nadi ka ghaat, jawaan beta (safed kurta) paani mein khada, jude haathon se nadi ka paani uthaye hue, chehra shaant aur udaas. Kinare par uske peeche halki neeli भोला ki aatma use dekh rahi hai. Dhalta sooraj, diye, bahut sundar, rahasyamay.",
+  "S02_ILL": "Gaon ka chabutra, do aadmi (saade safed kapde) aapas mein dheere baat kar rahe hain, ek ne chehre par gamchha rakha hai, chinta bhare chehre. Garam shaam. Medium shot.",
+  "S03_WHO": "Ek shaant doctor (safed coat, gol chashma, gol cartoon chehra) mez par khuli kitaab ke saamne baitha, haath se 'nahi' ka ishaara karta hua, naram muskaan, peeche lakdi ki almari aur diya. Koi likhawat nahi.",
+  "S04_WHY": "Jawaan beta (safed kurta, geele baal) seedha humari taraf dekh raha hai, aankhon mein sawaal, peeche nadi aur dhalta sooraj. Close medium shot.",
+  "S05_TWO": "Ek purani moti pothi khuli, panno par sirf dhundhli lakeerein (koi akshar nahi), uske dono taraf do peetal ke kalash paani se bhare, diye ki roshni.",
+  "S06_FIRST": "Shaam, nadi ka ghaat, door kinare par sirf halka dhuan aur diyon ki roshni, saamne jawaan beta peeth kiye nadi ki seedhiyan utar raha hai. Shaant, samman bhara.",
+  "S07_ORDER": "Nadi ke kinare budhi maa (safed saree) aur ek aurat haath jode paani mein khadi hain, thoda peeche ghaat ki seedhi par jawaan beta apni baari ka intezaar kar raha hai. Shaant neeli shaam.",
+  "S08_SESAME": "Close shot: jude hue do haathon ki anjali mein saaf paani aur kaale til, paani ki boondein chamak rahi hain, peeche dhundhli nadi aur sunehri roshni. Koi chehra nahi.",
+  "S09_GIVE": "Jawaan beta anjali se nadi mein paani gira raha hai, girta hua paani sunehri roshni ban kar saamne khadi neeli भोला ki aatma ke jude haathon mein ja raha hai. Jaadui, bahut bhavuk.",
+  "S10_CLEAN": "Neeli भोला ki aatma anjali se chamakta paani pee rahi hai, chehre par sukoon, peeche nadi aur taare. Close medium shot.",
+  "S11_HOME": "Raat, gaon ke ghar ka aangan, jawaan beta (safed kurta) kuen ke paas peetal ke lote se apne sir par paani daal raha hai, darwaze par jalta diya. Medium shot.",
+  "S12_COW": "Ghar ke aangan mein jawaan beta ek pyaari safed gaay ko patte par khaana khila raha hai, diye ki garam roshni, gaay ki naram aankhen.",
+  "S13_MUST": "Paani se bhari peetal ki balti aur uspar rakha lota, paani mein chaand ki parchhaai, andhera aangan, rahasyamay close shot. Koi insaan nahi.",
+  "S14_YES": "चित्रगुप्त (character sheet jaisa, pagdi, gol chashma, laal bahi, kalam) bahi se dekh kar haan mein sir hilaata hua, ek ungli upar, naram muskaan. Bahi par koi akshar nahi.",
+  "S15_FAR": "Subah gaon ka raasta, do rishtedaar (saade safed kapde, geele baal) kandhe par gamchha rakhe apne ghar ki taraf laut rahe hain, peeche nadi. Medium shot.",
+  "S16_NEAR": "Ghar ke andar budhi maa aur jawaan beta zameen par chatai par saath baithe jalte diye ko dekh rahe hain, deewar par das chhoti safed lakeerein. Garam udaas roshni.",
+  "S17_WASH": "Close shot: jawaan bete ka geela chehra, gaalon par paani ki boondein aur ek aansu, aankhen band, peeche dhundhli sunehri roshni. Bahut bhavuk, cartoon.",
+  "S18_SECRET": "Andhera hota gaon ka chauraha, zameen par sirf ek chhota mitti ka bartan rakha hai, uske andar se halki sunehri roshni nikal rahi hai, kohra. Rahasyamay. Koi insaan nahi.",
+  "S19_SUNSET": "Bada laal sooraj dhal raha hai, gaon ke chauraahe par neeli भोला ki aatma akeli khadi, thaki hui, door se mitti ke bartan ko dekh rahi hai. Bhavuk.",
+  "S20_MILK": "Close shot: do haath teen lakdiyon par tike mitti ke bartan mein safed doodh daal rahe hain, paas mein paani ka lota, naarangi shaam.",
+  "S21_SAY": "Jawaan beta (safed kurta) chauraahe par ghutno par baitha, haath jode, aankhen band, kuch dheere bol raha hai, saamne mitti ka bartan, naarangi shaam. Close medium shot.",
+  "S22_FIRE": "Neeli भोला ki aatma, uske kapdon ke kinaron par halke naarangi angaare jaise chamakte kan aur dhuan, thaka hua udaas chehra, peeche andhera. Aag nahi, sirf halki chamak. Medium shot.",
+  "S23_HERE": "Chauraahe par mitti ke bartan se doodh aur paani ki do chamakti dhaarein uth kar neeli भोला ki aatma ki taraf ja rahi hain, uska chehra hairaan aur khush. Jaadui.",
+  "S24_DRINK": "Neeli भोला ki aatma chamakte paani ki naram boochhaar ke neeche aankhen band kiye nahaa rahi hai, chehre par gehra sukoon aur muskaan, angaare bujh gaye, taare. Bahut sundar, bhavuk.",
+  "S25_NEXT": "Ghar ke kone mein khuli lakdi ki almari, usmein tah kiya hua safed kurta aur laal gamchha, neeche rakhi purani chappal aur chhaata, diye ki garam roshni. Koi insaan nahi. Oopari aadha hissa saada andhera."
+ }
+}
