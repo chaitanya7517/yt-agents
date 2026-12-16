@@ -73,7 +73,10 @@ def _captions(lines, times, total):
     return ev
 
 
-def _ass(d, times, total, mark=None):
+def _ass(d, times, total, mark=None, look=None):
+    """look: profile.yaml "short": hook_size, cap_size, hook_instant (full hook on frame 1). Empty = the Narak look."""
+    look = look or {}
+    hook_size, cap_size = int(look.get("hook_size", 104)), int(look.get("cap_size", 104))
     hdr = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -82,9 +85,9 @@ WrapStyle: 2
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,{FONT},104,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,7,3,2,60,60,560,1
+Style: Cap,{FONT},{cap_size},&H00FFFFFF,&H000000FF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,7,3,2,60,60,560,1
 Style: Badge,{FONT},80,&H00FFFFFF,&H000000FF,&H001A2BD8,&H001A2BD8,1,0,0,0,100,100,0,0,3,16,0,8,60,60,120,1
-Style: Hook,{FONT},104,&H0000E5FF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,8,4,8,60,60,330,1
+Style: Hook,{FONT},{hook_size},&H0000E5FF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,8,4,8,60,60,330,1
 Style: End,{FONT},96,&H0000E5FF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,8,4,8,60,60,260,1
 Style: Mark,{FONT},46,&H6EFFFFFF,&H000000FF,&H8C000000,&HFF000000,1,0,0,0,100,100,0,0,1,3,0,2,60,60,470,1
 
@@ -95,8 +98,11 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     end_t = times[d.get("end_from_line", len(times) - 1)][0]
     out.append(f"Dialogue: 2,{_ts(0)},{_ts(end_t)},Badge,,0,0,0,,{d['badge']}\n")
     if d.get("hook_text"):
+        # hook_instant: the first frame is what people see while swiping, so no fade-in and no growing
+        anim = (r"{\q0\fad(0,200)}" if look.get("hook_instant") else
+                r"{\fad(150,200)\t(0,250,\fscx115\fscy115)\t(250,450,\fscx100\fscy100)}")
         out.append(f"Dialogue: 3,{_ts(d.get('hook_from', 0.2))},{_ts(times[d.get('hook_to_line', 1) - 1][1])},Hook,,0,0,0,,"
-                   r"{\fad(150,200)\t(0,250,\fscx115\fscy115)\t(250,450,\fscx100\fscy100)}" + d["hook_text"] + "\n")
+                   + anim + d["hook_text"] + "\n")
     end_text = d["end_text"]
     if mark and mark.lower() not in end_text.lower():
         end_text += r"\N{\fs66\c&HFFFFFF&}" + mark       # channel name on every end card
@@ -153,7 +159,7 @@ def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, deta
             print(f"  clip {i + 1}/{len(d['lines'])} {ln['img']} {frames / FPS:.1f}s")
         lst.append(f"file '{out.as_posix()}'")
     (e / "build" / "clips.txt").write_text("\n".join(lst), encoding="utf-8")
-    (e / "build" / "short.ass").write_text(_ass(d, times, total, prof.get("watermark")), encoding="utf-8")
+    (e / "build" / "short.ass").write_text(_ass(d, times, total, prof.get("watermark"), prof.get("short")), encoding="utf-8")
     d["times"] = times; d["duration"] = total
     (e / "short.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
     outdir = e / "output"; outdir.mkdir(exist_ok=True)

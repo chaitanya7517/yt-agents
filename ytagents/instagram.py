@@ -157,20 +157,23 @@ def stats(channel, limit=30):
     data = _req("GET", f"{api}/{uid}/media?fields={fields}&limit={limit}&access_token={q}").get("data", [])
     rows = []
     for m in data:
-        views = reach = ""
+        views = reach = watch = ""
+        reel = m.get("media_product_type") == "REELS"
         try:
-            ins = _req("GET", f"{api}/{m['id']}/insights?metric=views,reach,saved,shares&access_token={q}").get("data", [])
+            ins = _req("GET", f"{api}/{m['id']}/insights?metric=views,reach,saved,shares{',ig_reels_avg_watch_time' if reel else ''}&access_token={q}").get("data", [])
             d = {x["name"]: (x.get("values") or [{}])[0].get("value", x.get("total_value", {}).get("value")) for x in ins}
             views, reach = d.get("views", ""), d.get("reach", "")
+            if d.get("ig_reels_avg_watch_time"):
+                watch = m["avg_watch_s"] = round(d["ig_reels_avg_watch_time"] / 1000, 1)
             m["saved"], m["shares"] = d.get("saved", ""), d.get("shares", "")
         except SystemExit:
             pass
         cap = (m.get("caption") or "").replace("\n", " ")[:60]
         rows.append((m["timestamp"][:10], m.get("media_product_type") or m.get("media_type"), views, reach,
-                     m.get("like_count", ""), m.get("comments_count", ""), m.get("saved", ""), m.get("shares", ""), cap))
-    print(f"{'date':10} {'type':8} {'views':>6} {'reach':>6} {'likes':>5} {'cmts':>4} {'saves':>5} {'shares':>6}  caption")
+                     m.get("like_count", ""), m.get("comments_count", ""), m.get("saved", ""), m.get("shares", ""), watch, cap))
+    print(f"{'date':10} {'type':8} {'views':>6} {'reach':>6} {'likes':>5} {'cmts':>4} {'saves':>5} {'shares':>6} {'watch s':>7}  caption")
     for r in rows:
-        print(f"{r[0]:10} {str(r[1])[:8]:8} {str(r[2]):>6} {str(r[3]):>6} {str(r[4]):>5} {str(r[5]):>4} {str(r[6]):>5} {str(r[7]):>6}  {r[8]}")
+        print(f"{r[0]:10} {str(r[1])[:8]:8} {str(r[2]):>6} {str(r[3]):>6} {str(r[4]):>5} {str(r[5]):>4} {str(r[6]):>5} {str(r[7]):>6} {str(r[8]):>7}  {r[9]}")
     from .config import ROOT
     out = ROOT / "channels" / channel / "analytics" / "insta_media.json"
     out.parent.mkdir(parents=True, exist_ok=True)

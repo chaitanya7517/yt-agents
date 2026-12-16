@@ -1,2 +1,22 @@
 # Learnings
 The Analytics agent adds a dated section here after each review.
+
+## First check - 16 Dec 2026, 09:15 IST (owner: "no views, no follows, where are we wrong?")
+| Short | posted IST | length | YouTube views / likes | Instagram views / avg watch |
+|---|---|---|---|---|
+| p01 राहु-केतु | 15 Dec 18:40 | 57 s | 164 / 7 | 179 / 16.0 s (28%) |
+| q01 पुनर्जन्म | 15 Dec 21:36 | 55 s | 225 / 8 | 16 / 18.4 s (34%, only 14 people) |
+| q02 नज़र 1 | 15 Dec 22:30 | 51 s | 44 / 3 | 45 / 9.0 s (18%) |
+- Channel: about 1.5 days old, 5 subscribers, 1 Instagram follower. 11-15 h per video: TOO EARLY to call a topic dead. YouTube retention is
+  not in the API yet (lags 1-2 days). For scale: most of Narak's first Shorts got 2-130 views, a few ~1,100; its first big Reel (73k) came a month in.
+- Seen in our own data (strong): people leave after 9-18 s of a 51-57 s video. Narak S012 (33 s) holds 18.3 s = 55% and got 40k views, 717 shares.
+- Our mistake (likely): 3 posts in 4 hours, two of them late at night; on Instagram the 2nd and 3rd got 16 and 45 views. Same effect as Narak 10 and 12 Dec.
+- Seen in the frames: hook text small and still fading in on frame 1; p01 and q01 have a black empty bottom quarter; p01 opens on people sitting still.
+- Seen in the scripts: last 8 s = list of books + follow request (nobody is told a story there); no reason to send it to somebody; q02 opens the answer with
+  "where is it written" instead of the answer.
+- Market (YouTube search, Hindi, since Aug, top by views, so winners only - no proof of cause): the big ones are "क्यों" questions about a NAMED, famous god
+  or a home habit: रावण ने शनिदेव को क्यों क़ैद किया (14M, 9M), शिवलिंग पर दूध क्यों (6.5M), एकादशी पर चावल क्यों नहीं (1.3M), शनि ने पिता पर दृष्टि क्यों डाली (0.9M).
+  Unknown names (स्वर्भानु, माया, त्रिजटा, प्लूटार्क) are not in titles. Those channels run ~2 min, but they have an audience; ours stays short until people stay.
+- Changed from 17 Dec: style.md "Rules from 17 Dec", calendar order, text size in profile.yaml `short:`.
+- Judge after 7 Shorts with the new rules (24 Dec), not before: Instagram avg watch >= 50% of the length, shares >= 1% of views, YouTube viewed >= 70%.
+  Under that -> change hook and topic type first, not the voice or the art.

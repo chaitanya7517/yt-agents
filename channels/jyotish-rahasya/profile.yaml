@@ -44,3 +44,9 @@ instagram:
   token_secret: "IG_TOKEN_JYOTISH_RAHASYA"
   user_id: "17841451469836270"
   username: "jyotish__rahasya"
+
+# bigger text than Narak (16 Dec 2026: on a phone the hook and captions were small; hook must be readable on frame 1)
+short:
+  hook_size: 190
+  cap_size: 160
+  hook_instant: true

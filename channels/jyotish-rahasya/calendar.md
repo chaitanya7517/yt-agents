@@ -9,16 +9,19 @@ The daily run takes the first open row and ticks it. The end card of each Short 
 - [x] q02 क्या सच में नज़र लगती है? (भाग 1, posted 15 Dec 22:30 on the owner's word) - Atharvaveda 4.9.6, Bhagavata 10.6.19, Plutarch; episode q02-nazar
 - [ ] q03 नज़र कैसे उतारते हैं? (भाग 2; owner said YES, SCHEDULED 16 Dec 13:00: YouTube by publish_at, Reel by task jyotish-q03-insta-1pm; the 16 Dec slot is TAKEN) - Bhagavata 10.6.19-21, home custom; episode q03-nazar-utarna
 
-## Series "सपनों का राज़" (owner, 15 Dec 2026: 2-3 dream videos first, attractive and never scary; look in style.md)
-- [ ] s01 रानी माया का सफ़ेद हाथी (v1 video exists, but the owner found it hard to follow on 15 Dec evening: v2 script is written, new soft voice + render still to do) - Nidanakatha; made 15 Dec
-- [ ] s02 त्रिजटा का सपना: लंका में एक रात (video READY 16 Dec, offered for 17 Dec 13:00, waits for the owner's yes) - Valmiki Ramayana, Sundara Kanda 27 (gentle version, no scary pictures)
-- [ ] s03 सुबह का सपना सच होता है? रात के चार पहर - Agni Purana 229/228 (check the third watch and dawn first)
-
-## Graha stories (after the dreams)
-- [ ] p02 शनि: एक नज़र और गणेश का सिर (promised at the end of p01) - Brahma Vaivarta Purana, Ganapati Khanda
-- [ ] p03 चंद्र: दक्ष का श्राप, चाँद घटता-बढ़ता क्यों है - Mahabharata, Shalya Parva
+## NEXT - new order from 17 Dec 2026 (owner: "fix what is wrong, from tomorrow"; rules: style.md "Rules from 17 Dec")
+- [ ] p02 शनि की एक नज़र… और गणेश जी का सिर कट गया (17 Dec 13:00 slot) - Brahma Vaivarta Purana, Ganapati Khanda (check chapter). Hook: "शनि ने एक बार देखा… और गणेश जी का सिर कट गया।"
+- [ ] p09 गणेश चतुर्थी पर चाँद क्यों नहीं देखते? - Bhagavata Purana 10.56-57 (Syamantaka) + the curse story (find the text first)
+- [ ] p05 शुक्राचार्य ने अपनी आँख क्यों खोई? (वामन और राजा बलि) - check which text has the eye episode
+- [ ] p10 शनिवार को शनि देव पर तेल क्यों चढ़ाते हैं? (हनुमान जी) - probably लोककथा: say so if no Purana has it
+- [ ] p03 चाँद घटता-बढ़ता क्यों है? दक्ष का श्राप - Mahabharata, Shalya Parva
+- [ ] p11 रावण ने शनि देव को क़ैद क्यों किया? - probably लोककथा: say so if not in Valmiki
+- [ ] p06 सूर्य की पत्नी उन्हें छोड़कर क्यों चली गई? (संज्ञा-छाया) - Markandeya Purana, Vishnu Purana 3.2
+- [ ] s03 सुबह का सपना सच होता है? - Agni Purana 229 (check the third watch and dawn first; say it is the old book's belief)
 - [ ] p04 बुध: चंद्र, तारा और वो बच्चा जिसके पिता पर युद्ध हुआ - Vishnu Purana 4.6, Bhagavata Purana 9.14
-- [ ] p05 शुक्र: गुरु शुक्राचार्य ने आँख क्यों खोई (वामन-बलि) - check which text has the eye episode
-- [ ] p06 सूर्य: पत्नी जो अपनी छाया छोड़कर भाग गई (संज्ञा-छाया) - Markandeya Purana, Vishnu Purana 3.2
-- [ ] p07 मंगल: धरती का बेटा - check the Purana version of his birth
 - [ ] p08 बृहस्पति: कच और मृत-संजीवनी की चोरी - Mahabharata, Adi Parva
+- [ ] p07 मंगल: धरती का बेटा - check the Purana version of his birth
+
+## PARKED (not "waiting for approval": they do not block new videos; owner can still ask for them)
+- s01 रानी माया का सफ़ेद हाथी (v1 exists, owner found it hard to follow; v2 script written, voice + render open) - Nidanakatha
+- s02 त्रिजटा का सपना (video ready 16 Dec, 56 s; too long and no known name in the hook) - re-cut idea: 32 s, hook "रावण की लंका डूबेगी… ये सपने में दिखा था" - Sundara Kanda 27

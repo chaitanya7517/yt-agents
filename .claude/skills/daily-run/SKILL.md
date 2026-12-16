@@ -81,12 +81,15 @@ Token/login error -> report it and stop; never enter a password.
 
 ## Jyotish Rahasya (owner, 15 Dec 2026: "make the video every morning, like Narak")
 Steps 1-3 above apply, with these changes. Posting still needs the owner's yes for each video (CLAUDE.md), so no approve/publish in the run.
-- Not before 16 Dec 2026. Two finished videos waiting for approval -> make no more, remind the owner.
-- Topic = first open row of `channels/jyotish-rahasya/calendar.md`. Read style.md, voice.yaml, learnings.md, and use
+- FIRST: `insta-stats jyotish-rahasya` + `stats jyotish-rahasya`; add one line per Short older than 24 h to the channel's learnings.md
+  (views, avg watch % of its length, shares) and use it. On 24 Dec 2026 judge the new rules (targets are in learnings.md) and tell the owner.
+- style.md "Rules from 17 Dec 2026" win over everything below (length 30-35 s, known name + क्यों, short ending, one post a day).
+- PARKED calendar rows do not count as waiting. Two finished videos waiting for approval -> make no more, remind the owner.
+- Topic = first open row under NEXT in `channels/jyotish-rahasya/calendar.md`. Read style.md, voice.yaml, learnings.md, and use
   p01-rahu-ketu (short.json, prompts.json, release/meta.json) as the model.
-- Thriller with the graha as a CHARACTER, hook in second 1, twist near the end, facts only from research.md. Ending max ~4 s:
-  "ऐसी ही अनसुनी कहानियों के लिए… फ़ॉलो… लाइक"; next calendar row only on the end card. 35-45 s. Follow style.md "Pace and punch".
-- short.json keeps `"music": "none"`, `"xfade": 0.45` with per-line transitions (style.md "Transitions"), the p01 `voice_fx`, and `whoosh` on key cuts. Never add background music.
+- Thriller with the graha as a CHARACTER, hook in second 1, twist near the end, facts only from research.md. Ending max 2.5 s:
+  "ऐसी और कहानियों के लिए… लाइक और फ़ॉलो कीजिए"; next calendar row only on the end card. 30-35 s. Follow style.md "Pace and punch".
+- short.json keeps `"music": "none"`, `"xfade": 0.45` with per-line transitions (style.md "Transitions"), the s02 `voice_fx` (no echo), and `whoosh` on key cuts. Never add background music.
 - Gemini is the 55 account (/u/0/): image chat and voice chat links are in style.md and voice.yaml. New character -> character sheet first.
   Voice needs Task mode. Pictures + voice in ONE zip through Claude in
   Chrome and a fresh tab (`gemini-web` -> "Saving files with nobody at the laptop"). Never ask the owner to click Save.
