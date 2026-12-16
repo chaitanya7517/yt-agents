@@ -174,3 +174,6 @@
   facts (shoulder = debt, half-way halt) but takes ONE visible custom and answers "why" slowly.
 - Rules: one custom per Short; frame 1 = that custom + a "क्यों?" title; the reason, then one thing nobody told you; keep the father/son emotion.
   Do not copy their script, pictures or lines. They say "मान्यता है" for things not in the text (4 shoulders): we do the same or skip it.
+- TEST S015 (16 Dec 20:39 IST, Instagram only): 54 s, one custom (lamp for 12 days), title on frame 1, reason = lamp to day 12 / soul leaves day 13.
+  Compare after 24 h and 72 h with S012/S013/S014: views, shares per view, average watch seconds. Decide the length of later Reels from this.
+- Owner, 16 Dec: no topics that judge or play with people's crying ("रोना सही या ग़लत" skipped).
