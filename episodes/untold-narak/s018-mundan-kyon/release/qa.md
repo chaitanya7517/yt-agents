@@ -4,4 +4,4 @@
 - 24 pictures checked: wide shots, no text, no body shown; son's hair right in each scene (S01, S02, S18 redone).
 - Facts match research.md: GP X.4-13, XI.38, I.50-54. "Aakhri samman" and "nayi shuruaat" are our own lines, said in the caption.
 - Tests in this Reel: wide pictures, less camera zoom, big title on frame 1, "skip mat kijiye" at 3.5 s.
-- Not posted yet: waits for the owner's OK.
+- Owner OK 17 Dec 22:20 IST; posted on Instagram 22:26 IST: https://www.instagram.com/reel/DhDqArkynU2/
