@@ -132,6 +132,8 @@ def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, deta
     e = ROOT / "episodes" / channel / ep
     d = json.loads((e / "short.json").read_text(encoding="utf-8"))
     prof = profile(channel)
+    # wide pictures: "detail_zoom" / "push" in short.json lower the camera zoom for the whole Short
+    detail_zoom, push = float(d.get("detail_zoom", detail_zoom)), float(d.get("push", push))
     for m in missing_asks(d):
         print(f"  WARNING {m} (see style.md, ending)")
     voice = e / "audio" / "voice.wav"
