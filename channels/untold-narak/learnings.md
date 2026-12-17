@@ -177,3 +177,13 @@
 - TEST S015 (16 Dec 20:39 IST, Instagram only): 54 s, one custom (lamp for 12 days), title on frame 1, reason = lamp to day 12 / soul leaves day 13.
   Compare after 24 h and 72 h with S012/S013/S014: views, shares per view, average watch seconds. Decide the length of later Reels from this.
 - Owner, 16 Dec: no topics that judge or play with people's crying ("रोना सही या ग़लत" skipped).
+
+## Where viewers leave (17 Dec 2026, YouTube retention curves of 7 Shorts + Instagram skip rate)
+- YouTube: almost nobody leaves in seconds 0-3. The biggest fall is seconds 4-10 (ratio about 1.0 -> 0.65-0.75), when
+  "गरुड़ पुराण कहता है…" or Bhola's set-up starts. After second 15 the curve is nearly flat until the ending, where like/follow begins.
+  Small sample: 187-1,313 views per Short.
+- Best curve: S012 (one new picture per 1-2 s, short lines): 0.88 at 10 s. S001/S002/S004/S006: 0.65-0.74.
+- Instagram skip rate (left before 3 s): old text posts 52-63%, Bhola Reels 33-43%. Last three long Reels 34-38%.
+- Longer one-custom Reels keep people longer: S015/S016/S017 average 20.9 / 22.8 / 25.4 s, S012-S014 14.7-18.4 s.
+- Owner asked for "रुको, skip मत करो, end तक देखना". Test it at about 3-5 s WITH a reason, never before the hook question.
+- Owner (17 Dec) heard three female voices and refused: the Puck voice stays.
