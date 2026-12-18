@@ -11,7 +11,7 @@ The daily run takes the first open row and ticks it. The end card of each Short 
 
 ## NEXT - new order from 17 Dec 2026 (owner: "fix what is wrong, from tomorrow"; rules: style.md "Rules from 17 Dec")
 (Order changed 16 Dec 21:00 after the viral research: research-2026-12-16-viral.md)
-- [ ] q04 क्या अकाल मृत्यु सच में होती है? (owner's own question, 17 Dec 13:00 slot, 50-60 s) - Garuda Purana Preta Kalpa 24.1-2, Charaka Vimana 3.38 + 3.24, Manusmriti 1.83 (sources and
+- [x] q04 क्या अकाल मृत्यु सच में होती है? (owner's own question, 17 Dec 13:00 slot, 50-60 s) - Garuda Purana Preta Kalpa 24.1-2, Charaka Vimana 3.38 + 3.24, Manusmriti 1.83 (sources and - POSTED 18 Dec 13:00 (YT UROSMKZ9Mhw; IG reel DhFSbefQ8VI, 13:40)
   texts in research-2026-12-16-viral.md). Hook: "गरुड़ ने विष्णु से पूछा… वेद कहते हैं, समय से पहले कोई नहीं मरता। फिर लोग जल्दी क्यों चले जाते हैं?" Then the cart axle (full time / breaks early),
   then 400-300-200-100 years, twist: it began with people eating too much. Gentle, no fear, no remedy, no suicide.
 - [ ] p02 शनि की एक नज़र… और गणेश जी का सिर कट गया (18 Dec, 30-35 s) - Brahma Vaivarta Purana, Ganapati Khanda (check chapter). Hook: "शनि ने एक बार देखा… और गणेश जी का सिर कट गया।"
