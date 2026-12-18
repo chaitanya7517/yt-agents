@@ -24,3 +24,8 @@ The Analytics agent adds a dated section here after each review.
 ## Viral research - 16 Dec 2026, 21:00 IST
 Full numbers: research-2026-12-16-viral.md. Short: 22-231 views is the usual start for channels under 1,000 subs; hits come from things people see at home + the story behind it;
 our people leave at 12-16 s whatever the length, so fix the opening first. The fixed 30-35 s rule is dropped for a length test.
+
+## Daily check - 18 Dec 2026, 08:10 IST (no new post since 16 Dec: q04 was not finished on 17 Dec)
+- q03 नज़र उतारना (16 Dec 13:00, 57 s): YouTube 23 views; Instagram 127 views, avg watch 12.4 s (22%), 0 shares. 13:00 slot gave Instagram 127 vs 16-45 for the late-night posts.
+- Totals now: p01 178 YT / 189 IG (15.7 s, 1 share), q01 238 / 23, q02 54 / 116 (13.3 s). Every Short still loses people at 12-16 s; no Short has 2 shares yet.
+- A missed day (17 Dec) = no post at all: the run must finish or leave a ready video in the queue.

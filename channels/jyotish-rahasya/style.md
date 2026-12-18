@@ -90,3 +90,5 @@ short.json: `"xfade": 0.45`, then per line `"trans"` + `"xf"` (how the picture o
 - Red chilli powder on a hand looks like blood: ask for whole dried chillies.
 - Image chat q02/q03 (Meera, baby, Dadi, rishi, Yashoda, baby Krishna, Plutarch): https://gemini.google.com/u/1/app/c92f3d630e6aa21b
   Gemini gave "I encountered an error" again and again in the first chat after ~10 pictures: new chat + upload the sheet, then it works.
+- Image chat q04 (Garuda, Vishnu, Charaka, kisaan, Dadi, seth): https://gemini.google.com/u/1/app/d56d2abb73c05f94 (55 account in Claude in Chrome).
+  18 Dec: after 7 pictures it said "Is turn mein image generation tool ki limit poori ho gayi"; a resend a few minutes later worked for all the rest.
