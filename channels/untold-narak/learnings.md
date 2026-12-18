@@ -195,3 +195,10 @@
 - S018 (wide pictures, big title, "skip mat kijiye" at 3.5 s) after 21 h: 2,072 views, skip 37.9%, avg 18.6 s, 5 shares.
   Not better than S016/S017 so far; one video is not enough to judge the zoom-out. The topic matters more than the picture size.
 - Share rate is the best sign of a winner: S012 1.9%, S017 1.8%, S016 0.6%, S018 0.2%.
+
+## Viral topics check (18 Dec 2026, YouTube outliers)
+- Same niche, huge hits: "मृत्यु के 24 घंटे बाद आत्मा फिरसे वापस क्यों आती है?" 49M (Kahani Box, normal 39K);
+  "मृत्यु के बाद 13 दिनों तक कहाँ रहती है आत्मा?" 18.4M (DK Mythos, normal 40K); "अर्थी को कंधा देने से पहले ये जरूर जानिए" 843K.
+- Nearby daily-life hits: "Which direction to eat?" 989K, "Jal Deepam - do this every Friday" 822K, "5 शुभ सपने" 94K (57x).
+- Lesson: our topics are right (our S013 had the 18M topic, got 17K). Winners ask about the SOUL ("आत्मा कहाँ/क्यों") or give
+  a do/don't for the viewer's own home today. Ours explain a funeral ritual, which only matters to people in mourning.
