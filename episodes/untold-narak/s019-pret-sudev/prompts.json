@@ -1,0 +1,113 @@
+{
+ "suffix": "STYLE: pehli reference image (character sheet) jaisa hi soft 3D painterly cartoon, gol-matol simple chehre, realistic chehre NAHI. KIRDAR (har image mein bilkul ek jaise, is chat ki KIRDAR SHEET jaise): राजा BABHRUVAHAN = 40 saal, lamba mazboot, gehua rang, kaali saaf daadhi-moochh, sunehra mukut, laal-sunehra angrakha, safed dhoti, peeth par dhanush aur tarkash, dayalu chehra; safed ghoda. प्रेत SUDEV = bahut dubla haddiyon ka dhaancha, raakh jaisi bhoori-sleti twacha, jhuki kubdi kamar, upar khade bikhre baal, badi udaas khokhli aankhein, phati bhoori dhoti, aas paas halka sleti dhuan; darawna par dukhi, khoon/ghav NAHI, bachchon ke cartoon jaisa saaf. Vyapari SUDEV (zinda) = 50 saal, gol-matol, peeli pagdi, safed kurta, maathe par tilak, dayalu muskaan, wahi chehra jo pret ka hai bas swasth. WIDE SHOT: camera door, poora scene dikhe; kirdar sir se pair tak poore, frame ki oonchai ka 35-50 pratishat; aage, beech aur peeche asli cheezein, par saaf aur bina bheed. Chehre frame ki oonchai ke 25-55 pratishat ke beech. Image ka oopari 12 pratishat hissa saada. Portrait 9:16 vertical. Roshni scene ke hisaab se, kahani jaisa thoda rahasyamay mood. Koi likhawat/text nahi.",
+ "prompts": [
+  [
+   "S01_PRET",
+   "Shaam ka dhundhla jungle; ek VISHAAL ghane ped ke neeche akela pret SUDEV baitha hai, upar latke meethe phalon ki taraf haath badhaye, udaas; paas mein kamal waali jheel, ped ki jadein, peeche gehra jungle."
+  ],
+  [
+   "S02_GOOD",
+   "Dhoop bhara purana shahar ka bazaar; ameer vyapari SUDEV (zinda) apni haveli ke darwaze par khade hokar gareebon, ek andhe budhe aur bachchon ko khana baant raha hai, peeche sundar haveli, bazaar, log."
+  ],
+  [
+   "S03_WHY",
+   "Andheri raat; ek patthar ki chowki par khula purana granth jisme se sunehri roshni nikal rahi hai, uske upar dhuen jaisi roshni mein ek vishaal ped aur chhota sa pret ki parchhai dikh rahi hai, aas paas diye."
+  ],
+  [
+   "S04_WAIT",
+   "Raat ka gaon oopar se door se: mitti ke ghar, har ghar ke aangan mein diya jal raha hai, ek ghar ke aangan mein parivaar baitha hai, aasmaan mein taare."
+  ],
+  [
+   "S05_KING",
+   "Subah; sundar purane mahal-shahar ke bade darwaze se raja BABHRUVAHAN safed ghode par, peeche sainik, haathi aur jhande, saamne door hara jungle."
+  ],
+  [
+   "S06_DEER",
+   "Ghana hara jungle; raja BABHRUVAHAN ghode par dhanush taane; door ek hiran jungle ke andar bhaag raha hai, uski peeth mein ek teer (khoon nahi dikhana), chidiyan udti hui."
+  ],
+  [
+   "S07_ALONE",
+   "Doosra anjaana jungle, lambe ped, dhundh; raja BABHRUVAHAN akela ghode ke saath paidal, zameen par ghaas mein halke nishan dekhta hua aage badh raha hai, sainik koi nahi."
+  ],
+  [
+   "S08_LAKE",
+   "Dopahar ki tez dhoop; kamal ke phoolon se bhari saaf jheel; raja BABHRUVAHAN ghutne par baithkar haathon se paani pee raha hai, safed ghoda bhi paani pee raha hai, kinare ped."
+  ],
+  [
+   "S09_TREE",
+   "Jheel ke paas ek bahut VISHAAL failaav waala ped, chidiyan; raja BABHRUVAHAN uski jad ke paas aaraam se baitha hai, ghoda paas mein bandha, thandi chhaon."
+  ],
+  [
+   "S10_SHADOW",
+   "Wahi vishaal ped, roshni achanak dhundhli aur thandi; raja BABHRUVAHAN chaunk kar mud raha hai; ped ke mote tane ke peeche se ek patla jhuka hua kirdar jhaank raha hai, sirf aadha dikhe, dhuen ki lakeerein."
+  ],
+  [
+   "S11_PRET",
+   "Vishaal ped ke neeche pret SUDEV poora saamne khada: pura sharir dikhe; door raja BABHRUVAHAN haath dhanush par rakhe hairaan; dhundh, sookhe patte."
+  ],
+  [
+   "S12_BOW",
+   "Ped ke neeche pret SUDEV raja BABHRUVAHAN ke saamne jhuk kar haath jode khada, aankhon mein umeed; raja ka haath dhanush se hat gaya, chehre par daya."
+  ],
+  [
+   "S13_FREE",
+   "Pret SUDEV upar aasmaan ki taraf dekh raha hai, ped ki shaakhon ke beech se sunehri roshni ki ek patli kiran uske upar gir rahi hai; raja BABHRUVAHAN paas khada dekh raha hai."
+  ],
+  [
+   "S14_ASK",
+   "Ped ke neeche raja BABHRUVAHAN ek patthar par baitha, pret SUDEV saamne zameen par baitha; raja sawaal poochte hue haath aage kiye; jheel peeche chamak rahi hai."
+  ],
+  [
+   "S15_SUDEV",
+   "Purani yaad (halki sunehri roshni): ameer shahar, mahal aur mandir; vyapari SUDEV (zinda) apni sundar haveli ke aangan mein khada, peeche naukar aur saaman ki bori."
+  ],
+  [
+   "S16_PUJA",
+   "Purani yaad: vyapari SUDEV (zinda) mandir ke aangan mein hawan kund ke saamne baithkar aahuti de raha hai, aas paas pandit, diye, ghanta, dhuan."
+  ],
+  [
+   "S17_FEED",
+   "Purani yaad: vyapari SUDEV (zinda) lambi pangat mein patton par gareebon, ek andhe aadmi aur bachchon ko khud khana parosh raha hai, sab khush."
+  ],
+  [
+   "S18_ALONE",
+   "Raat, bada khaali haveli ka aangan; budha vyapari SUDEV (zinda, ab budha, safed baal) akela jhoole par baitha, ek diya, chaaron taraf khaali kamre, koi nahi."
+  ],
+  [
+   "S19_NOONE",
+   "Wahi khaali haveli ka aangan din mein, dhool aur sookhe patte, ek bujha hua diya aur khaali thaali zameen par, darwaza adhkhula, koi insaan nahi; kone mein dhundhla pret SUDEV akela khada."
+  ],
+  [
+   "S20_FRUIT",
+   "Jungle ka sundar hissa: saaf behti dhaara, pede par laal-peele meethe phal latke; pret SUDEV door se unhe bhookhi nazron se dekh raha hai."
+  ],
+  [
+   "S21_TOUCH",
+   "Pret SUDEV ek latke aam ko pakadne ki koshish kar raha hai par uska haath phal ke aar-paar dhuen ki tarah nikal raha hai; neeche dhaara ka paani uski hatheli se bhi nikal ja raha hai; raja BABHRUVAHAN peeche dukhi hokar dekh raha hai."
+  ],
+  [
+   "S22_RITES",
+   "Mahal ka bada aangan; raja BABHRUVAHAN safed vastra mein pandit ke saath baithkar shraddh kar raha hai: pind, til, kush, jal ka kalash, diye; aas paas darbaari."
+  ],
+  [
+   "S23_HEAVEN",
+   "Raat ka aasmaan; vishaal ped ke upar se pret SUDEV ab chamakdaar sunehra aur swasth (dubla nahi, muskaata) roshni ke raste par upar aasmaan mein ja raha hai, neeche jungle aur jheel chhote dikhte hain."
+  ],
+  [
+   "S24_TRUTH",
+   "Mahal ki chhat par raja BABHRUVAHAN raat ke aasmaan mein ek naye chamakte taare ki taraf haath jodkar dekh raha hai, neeche shahar ke diye."
+  ],
+  [
+   "S25_SON",
+   "Subah, nadi ka ghaat; ek jawaan beta safed dhoti mein patte par pind rakhkar jal chadha raha hai, peeche budhi maa haath jode, door mandir, seedhiyan, naav."
+  ],
+  [
+   "S26_HUNTER",
+   "Raat ka ghana jungle; ek shikari dhanush liye darr se peeche hat raha hai, saamne chattaan par ek sher; khoon ya chot nahi dikhana; neeli chandni."
+  ],
+  [
+   "S27_CROW",
+   "Subah ki sunehri roshni; chaudi pavitra Ganga nadi, ghaat aur mandir; ek kaala kauva chonch mein ek chhoti safed cheez liye nadi ke upar ud raha hai, aasmaan mein ek chamakta rath ki halki jhalak. Image ka oopari 35 pratishat hissa saada aasmaan."
+  ]
+ ]
+}
