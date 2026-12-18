@@ -187,3 +187,11 @@
 - Longer one-custom Reels keep people longer: S015/S016/S017 average 20.9 / 22.8 / 25.4 s, S012-S014 14.7-18.4 s.
 - Owner asked for "रुको, skip मत करो, end तक देखना". Test it at about 3-5 s WITH a reason, never before the hook question.
 - Owner (17 Dec) heard three female voices and refused: the Puck voice stays.
+
+## 5-day check (18 Dec 2026, 19:40 IST, Instagram)
+- Followers 702 (676 on 17 Dec evening). Last 5 days: 261 follows, 7 unfollows, reach 82K accounts, 134.6K views, 573 profile visits.
+- New followers per day: 70 (13 Dec), 132 (14 Dec), 59 (15 Dec); 16-17 Dec not filled in by Instagram yet.
+- Big Reels bring the followers: S012 dhoop 43.7K, S016 snan 23.3K, S013 17.4K. S014/S015/S018 stayed under 2.1K.
+- S018 (wide pictures, big title, "skip mat kijiye" at 3.5 s) after 21 h: 2,072 views, skip 37.9%, avg 18.6 s, 5 shares.
+  Not better than S016/S017 so far; one video is not enough to judge the zoom-out. The topic matters more than the picture size.
+- Share rate is the best sign of a winner: S012 1.9%, S017 1.8%, S016 0.6%, S018 0.2%.
