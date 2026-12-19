@@ -29,3 +29,8 @@ our people leave at 12-16 s whatever the length, so fix the opening first. The f
 - q03 नज़र उतारना (16 Dec 13:00, 57 s): YouTube 23 views; Instagram 127 views, avg watch 12.4 s (22%), 0 shares. 13:00 slot gave Instagram 127 vs 16-45 for the late-night posts.
 - Totals now: p01 178 YT / 189 IG (15.7 s, 1 share), q01 238 / 23, q02 54 / 116 (13.3 s). Every Short still loses people at 12-16 s; no Short has 2 shares yet.
 - A missed day (17 Dec) = no post at all: the run must finish or leave a ready video in the queue.
+
+## Daily check - 19 Dec 2026, 09:25 IST (run stopped: only 8.7 GB free on C:, rule is 10 GB; no p02 today)
+- q04 अकाल मृत्यु (18 Dec 13:00 YT / 13:40 IG, 55 s): Instagram 2,190 views, reach 1,813, avg watch 21.7 s (39%), 9 shares (0.4%), 14 saves, 68 likes.
+  First Reel past 200; people stay ~6 s longer than before (12-16 s). Still below the 24 Dec targets (50% watch, 1% shares). YouTube only 5 views after 20 h.
+- Own question + known name (गरुड़, विष्णु) + "क्यों" worked better than the nazar pair. Keep that hook type; p02 (30-35 s) is the length test against it.
