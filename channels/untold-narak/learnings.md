@@ -202,3 +202,8 @@
 - Nearby daily-life hits: "Which direction to eat?" 989K, "Jal Deepam - do this every Friday" 822K, "5 शुभ सपने" 94K (57x).
 - Lesson: our topics are right (our S013 had the 18M topic, got 17K). Winners ask about the SOUL ("आत्मा कहाँ/क्यों") or give
   a do/don't for the viewer's own home today. Ours explain a funeral ritual, which only matters to people in mourning.
+
+## Narak yatra AI video test (19 Dec 2026)
+- N01 "नरक की सैर 1: वैतरणी" made from one Gemini (Veo) portrait clip + Puck voice. Owner: "not looking realistic, I want pure image, great quality" - PAUSED, not posted.
+- Veo in the Gemini app: pick Portrait (9:16) in the bar under the prompt, or it comes 1280x720 landscape. Clip = 10 s, 720x1280, with its own sound.
+- Series "अगले जन्म में क्या बनोगे?" (GP ch. V, animal rebirths only; disability lines left out) is the focus: 1/4 posted 19 Dec ~11:40, 2-4 at 17:00 / 21:00 / next morning.
