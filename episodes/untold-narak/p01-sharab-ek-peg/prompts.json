@@ -1,0 +1,53 @@
+{
+ "suffix": "STYLE: ultra-detailed glossy premium 3D CGI render, jaise high-end Pixar/Unreal Engine product animation ka ek frame; saaf chikni surfaces, soft studio lighting, rim light, shallow depth of field, octane render quality. Insaan STYLIZED 3D cartoon (photoreal NAHI), bade expressive aankhen. DEEPAK = 35 saal ka aadmi, chhoti kaali daadhi, NEELI check shirt, kalai par chamakti ghadi. YAMDOOT = lamba patla 3D kirdar, bade mude seeng, baingani-neela rang, chamakti laal aankhen, bhoori dhoti, kandhe par rassi; darawna par cartoon. Portrait 9:16 vertical, vishay frame ke beech mein, upar 15 pratishat jagah saaf. Koi likhawat/text/logo nahi. Khoon ya chot nahi.",
+ "prompts": [
+  [
+   "S01_HOOK",
+   "Saaf gehra NEELA studio backdrop; ek crystal glass mein upar se sunehri sharaab dhaar ban kar gir rahi hai, barf ke tukde uchhal rahe hain, boondein hawa mein ruki hui (freeze motion), glass ke andar halki laal-naarangi aag ki chamak jaise andar koi doosri duniya ho."
+  ],
+  [
+   "S02_BOOK",
+   "Gehra neela studio backdrop; ek purana sunehre kinaron wala granth khula hua hawa mein tair raha hai, panne udte hue, panno se sunehri roshni aur chhote chamakte kan nikal rahe hain."
+  ],
+  [
+   "S03_WAIT",
+   "Gehra neela backdrop; ek khaali sharaab ka glass ulta rakha hai, uske andar se halka laal dhuan aur do chamakti laal aankhen jhaank rahi hain (yamdoot ka chhota sa saaya)."
+  ],
+  [
+   "S04_PEG",
+   "Raat ka cozy kamra (3D diorama jaisa, saaf), DEEPAK sofe par baith kar muskura kar glass utha raha hai, mez par sharaab ki botal, peeche TV ki neeli roshni."
+  ],
+  [
+   "S05_SOUL",
+   "X-RAY jaisa 3D shot: DEEPAK ka adha-paardarshi (transparent, neela glass jaisa) sharir bistar par leta hai, uske seene se angoothe jitni chhoti sunehri chamakti aatma upar nikal rahi hai, gehra neela backdrop."
+  ],
+  [
+   "S06_ROPE",
+   "Gehra laal-kaala studio backdrop; lamba YAMDOOT ek chamakti rassi se chhoti sunehri aatma (DEEPAK ke chehre jaisi, neeli check shirt) ko kheench kar le ja raha hai, aatma peeche mud kar dekh rahi hai."
+  ],
+  [
+   "S07_PATH",
+   "Ek gol plinth par MINIATURE 3D DIORAMA: daraaron wali taambe jaisi chamakti garam ret ka tedha-medha rasta, upar se chhote angaare baras rahe, dhuan, ek chhoti si aatma rasta chal rahi hai; diorama ke peeche gehra neela studio."
+  ],
+  [
+   "S08_RIVER",
+   "Plinth par MINIATURE 3D DIORAMA: ek gehri laal nadi jismein bulbule aur chhoti lapten, do magarmachh ki peeth, upar chhote gidh udte hue, kinaare par bhooree chattaanein; peeche gehra neela studio, nadi se halka bhaap."
+  ],
+  [
+   "S09_PORTAL",
+   "Gehra neela backdrop; ek ghoomta hua chamakta naarangi-baingani bhanwar (portal), uski taraf chhoti sunehri aatma kheenchi ja rahi hai, aas paas chamakte kan."
+  ],
+  [
+   "S10_ANIMALS",
+   "Gehra neela studio backdrop; teen glossy 3D jaanwar ek kataar mein: bhediya, desi kutta, aur siyaar, teeno ki kalai/pair par wahi chamakti ghadi aur gale mein neeli check kapde ka patta, hairaan bade aankhen (cartoon, pyaare)."
+  ],
+  [
+   "S11_SHARE",
+   "Gehra neela backdrop; ek tarazu (scale): ek palde mein chhota sa sharaab ka glass, doosre palde mein chhota sa yamlok ka darwaza aur lapten, aur glass wala palda bhaari ho kar neeche jhuk gaya hai."
+  ],
+  [
+   "S12_FOLLOW",
+   "Gehra neela backdrop; khula granth hawa mein, uske upar teen chhote chamakte 3D icon tair rahe hain: ek sikka, ek kooda-daan, ek jodi haath (pranaam); upar ka 35 pratishat hissa saada."
+  ]
+ ]
+}
