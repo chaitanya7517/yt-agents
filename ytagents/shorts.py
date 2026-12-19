@@ -76,7 +76,8 @@ def _captions(lines, times, total):
 def _ass(d, times, total, mark=None, look=None):
     """look: profile.yaml "short": hook_size, cap_size, hook_instant (full hook on frame 1). Empty = the Narak look."""
     look = look or {}
-    hook_size, cap_size = int(look.get("hook_size", 104)), int(look.get("cap_size", 104))
+    hook_size, cap_size = int(look.get("hook_size", 104)), int(d.get("cap_size", look.get("cap_size", 104)))
+    cap_mv = int(d.get("cap_margin", 560))       # short.json "cap_margin": captions lower (smaller) so faces stay free
     hdr = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -85,11 +86,12 @@ WrapStyle: 2
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,{FONT},{cap_size},&H00FFFFFF,&H000000FF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,7,3,2,60,60,560,1
+Style: Cap,{FONT},{cap_size},&H00FFFFFF,&H000000FF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,7,3,2,60,60,{cap_mv},1
 Style: Badge,{FONT},80,&H00FFFFFF,&H000000FF,&H001A2BD8,&H001A2BD8,1,0,0,0,100,100,0,0,3,16,0,8,60,60,120,1
 Style: Hook,{FONT},{hook_size},&H0000E5FF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,8,4,8,60,60,330,1
 Style: End,{FONT},96,&H0000E5FF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,8,4,8,60,60,260,1
-Style: Mark,{FONT},46,&H6EFFFFFF,&H000000FF,&H8C000000,&HFF000000,1,0,0,0,100,100,0,0,1,3,0,2,60,60,470,1
+Style: Mark,{FONT},46,&H6EFFFFFF,&H000000FF,&H8C000000,&HFF000000,1,0,0,0,100,100,0,0,1,3,0,2,60,60,{cap_mv - 90},1
+Style: Step,{FONT},80,&H0000E5FF,&H000000FF,&H00000000,&H8C000000,1,0,0,0,100,100,0,0,3,12,0,8,60,60,220,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -110,6 +112,11 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     if mark:
         # channel name for the whole video, right under the captions: cropping it off cuts the picture and the captions
         out.append(f"Dialogue: 0,{_ts(0)},{_ts(total + 0.6)},Mark,,0,0,0,,{mark}\n")
+    # optional per line "step" (e.g. "स्टेप 2/4"): small label under the badge while that line runs
+    for i, ln in enumerate(d["lines"]):
+        if ln.get("step"):
+            t1 = times[i + 1][0] if i + 1 < len(times) else total
+            out.append(f"Dialogue: 2,{_ts(times[i][0])},{_ts(t1)},Step,,0,0,0,,{{\\fad(120,0)}}{ln['step']}\n")
     for t0, t1, st, txt in _captions(d["lines"], times, total):
         out.append(f"Dialogue: 1,{_ts(t0)},{_ts(t1)},{st},,0,0,0,,{txt}\n")
     return "".join(out)
@@ -152,7 +159,20 @@ def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, deta
         img = e / "images" / f"{ln['img']}.png"
         out = clips / f"{i:02d}_{ln['img']}.mp4"
         frames = max(1, round((ends[i] - starts[i] + xf) * FPS))
-        if redo or not out.exists() or int(subprocess.run(
+        vid = e / "images" / f"{ln['img']}.mp4"   # optional animated clip (e.g. Veo) instead of the still picture
+        if vid.exists() and (redo or not out.exists() or out.stat().st_mtime < vid.stat().st_mtime or int(subprocess.run(
+                ["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v", "-show_entries",
+                 "stream=nb_read_packets", "-of", "csv=p=0", str(out)], capture_output=True, text=True).stdout or 0) != frames):
+            # fill the frame, optional "speed" (<1 = slower), hold the last frame if the clip is shorter than the line
+            sp = float(ln.get("speed", 1.0))
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(vid), "-an", "-vf",
+                            f"setpts=PTS/{sp},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
+                            f"tpad=stop_mode=clone:stop_duration=60,format=yuv420p", "-frames:v", str(frames),
+                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "15", str(out)], check=True)
+            print(f"  clip {i + 1}/{len(d['lines'])} {ln['img']} (video) {frames / FPS:.1f}s")
+        elif vid.exists():
+            pass
+        elif redo or not out.exists() or int(subprocess.run(
                 ["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v", "-show_entries",
                  "stream=nb_read_packets", "-of", "csv=p=0", str(out)], capture_output=True, text=True).stdout or 0) != frames:
             living.render(str(img), str(out), frames / FPS, seed=i + 1, size=(W, H), fps=FPS, frames=frames,
