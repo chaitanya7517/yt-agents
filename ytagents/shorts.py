@@ -97,6 +97,8 @@ Style: Step,{FONT},80,&H0000E5FF,&H000000FF,&H00000000,&H8C000000,1,0,0,0,100,10
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     out = [hdr]
+    if d.get("no_text"):
+        return hdr                               # owner test (19 Dec): plain pictures + voice, no badge/hook/captions/end card/mark
     end_t = times[d.get("end_from_line", len(times) - 1)][0]
     out.append(f"Dialogue: 2,{_ts(0)},{_ts(end_t)},Badge,,0,0,0,,{d['badge']}\n")
     if d.get("hook_text"):

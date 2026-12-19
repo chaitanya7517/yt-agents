@@ -119,7 +119,8 @@ def check(channel):
     return me
 
 
-def publish_reel(channel, video_url, caption, share_to_feed=True, cover_url=None):
+def publish_reel(channel, video_url, caption, share_to_feed=True, cover_url=None, trial=None):
+    """trial: None, "MANUAL" or "SS_PERFORMANCE" -> Trial Reel (shown to non-followers first; Meta API Dec 2025)."""
     tok = _token(channel)
     API = _api(tok)
     p = profile(channel).get("instagram", {})
@@ -128,6 +129,8 @@ def publish_reel(channel, video_url, caption, share_to_feed=True, cover_url=None
               "share_to_feed": "true" if share_to_feed else "false", "access_token": tok}
     if cover_url:
         params["cover_url"] = cover_url
+    if trial:
+        params["trial_params"] = json.dumps({"graduation_strategy": trial})
     c = _req("POST", f"{API}/{uid}/media", params)
     cid = c["id"]
     print(f"  container {cid} created, Instagram is processing the video...")
