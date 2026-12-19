@@ -1,0 +1,61 @@
+{
+ "suffix": "STYLE: ultra-detailed glossy premium 3D CGI render, Pixar/Unreal Engine animation frame, soft cinematic lighting, rim light, shallow depth of field, octane render. Insaan STYLIZED 3D cartoon (photoreal NAHI), bade expressive aankhen. KIRDAR (har tasveer mein bilkul same): RAJA VAIKHANAS = 30 saal ka yuva raja, patli kaali moonchh, sunehra mukut, maroon-sunehre shahi kapde, gale mein moti ki mala. PITA = boodha raja, lambi safed daadhi, purana dhundhla mukut, safed-sunehre kapde. PARVAT MUNI = boodhe rishi, lambi safed daadhi aur jata, bhagwa vastra, rudraksh mala, shaant chamakti aankhen. YAMDOOT = lamba patla kirdar, bade mude seeng, baingani-neela rang, chamakti laal aankhen, bhoori dhoti, kandhe par rassi. Portrait 9:16 vertical, vishay frame ke beech, upar 15 pratishat jagah saaf. Koi likhawat/text/logo nahi. Khoon ya chot nahi. Bhagwan ka chehra mat dikhao.",
+ "prompts": [
+  [
+   "S01_HOOK",
+   "Ek sunehra jalta diya (deepak) gehre neele-kaale backdrop mein, diye ki lau se upar sunehri roshni ki kirne aur chhote chamakte kan; diye ke dhuen mein dhundhli si ek boodhe aadmi (PITA) ki aakriti haath jode upar ki taraf dekh rahi hai."
+  ],
+  [
+   "S02_DREAM",
+   "Raat ka shahi shayan-kaksh, chaand ki neeli roshni; RAJA VAIKHANAS palang par sote hue bechain, maathe par paseena; uske sar ke upar ek gol sapne jaisa bubble jismein laal-naarangi narak ki lapton ke beech PITA dukhi khade hain."
+  ],
+  [
+   "S03_FATHER",
+   "Close-up: PITA laal-naarangi aag aur dhuen ke beech, aankhon mein aansu, ek haath aage badha kar madad maang rahe hain, peeche dhundhla YAMDOOT rassi pakde khada hai; garam laal roshni."
+  ],
+  [
+   "S04_ASHRAM",
+   "Subah ki sunehri dhoop mein pahaadi ashram, kutiya, tulsi ka paudha, havan ka halka dhuan; RAJA VAIKHANAS haath jode jhuk kar PARVAT MUNI ke saamne khade hain, muni ek chatai par dhyan mudra mein baithe hain."
+  ],
+  [
+   "S05_MUNI",
+   "Close-up PARVAT MUNI aankhen band karke dhyan mein, maathe se ek sunehri roshni ki kiran nikal rahi hai, unke aas paas ghoomte sunehre chakra jaise prakash ke ghere."
+  ],
+  [
+   "S06_PAAP",
+   "PARVAT MUNI aankhen khol kar gambhir chehre se ek ungli utha kar bol rahe hain, unke peeche hawa mein dhundhli tasveer: PITA laal lapton ke beech; RAJA hairaan aur dukhi saamne."
+  ],
+  [
+   "S07_UPAY",
+   "Raat ka saaf aasmaan, aadha-chamakta chaand (shukla paksh) bada aur sunehra, uske neeche ek mandir ki chhat par jalte diye; ek purana tadpatra granth khula hua hawa mein chamak raha hai."
+  ],
+  [
+   "S08_VRAT",
+   "Shahi mahal ka pooja kaksh, sunehre diye, phool, tulsi; RAJA VAIKHANAS aur uska parivaar (rani, ek chhota rajkumar) haath jode baithe hain, raja ke jude haathon se ek sunehri roshni ki dhaara upar ki taraf ja rahi hai."
+  ],
+  [
+   "S09_MUKTI",
+   "PITA ab chamakte sunehre-safed prakash mein, muskuraate hue upar badalon ki taraf uth rahe hain, neeche laal lapten aur YAMDOOT hairaan peeche hat raha hai, upar se gulaabi kamal aur gende ke phool baras rahe hain."
+  ],
+  [
+   "S10_ASHIRVAD",
+   "Badalon mein chamakta PITA ka muskurata chehra aur aashirvaad ka uthha haath; neeche mahal ki chhat par RAJA VAIKHANAS khushi ke aansuon ke saath upar dekh raha hai, sunehri subah."
+  ],
+  [
+   "S11_AAP",
+   "Aaj ke zamaane ka saada Bharatiya ghar ka pooja kona (3D cartoon), ek parivaar (pati-patni, dadi, ek bachcha) diya jala kar haath jode baitha hai, deewar par purvajon ki maala chadhi tasveerein, saamne tulsi aur phal; garam sunehri roshni."
+  ],
+  [
+   "S12_GITA",
+   "Laal kapde par rakhi ek sunehri chamakti Bhagavad Gita pustak khuli hui, panno se sunehri roshni, peeche dhundhla ek rath ka pahiya aur mor pankh; gehra neela backdrop."
+  ],
+  [
+   "S13_SHARE",
+   "Ek muskurati dadi (3D cartoon) apne mobile phone ko pote ko dikha rahi hai, phone ki screen se sunehri roshni, peeche ghar ka diya; garam ghar jaisa mahaul."
+  ],
+  [
+   "S14_FOLLOW",
+   "Gehra neela backdrop; ek jalta sunehra diya aur uske paas khula purana granth, upar hawa mein halke sunehre kan; upar ka 35 pratishat hissa bilkul saaf."
+  ]
+ ]
+}
