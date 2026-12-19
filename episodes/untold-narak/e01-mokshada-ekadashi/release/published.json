@@ -3,5 +3,19 @@
     "media_id": "18028995878715871",
     "url": "https://www.instagram.com/reel/DhIZAnluHXf/",
     "comment": "18163676083511494"
+  },
+  "youtube": {
+    "video_id": "9LlfNgVPTwE",
+    "url": "https://youtube.com/shorts/9LlfNgVPTwE",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "public",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "madeForKids": false,
+      "selfDeclaredMadeForKids": false
+    },
+    "at": "2026-12-19T13:18:58+00:00"
   }
 }
