@@ -1,0 +1,49 @@
+{
+ "suffix": "STYLE: pehli reference image (character sheet) ke bilkul wahi simple, gol-matol, MAZEDAAR soft 3D painterly cartoon chehre aur rang; realistic chehre NAHI. Jaanwar bhi PYAARE, gol-matol cartoon (darawne nahi), bade expressive aankhen, aur jis insaan se wo bana uski pehchaan ki cheez (topi/chashma/kapda) pehne hue. MUNNA = 12 saal ka shararti gaon ka ladka, LAAL TOPI, neeli kameez, khaki half pant. LALA = mota dukandar, GOL CHASHMA, safed kurta, kaali gol topi, moochh. PAPPU = 20 saal ka patla ladka, HARI banyaan, kaan mein bali. RAJU = 25 saal, PEELA kurta, ghungrale baal. SHISHYA = 15 saal ka gurukul ka ladka, choti, bhagwa dhoti. यमदूत = character sheet jaisa lamba patla bada aadmi, bade mude seeng, baingani-neela rang, laal aankhen. WIDE SHOT: kirdar sir se pair tak poore, frame ki oonchai ka 35-55 pratishat; peeche saaf desi gaon/ghar/bazaar ki asli cheezein, bina bheed. Image ka oopari 15 pratishat hissa saada. Portrait 9:16 vertical, chamkeeli garam roshni, khushnuma rang. Koi likhawat/text nahi. Khoon ya chot nahi.",
+ "prompts": [
+  [
+   "S01_HOOK",
+   "Shaam, gaon ki gali; do dost kandhe par haath rakhkar chal rahe hain, RAJU (peela kurta) muskura raha hai par peeche haath mein dost ka paise ka thaila chupaye hai."
+  ],
+  [
+   "S02_BOOK",
+   "Andheri raat; chowki par khula purana granth sunehri roshni de raha hai, roshni mein teen parchhaiyan: giddh, ullu, siyaar."
+  ],
+  [
+   "S03_WAIT",
+   "Gaon ka bazaar; LALA apni dukaan par taraazu ke saath baitha achanak chaunk kar camera ki taraf dekh raha hai."
+  ],
+  [
+   "S04_FRIEND",
+   "Raat, ek kamra; RAJU sote hue dost ke takiye ke neeche se chupke se ghadi aur paise nikaal raha hai, khidki se chaand."
+  ],
+  [
+   "S05_VULTURE",
+   "Oonche pathreele pahad ki chotti; ek bada par cartoon jaisa mazedaar GIDDH peela kapda gale mein aur ghungrale baal sir par, akela baitha udaas, neeche badal."
+  ],
+  [
+   "S06_WEIGH",
+   "Gaon ki dukaan; LALA taraazu ke palde ke neeche chupke se ungli daba kar kam tol raha hai, saamne ek budhi amma thaila liye khadi."
+  ],
+  [
+   "S07_OWL",
+   "Raat, purana ped; ek gol-matol pyaara ULLU gol chashma aur kaali gol topi pehne daal par baitha bade bade aankhen jhapka raha hai, peeche poora chaand."
+  ],
+  [
+   "S08_PROMISE",
+   "Mandir ke bahar; LALA ek pandit ji ko haath jodkar vaada kar raha hai, phir agle drishya jaisa mudkar paise ki potli kas kar pakad raha hai (ek hi tasveer mein, chalaak muskaan)."
+  ],
+  [
+   "S09_JACKAL",
+   "Raat ka jungle; ek patla chalaak SIYAAR gol chashma pehne chaand ki taraf munh uthakar huaan-huaan kar raha hai, aas paas jhaadiyan."
+  ],
+  [
+   "S10_SHARE",
+   "Chai ki tapri; RAJU chai pee raha hai aur ek dost diary dikha kar purana udhaar yaad dila raha hai, RAJU aasmaan ki taraf dekh kar seeti baja raha hai, chaiwala hans raha hai."
+  ],
+  [
+   "S11_NEXT",
+   "Subah, gurukul ka aangan; ek budhe guru ji kuch samjha rahe hain aur ek shishya (choti, bhagwa dhoti) peeche munh banakar kaan band kar raha hai. Image ka oopari 35 pratishat hissa saada aasmaan."
+  ]
+ ]
+}

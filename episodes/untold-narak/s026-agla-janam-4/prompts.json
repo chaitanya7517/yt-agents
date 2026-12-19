@@ -1,0 +1,49 @@
+{
+ "suffix": "STYLE: pehli reference image (character sheet) ke bilkul wahi simple, gol-matol, MAZEDAAR soft 3D painterly cartoon chehre aur rang; realistic chehre NAHI. Jaanwar bhi PYAARE, gol-matol cartoon (darawne nahi), bade expressive aankhen, aur jis insaan se wo bana uski pehchaan ki cheez (topi/chashma/kapda) pehne hue. MUNNA = 12 saal ka shararti gaon ka ladka, LAAL TOPI, neeli kameez, khaki half pant. LALA = mota dukandar, GOL CHASHMA, safed kurta, kaali gol topi, moochh. PAPPU = 20 saal ka patla ladka, HARI banyaan, kaan mein bali. RAJU = 25 saal, PEELA kurta, ghungrale baal. SHISHYA = 15 saal ka gurukul ka ladka, choti, bhagwa dhoti. यमदूत = character sheet jaisa lamba patla bada aadmi, bade mude seeng, baingani-neela rang, laal aankhen. WIDE SHOT: kirdar sir se pair tak poore, frame ki oonchai ka 35-55 pratishat; peeche saaf desi gaon/ghar/bazaar ki asli cheezein, bina bheed. Image ka oopari 15 pratishat hissa saada. Portrait 9:16 vertical, chamkeeli garam roshni, khushnuma rang. Koi likhawat/text nahi. Khoon ya chot nahi.",
+ "prompts": [
+  [
+   "S01_HOOK",
+   "Subah, gurukul ka aangan; budhe guru ji kitaab liye samjha rahe hain aur SHISHYA peeche munh banakar kaan mein ungli daale hue hai, baaki shishya padh rahe hain."
+  ],
+  [
+   "S02_BOOK",
+   "Andheri raat; chowki par khula purana granth sunehri roshni de raha hai, roshni mein teen parchhaiyan: gadha, tidda, ek pakshi ka joda."
+  ],
+  [
+   "S03_WAIT",
+   "Yamlok ka laal-naarangi darbar; lamba यमदूत bahi-khata band karke halki udaasi se door dekh raha hai."
+  ],
+  [
+   "S04_GURU",
+   "Gurukul; guru ji paani ka ghada utha nahi pa rahe, SHISHYA paas mein ped ke neeche aaram se late kar aam kha raha hai."
+  ],
+  [
+   "S05_DONKEY",
+   "Gaon ki gali; ek pyaara gol-matol GADHA sir par choti aur bhagwa kapda odhe peeth par kitaabon ka bada bojh liye hairaan khada hai, bachche hans rahe hain."
+  ],
+  [
+   "S06_GRAIN",
+   "Raat, gaon ka khaliyan; ek aadmi (MUNNA jaisa bada, laal topi) chupke se gehun ki bori khisaka raha hai, chaand ki roshni."
+  ],
+  [
+   "S07_LOCUST",
+   "Hara khet; ek mazedaar hara TIDDA laal topi pehne gehun ki baali par baitha hai, bade aankhen, peeche khet aur suraj."
+  ],
+  [
+   "S08_HOPE",
+   "Shaam, ghar ka darwaza; ek ladki (seedhi saadhi, laal dupatta) udaas khadi hai aur ek aadmi (RAJU, peela kurta) bina mude bag lekar ja raha hai, aangan mein bujha diya."
+  ],
+  [
+   "S09_CHAKWA",
+   "Raat, nadi ka kinaara, chaand; ek laal-bhoora chakwa pakshi akela paani ke kinaare gardan utha kar pukaar raha hai, nadi ke us paar ek aur chakwa door, beech mein chaandni."
+  ],
+  [
+   "S10_SHARE",
+   "Gaon ka maidan; ek line mein saare pyaare jaanwar khade hain: chooha (laal topi), bhed (hari banyaan), ullu (gol chashma), gadha (choti), sab camera ki taraf muskura rahe hain."
+  ],
+  [
+   "S11_NEXT",
+   "Shaam ki sunehri roshni, gaon ka mandir aur ped; halki neeli chamakti भोला ki aatma (character sheet jaisi) muskura kar haath hila rahi hai. Image ka oopari 35 pratishat hissa saada aasmaan."
+  ]
+ ]
+}

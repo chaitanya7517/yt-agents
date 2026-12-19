@@ -1,0 +1,49 @@
+{
+ "suffix": "STYLE: pehli reference image (character sheet) ke bilkul wahi simple, gol-matol, MAZEDAAR soft 3D painterly cartoon chehre aur rang; realistic chehre NAHI. Jaanwar bhi PYAARE, gol-matol cartoon (darawne nahi), bade expressive aankhen, aur jis insaan se wo bana uski pehchaan ki cheez (topi/chashma/kapda) pehne hue. MUNNA = 12 saal ka shararti gaon ka ladka, LAAL TOPI, neeli kameez, khaki half pant. LALA = mota dukandar, GOL CHASHMA, safed kurta, kaali gol topi, moochh. PAPPU = 20 saal ka patla ladka, HARI banyaan, kaan mein bali. RAJU = 25 saal, PEELA kurta, ghungrale baal. SHISHYA = 15 saal ka gurukul ka ladka, choti, bhagwa dhoti. यमदूत = character sheet jaisa lamba patla bada aadmi, bade mude seeng, baingani-neela rang, laal aankhen. WIDE SHOT: kirdar sir se pair tak poore, frame ki oonchai ka 35-55 pratishat; peeche saaf desi gaon/ghar/bazaar ki asli cheezein, bina bheed. Image ka oopari 15 pratishat hissa saada. Portrait 9:16 vertical, chamkeeli garam roshni, khushnuma rang. Koi likhawat/text nahi. Khoon ya chot nahi.",
+ "prompts": [
+  [
+   "S01_HOOK",
+   "Shaam, gaon ka mandir; seedhiyon par chappalon ka dher, PAPPU ek chamakti nayi chappal pehen kar chupke se nikal raha hai, peeche ek aadmi nange pair hairaan dhoond raha hai."
+  ],
+  [
+   "S02_BOOK",
+   "Andheri raat; chowki par khula purana granth sunehri roshni de raha hai, roshni mein teen chhoti parchhaiyan: bhed, mor, ek chhota pakshi."
+  ],
+  [
+   "S03_WAIT",
+   "Yamlok ka laal-naarangi darbar; lamba यमदूत bahi-khata mein ungli rakh kar hairaani se upar dekh raha hai."
+  ],
+  [
+   "S04_SHOE",
+   "Mandir ki seedhiyaan; PAPPU do alag alag rang ki chappalein haath mein lekar bhaag raha hai, peeche ghanti aur diye."
+  ],
+  [
+   "S05_SHEEP",
+   "Hara pahadi charagaah; ek gol-matol pyaari BHED hari banyaan pehne aur kaan mein bali, chaaron pairon mein chhoti chappalein, hairaan khadi, aas paas aur bhedein."
+  ],
+  [
+   "S06_VEG",
+   "Subah ka sabzi bazaar; PAPPU ek thele se chupke se dhaniya aur bhindi utha raha hai, sabziwali amma doosri taraf mudi hui."
+  ],
+  [
+   "S07_PEACOCK",
+   "Baarish ke baad hara baagh; ek sundar MOR pankh phailakar naach raha hai, gale mein hari banyaan jaisa kapda aur kaan mein bali, chonch mein dhaniya ki patti."
+  ],
+  [
+   "S08_WATER",
+   "Dopahar, gaon ka kuaan; PAPPU raat mein chupke se padosi ki tanki se paani apni balti mein bhar raha hai, chaand ki roshni."
+  ],
+  [
+   "S09_CHATAK",
+   "Sukha garam aasmaan, kaale badal door; ek chhota chatak pakshi (kaala-safed, sir par kalgi) ped ki daal par chonch upar khole baarish ki ek boond ka intezaar kar raha hai, kaan mein bali."
+  ],
+  [
+   "S10_SHARE",
+   "Hostel jaisa kamra ka darwaza; ek ladka apne kamre ke bahar nange pair khada hai, PAPPU uski chappal pehne muskura kar haath hila raha hai, doosre dost hans rahe hain."
+  ],
+  [
+   "S11_NEXT",
+   "Shaam, gaon ki gali; do dost kandhe par haath rakh kar chal rahe hain par ek (RAJU, peela kurta) peeche haath mein chupaya hua paise ka thaila pakde hai. Image ka oopari 35 pratishat hissa saada aasmaan."
+  ]
+ ]
+}

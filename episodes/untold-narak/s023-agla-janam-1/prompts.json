@@ -1,0 +1,49 @@
+{
+ "suffix": "STYLE: pehli reference image (character sheet) ke bilkul wahi simple, gol-matol, MAZEDAAR soft 3D painterly cartoon chehre aur rang; realistic chehre NAHI. Jaanwar bhi PYAARE, gol-matol cartoon (darawne nahi), bade expressive aankhen, aur jis insaan se wo bana uski pehchaan ki cheez (topi/chashma/kapda) pehne hue. MUNNA = 12 saal ka shararti gaon ka ladka, LAAL TOPI, neeli kameez, khaki half pant. LALA = mota dukandar, GOL CHASHMA, safed kurta, kaali gol topi, moochh. PAPPU = 20 saal ka patla ladka, HARI banyaan, kaan mein bali. RAJU = 25 saal, PEELA kurta, ghungrale baal. SHISHYA = 15 saal ka gurukul ka ladka, choti, bhagwa dhoti. यमदूत = character sheet jaisa lamba patla bada aadmi, bade mude seeng, baingani-neela rang, laal aankhen. WIDE SHOT: kirdar sir se pair tak poore, frame ki oonchai ka 35-55 pratishat; peeche saaf desi gaon/ghar/bazaar ki asli cheezein, bina bheed. Image ka oopari 15 pratishat hissa saada. Portrait 9:16 vertical, chamkeeli garam roshni, khushnuma rang. Koi likhawat/text nahi. Khoon ya chot nahi.",
+ "prompts": [
+  [
+   "S01_HOOK",
+   "Raat, gaon ki rasoi; MUNNA chupke se matke se laddoo chura kar jeb mein bhar raha hai, peeche deewar par uski parchhai ek CHOOHE jaisi dikh rahi hai (laal topi ke saath)."
+  ],
+  [
+   "S02_BOOK",
+   "Andheri raat; chowki par khula purana granth sunehri roshni de raha hai, roshni mein teen chhoti parchhaiyan: chooha, cheenti, bandar."
+  ],
+  [
+   "S03_WAIT",
+   "Yamlok ka laal-naarangi darbar; lamba यमदूत ek badi bahi-khata kholkar muskura raha hai, saamne teen band sunehre darwaze."
+  ],
+  [
+   "S04_FOOD",
+   "Din, gaon ka aangan; MUNNA thaali se garam roti chura kar bhaag raha hai, DADI bel-na liye peeche se dekh rahi hai, murgi bhi hairaan."
+  ],
+  [
+   "S05_RAT",
+   "Wahi rasoi; ek pyaara gol-matol CHOOHA LAAL TOPI pehne roti ka tukda pakde khada hai, hairaan bade aankhen, peeche aata ka bora."
+  ],
+  [
+   "S06_SALT",
+   "Gaon ki dukaan; MUNNA chupke se namak ki boriyon se ek mutthi namak jeb mein daal raha hai, LALA dusri taraf ginti mein vyast."
+  ],
+  [
+   "S07_ANT",
+   "Close-wide: zameen par namak ke chamakte daane ka pahad, uske paas ek chhoti pyaari CHEENTI laal topi pehne ek daana utha rahi hai, peeche bade pair aur chappal (cheenti ka nazariya)."
+  ],
+  [
+   "S08_FRUIT",
+   "Subah, kisi ka baagh; MUNNA deewar par chadhkar aam tod raha hai aur kaan par phool lagaye hue, neeche maali ka darwaza."
+  ],
+  [
+   "S09_MONKEY",
+   "Jungle ka ped; ek mazedaar BANDAR laal topi pehne daal par latak kar aam kha raha hai, kaan par phool, aas paas aur bandar hans rahe hain."
+  ],
+  [
+   "S10_SHARE",
+   "School ka maidan, khane ki chhutti; MUNNA ek dost ka tiffin khol kar paratha chura raha hai, dost peeche se haath kamar par rakhkar ghoor raha hai, baaki bachche hans rahe hain."
+  ],
+  [
+   "S11_NEXT",
+   "Shaam, gaon ka mandir; seedhiyon par bahut saari chappalein, ek patla ladka (PAPPU) chupke se ek chamakti nayi chappal utha raha hai, uski aankhen chamak rahi hain. Image ka oopari 35 pratishat hissa saada aasmaan."
+  ]
+ ]
+}
