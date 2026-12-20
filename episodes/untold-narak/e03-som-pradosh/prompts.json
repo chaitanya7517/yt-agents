@@ -1,0 +1,57 @@
+{
+ "suffix": "STYLE: ultra-detailed glossy premium 3D CGI render, Pixar/Unreal Engine animation frame, warm soft cinematic lighting, rim light, shallow depth of field, octane render. Insaan STYLIZED 3D cartoon (photoreal NAHI), bade expressive aankhen. KIRDAR (har tasveer mein bilkul same, sirf jis tasveer mein likha ho tabhi dikhao): DADAJI = 70 saal, chhoti safed daadhi, gol chashma, maathe par chandan tilak, safed kurta aur bhoori shawl. MINNI = 7 saal ki chulbuli bachchi, do choti (pigtails) laal ribbon ke saath, peeli frock. BRAHMANI = garib vidhwa maa, 35 saal, saada safed-halki bhoori saadi, sar par pallu, dayalu chehra. BETA = uska 10 saal ka beta, saada dhoti. RAJKUMAR = 12 saal ka ladka, phati hui shahi poshak, chhota sa mukut. Bhagwan Shiv ko sirf shivling, ya door se divya neeli-sunehri roshni mein dhundhli aakriti (trishul, chandrama) ke roop mein dikhao. Portrait 9:16 vertical, vishay frame ke beech, upar 20 pratishat jagah saaf. Koi likhawat/text/logo nahi. Khoon nahi. Koi raakshas/kaala dhuan nahi.",
+ "prompts": [
+  [
+   "S01_HOOK",
+   "Shaam ka mandir, suraj dhal raha hai, naarangi-baingani aasmaan; MINNI ek chhota pital ka lota pakde shivling par jal chadhane ko jhuki hai, DADAJI uske peeche muskura rahe hain; diyon ki roshni, bel patra."
+  ],
+  [
+   "S02_SAWAL",
+   "Close-up MINNI sar tircha karke hairani se sawaal poochh rahi hai, haath mein lota, peeche dhundhla mandir aur jalte diye, shaam ki roshni."
+  ],
+  [
+   "S03_SAMAY",
+   "DADAJI aur MINNI mandir ki seedhiyon par baithe dhalte suraj ko dekh rahe hain; aasmaan mein patla chaand nikal raha hai; door ek pahaad par divya neeli roshni mein dhundhli Shiv aakriti trishul ke saath."
+  ],
+  [
+   "S04_BRAHMANI",
+   "Gaon ki dhool bhari gali, subah; BRAHMANI haath mein khali katora liye aur BETA uska haath pakde chal rahe hain; garibi par izzat bhara dayalu chehra; narm dhoop."
+  ],
+  [
+   "S05_RAJKUMAR",
+   "Nadi kinare jangal mein ek ped ke neeche RAJKUMAR thaka hua udaas baitha hai, phati shahi poshak, chhota mukut zameen par gira; BRAHMANI aur BETA use dekh kar ruk gaye hain, dayalu chehra; door dhuan uthta mahal."
+  ],
+  [
+   "S06_GHAR",
+   "Chhoti si kachchi jhopdi ke andar, mitti ka chulha; BRAHMANI dono ladkon (BETA aur RAJKUMAR) ko ek hi thaali se pyaar se roti khila rahi hai; garam diye ki roshni, sukoon."
+  ],
+  [
+   "S07_RISHI",
+   "Ashram mein ek bujurg rishi (lambi safed jata, bhagwa vastra, rudraksh maala) ek haath utha kar ashirvaad de rahe hain; saamne BRAHMANI haath jode aur dono ladke baithe; shaam ki sunehri roshni, havan ka halka dhuan."
+  ],
+  [
+   "S08_VRAT",
+   "Shaam ko jangal ke ek chhote se patthar ke shivling par BRAHMANI, BETA aur RAJKUMAR teeno pital ke lote se jal chadha rahe hain, bel patra, diya; upar aasmaan mein patla chaand, neeli-sunehri divya chamak shivling se uth rahi hai."
+  ],
+  [
+   "S09_PHAL",
+   "Ek shandaar mahal ke darbaar mein RAJKUMAR (ab thoda bada, sundar shahi poshak, chamakta mukut) singhasan par khush baitha hai, saath mein sundar rani; praja khushi mein phool barsa rahi hai, sunehri roshni."
+  ],
+  [
+   "S10_SAMMAN",
+   "Mahal mein RAJKUMAR jhuk kar BRAHMANI ke pair chhoo raha hai, BRAHMANI (ab sundar saaf saadi mein) uske sar par haath rakh kar ashirvaad de rahi hai, aankhon mein khushi ke aansu, BETA paas khada muskura raha hai; garam roshni."
+  ],
+  [
+   "S11_KAL",
+   "Close-up ek chhote patthar ke shivling par pital ke lote se jal ki dhaar gir rahi hai, upar teen patton wala bel patra, paas mein jalta diya aur safed phool; shaam ki naarangi roshni, pani ki boondein chamak rahi hain."
+  ],
+  [
+   "S12_SHARE",
+   "Ghar ka pooja kona; MINNI apni mummy (saadi, pooja ki thaali) ko mobile par video dikha rahi hai, mummy khush; peeche DADAJI muskura rahe hain; diya, Shiv ji ki chhoti murti."
+  ],
+  [
+   "S13_FOLLOW",
+   "DADAJI aur MINNI mandir ke aangan mein camera ki taraf muskura kar haath hila rahe hain, shaam ki sunehri roshni, peeche diye aur ghanti; upar ka 30 pratishat hissa saaf."
+  ]
+ ]
+}
