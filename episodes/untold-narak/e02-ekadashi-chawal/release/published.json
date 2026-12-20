@@ -1,0 +1,21 @@
+{
+  "instagram": {
+    "media_id": "18360105109267734",
+    "url": "https://www.instagram.com/reel/DhKE3c0vUx2/",
+    "comment": "18137850733763890"
+  },
+  "youtube": {
+    "video_id": "Smg675FRUVA",
+    "url": "https://youtube.com/shorts/Smg675FRUVA",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "public",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "madeForKids": false,
+      "selfDeclaredMadeForKids": false
+    },
+    "at": "2026-12-20T04:46:58+00:00"
+  }
+}

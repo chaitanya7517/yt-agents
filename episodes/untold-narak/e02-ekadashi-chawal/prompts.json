@@ -1,0 +1,57 @@
+{
+ "suffix": "STYLE: ultra-detailed glossy premium 3D CGI render, Pixar/Unreal Engine animation frame, warm soft cinematic lighting, rim light, shallow depth of field, octane render. Insaan STYLIZED 3D cartoon (photoreal NAHI), bade expressive aankhen. KIRDAR (har tasveer mein bilkul same): DADAJI = 70 saal, chhoti safed daadhi, gol chashma, maathe par chandan tilak, safed kurta aur bhoori shawl. MINNI = 7 saal ki chulbuli bachchi, do choti (pigtails) laal ribbon ke saath, peeli frock. PAAP PURUSH = kaale-baingani dhuen se bana ek cartoon jaisa raakshas, chamakti naarangi aankhen, nukile daant, thoda darawna par bachchon ke cartoon jaisa (horror nahi). Bhagwan Vishnu ka chehra mat dikhao - sirf sunehri divya roshni, neele vastra ka kinara, ya charan. Portrait 9:16 vertical, vishay frame ke beech, upar 20 pratishat jagah saaf. Koi likhawat/text/logo nahi. Khoon nahi.",
+ "prompts": [
+  [
+   "S01_HOOK",
+   "Ghar ki rasoi, subah ki dhoop; MINNI zameen par baith kar ek steel ki thaali mein chawal ka kaur munh ki taraf le ja rahi hai, aur DADAJI ne pyaar se uska haath beech mein hi rok liya hai, ek ungli utha kar 'na' keh rahe hain; MINNI hairaan."
+  ],
+  [
+   "S02_SAWAL",
+   "Close-up MINNI muh phula kar, haath mein chawal ki thaali, bhaunhein upar, sawaal poochhne ka masoom andaaz; peeche dhundhla DADAJI."
+  ],
+  [
+   "S03_KAHANI",
+   "Aangan mein charpai par DADAJI muskurate hue baithe hain, MINNI unki god ke paas utsuk aankhon se sun rahi hai; DADAJI haath ghuma kar kahani shuru kar rahe hain, hawa mein halke sunehre kan."
+  ],
+  [
+   "S04_PAAP",
+   "Gehra baingani-kaala aasmaan; dharti ke upar kaale dhuen ke bhanwar se PAAP PURUSH ban kar uth raha hai, chamakti naarangi aankhen, neeche chhote gaon andhere mein; nataki par bachchon ke cartoon jaisa."
+  ],
+  [
+   "S05_EKADASHI",
+   "Aasmaan mein ek bada sunehra divya prakash ka gola (Bhagwan ka chehra nahi), usse dharti par sunehri kirne gir rahi hain, roshni mein andhera peeche hat raha hai, neeche log haath jode khade hain; aadha chamakta chaand."
+  ],
+  [
+   "S06_DAR",
+   "PAAP PURUSH sikud kar chhota ho gaya hai aur sunehri roshni mein khade divya charanon (neele-peele vastra ka kinara, sone ki paayal) ke aage ghutno par gira hai, haath jode; uske sharir se dhuan ud raha hai."
+  ],
+  [
+   "S07_KAHAN",
+   "Close-up chhota sa PAAP PURUSH upar ki taraf dekh kar gidgida raha hai, badi naarangi aankhon mein aansu, upar se sunehri roshni uske chehre par; mazakiya-dukhi cartoon andaaz."
+  ],
+  [
+   "S08_ANN",
+   "Ek gol tokri mein safed chawal ka dher aur gehun ke daane; chhota sa PAAP PURUSH kaale dhuen ki lakeer ban kar chawal ke dher ke andar ghus raha hai, upar se sunehri roshni ishaara kar rahi hai."
+  ],
+  [
+   "S09_KHAYA",
+   "Close-up ek katori bhar safed chawal, chawal ke beech se chhota sa PAAP PURUSH sar nikaal kar naarangi aankhon se shararat se jhaank raha hai; halki kaali bhaap."
+  ],
+  [
+   "S10_PHAL",
+   "MINNI ne chawal ki thaali door sarka di hai aur khush ho kar ek kela aur seb pakde muskura rahi hai; DADAJI garv se uske sar par haath rakh rahe hain; subah ki sunehri dhoop, rasoi."
+  ],
+  [
+   "S11_GRANTH",
+   "Laal kapde par khula ek purana sunehri kinaron wala granth, uske paas jalta diya aur tulsi ka paudha, panno se sunehri roshni; garam gehra backdrop."
+  ],
+  [
+   "S12_SHARE",
+   "MINNI apne mobile par video dikha kar apni mummy ko (saadi pehne, pooja ki thaali haath mein) khush ho kar kuch bata rahi hai, peeche DADAJI muskura rahe hain; ghar ka pooja kona, diya."
+  ],
+  [
+   "S13_FOLLOW",
+   "DADAJI aur MINNI charpai par baith kar camera ki taraf muskura kar haath hila rahe hain, saanjh ki sunehri roshni, aangan mein tulsi aur diya; upar ka 30 pratishat hissa saaf."
+  ]
+ ]
+}
