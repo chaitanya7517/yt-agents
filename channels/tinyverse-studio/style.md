@@ -1,3 +1,11 @@
+# Bino Kids Studio (folder tinyverse-studio)
+**Owner, 20 Dec 2026: Claude now makes the kids Shorts** ("create one and upload today"). k001 rainbow colors was the first.
+How k001 was made (repeat this): 9 Gemini images in ONE chat (55 account, chat e174ba97a1df8c49 = Bino look), the Bino
+description + style suffix in `episodes/tinyverse-studio/k001-rainbow-colors` (render.py / audio.py), word cards in the sky,
+6 color dots on top, synthesized original music + sparkle/ta-da sounds, ~25 s, made_for_kids true, category 27.
+Plan and topics: growth-plan.md. Owner still approves each new Short unless he says autopilot.
+
+## Old notes (TinyVerse ASMR era)
 # TinyVerse Studio - how this channel works
 **Owner decision (10 Dec 2026): the owner makes and supplies every finished video. Claude only uploads and analyses.**
 Do not write scripts or make images, voice or video for this channel, and do not add it to daily-run.

@@ -1,9 +1,9 @@
-name: "TinyVerse Studio"
+name: "Bino Kids Studio"   # renamed from TinyVerse Studio (Dec 2026)
 niche: "AI-generated cinematic miniature world: tiny people, giant food, tiny factories, imaginative adventures and satisfying ASMR"
 language: en
 audience: "Worldwide viewers who enjoy miniature worlds, food and satisfying ASMR; mostly on phones"
 promise: "One small, satisfying story every day: tiny people create something extraordinary"
-made_for_kids: false
+made_for_kids: true    # kids channel since 20 Dec 2026 (COPPA)
 contains_synthetic_media: true   # realistic-looking AI scenes; description says so too
 
 production: owner-supplied   # owner sends finished videos; Claude uploads and analyses only (style.md)
@@ -11,8 +11,8 @@ production: owner-supplied   # owner sends finished videos; Claude uploads and a
 youtube:
   channel_id: "UCmRgE5vGKN_67PTDQNkRumA"
   token_secret: YT_TOKEN_TINYVERSE_STUDIO
-  category_id: 24
-  handle: "@tinyversestudioasmr"
+  category_id: 27
+  handle: "@BinoKidsStudio"
 
 instagram:
   username: "tinyversestudioasmr"
