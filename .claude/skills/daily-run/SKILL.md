@@ -10,6 +10,7 @@ description: Unattended daily production of ONE episode for ONE channel, up to a
 | jyotish-rahasya | every day from 16 Dec 2026 | 08:00, posts 13:00 (owner approves, see end) |
 | old-india (Mitti) | Mon, Wed, Fri | 14:30 |
 | dadi-ki-kahaniyan | Tue, Thu, Sat | 17:00 |
+| tinyverse-studio (Bino Kids) | every day from 21 Dec 2026 | 09:30, posts 17:30 (AUTOPILOT, own steps in channels/tinyverse-studio/workflow.md) |
 
 Work in the main folder `C:\Users\chaitanya nalawade\yt-agents`, branch `main`, with absolute paths. Nobody is watching:
 do not ask questions mid-run. When blocked, stop and report what the owner must do.

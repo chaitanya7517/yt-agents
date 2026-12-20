@@ -14,7 +14,7 @@ Secrets only in the laptop `.env` - never ask for, print or commit tokens. Owner
 | dadi-ki-kahaniyan (@DadiKiKahaniyanSleep) | YouTube | 12 min bedtime, slow living paintings | Gemini (Dadi chat) | Ep1 youtu.be/gFW9IJsfXlM |
 | jyotish-rahasya "ज्योतिष रहस्य" (@grahonkerahasya, 55 account, created 14 Dec) | YouTube Shorts + Instagram Reels (@jyotish__rahasya, Meta Business system-user token, never expires; app TinyVerse Publisher in portfolio TinyVerse Studio) | ~48 s graha thriller with a character, Gemini images (chat 0f6f45ee015c6768) + smooth mode (xfade, Gemini music, whooshes, voice_fx) | Gemini Algenib (chat 6463e80b826f43c5) | p01 rahu-ketu: YouTube 6InEhFSdLTc scheduled 15 Dec 19:00 IST; Instagram by one-time task jyotish-p01-insta-7pm. No background music (owner). |
 
-**Bino Kids Studio** (was TinyVerse Studio; folder `tinyverse-studio`, @BinoKidsStudio, renamed by owner Dec 2026; kids 3D dialogue-free Shorts, see channels/tinyverse-studio/growth-plan.md): owner supplies finished videos; Claude only
+**Bino Kids Studio** (was TinyVerse Studio; folder `tinyverse-studio`, @BinoKidsStudio, renamed by owner Dec 2026; kids Shorts AUTOPILOT since 20 Dec: daily 09:30 task bino-kids-daily remakes one viral kids reel, see channels/tinyverse-studio/workflow.md; older note:
 uploads and analyses. Channel created and connected 10 Dec 2026.
 
 Plan: Untold Narak 1 Short/day; Mitti 2/week; Dadi 1-2/week. Each channel: `channels/<ch>/style.md`, `voice.yaml`, `learnings.md`.

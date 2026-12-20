@@ -21,6 +21,8 @@ Owner: Chaitanya (QA/SDET engineer). Helper: Sakshi (new to laptops; talk to her
 - A human must run `approve` before `publish`. Always confirm channel + title + privacy before uploading.
   Exception (owner, 13 Dec 2026): untold-narak Shorts run on autopilot - the 07:30 daily run approves and schedules them
   itself after QA PASS (see `daily-run`). Long videos and every other channel still need the owner.
+  Exception 2 (owner, 20 Dec 2026): Bino Kids Studio (`tinyverse-studio`) Shorts also run on autopilot - the 09:30 task
+  `bino-kids-daily` remakes one viral kids reel and posts it itself (see `channels/tinyverse-studio/workflow.md`).
 - Each channel's voice, music and art style stay fixed unless the owner changes style.md.
 - Media (images, audio, builds, mp4) are git-ignored; commit only text/json, thumbnails and release metadata.
 - Facts only from research.md; original characters only; no copying reference videos.
