@@ -34,3 +34,8 @@ our people leave at 12-16 s whatever the length, so fix the opening first. The f
 - q04 अकाल मृत्यु (18 Dec 13:00 YT / 13:40 IG, 55 s): Instagram 2,190 views, reach 1,813, avg watch 21.7 s (39%), 9 shares (0.4%), 14 saves, 68 likes.
   First Reel past 200; people stay ~6 s longer than before (12-16 s). Still below the 24 Dec targets (50% watch, 1% shares). YouTube only 5 views after 20 h.
 - Own question + known name (गरुड़, विष्णु) + "क्यों" worked better than the nazar pair. Keep that hook type; p02 (30-35 s) is the length test against it.
+
+## Daily check - 20 Dec 2026, 09:05 IST (run stopped again: only 7.4 GB free on C:, rule is 10 GB; no p02 today either)
+- q04 अकाल मृत्यु after ~44 h: Instagram 2,412 views (+222 since yesterday: growth has nearly stopped), reach 1,998, avg watch 20.9 s (38%), 9 shares, 15 saves.
+  YouTube still only 5 views: the YouTube Short was not pushed at all (check in Studio if it is really public / not flagged).
+- No new Short since 18 Dec: 2 empty days in a row because of disk space. Free space is the blocker, not the topic.
