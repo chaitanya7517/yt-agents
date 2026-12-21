@@ -1,0 +1,57 @@
+{
+ "suffix": "STYLE: ultra-detailed glossy premium 3D CGI render, Pixar/Unreal Engine animation frame, warm soft cinematic lighting, rim light, shallow depth of field, octane render. Insaan STYLIZED 3D cartoon (photoreal NAHI), bade expressive aankhen. KIRDAR (sirf wahi dikhao jiska naam upar scene mein likha hai, baaki koi nahi): DADAJI = 70 saal, chhoti safed daadhi, gol chashma, maathe par chandan tilak, safed kurta aur bhoori shawl. MINNI = 7 saal ki chulbuli bachchi, do choti (pigtails) laal ribbon ke saath, peeli frock. CHACHU = 24 saal ka mazaakiya ladka, bahut lambe bikhre ghane baal, neeli T-shirt. Portrait 9:16 vertical, vishay frame ke beech, upar 20 pratishat jagah saaf. Koi likhawat/text/number/logo nahi, dukaan ka board khaali. Khoon nahi.",
+ "prompts": [
+  [
+   "S01_HOOK",
+   "Gali mein ek band nai ki dukaan (shutter band, bahar khaali kursi aur aaina); CHACHU apne lambe bikhre baal pakde shutter ke saamne hairan khada hai, MINNI uska haath pakde muh dabaa kar hans rahi hai; subah ki dhoop."
+  ],
+  [
+   "S02_CHACHU",
+   "Close-up CHACHU apne chehre par girte lambe baal phoonk kar hata raha hai, mazaakiya pareshan chehra; peeche dhundhla band shutter."
+  ],
+  [
+   "S03_SAWAL",
+   "Close-up MINNI kamar par haath rakhe, bhaunhein upar, sharaarati masoom sawaal poochh rahi hai; peeche ghar ka aangan, tulsi."
+  ],
+  [
+   "S04_DADA",
+   "Aangan mein charpai par DADAJI khul kar hans rahe hain, MINNI aur CHACHU zameen par saamne baithe utsukta se sun rahe hain; garam dhoop."
+  ],
+  [
+   "S05_HANUMAN",
+   "Ek sundar mandir mein sindoori rang ki Hanuman ji ki murti haath mein gada liye, gende ke phool ki maala, saamne jalte diye, sunehri divya roshni; koi insaan nahi."
+  ],
+  [
+   "S06_MANGAL",
+   "Raat ke taaron bhare aasmaan mein ek bada chamakta laal grah, uske chaaron taraf laal-naarangi tej ki lapte; neeche chhat par DADAJI aur MINNI peeth se use dekh rahe hain."
+  ],
+  [
+   "S07_USTRA",
+   "Lakdi ki mez par purane zamane ka band ustra, kainchi aur kanghi ek laal kapde par rakhe hain, DADAJI ka haath unhe kapde se dhak raha hai; khidki se laal-sunehri roshni."
+  ],
+  [
+   "S08_RIWAJ",
+   "Purane gaon mein ped ke neeche ek budha nai (safed pagdi, saada dhoti) apni lakdi ki kursi par araam se chai pi raha hai, aaina ped par tanga, aujaar band peti mein; gaon wale muskurate guzar rahe hain."
+  ],
+  [
+   "S09_SACH",
+   "Close-up DADAJI pyaar se MINNI ke sar par haath pher rahe hain, dono muskura rahe hain; garam sunehri roshni, sukoon."
+  ],
+  [
+   "S10_KAAM",
+   "MINNI dono haathon se ek jalta diya Hanuman ji ki sindoori murti ke aage rakh rahi hai, DADAJI haath jode paas khade hain; diye ki garam roshni chehre par."
+  ],
+  [
+   "S11_CHACHU2",
+   "CHACHU ke lambe baalon mein MINNI ne do choti laal ribbon ke saath bana di hain, CHACHU sharmaya hua muh bana raha hai, MINNI aur DADAJI zor se hans rahe hain; aangan."
+  ],
+  [
+   "S12_SHARE",
+   "CHACHU do choti ke saath mobile par video dekh kar hans raha hai, MINNI peeche se mobile mein jhaank rahi hai; sofa, ghar ki garam roshni."
+  ],
+  [
+   "S13_FOLLOW",
+   "MINNI haath mein khaane se bhari pital ki thaali pakde camera ki taraf sawaaliya nazar se dekh rahi hai, paas mein DADAJI muskura kar ek ungli uthaye hue; rasoi, garam roshni; upar ka 30 pratishat hissa saaf."
+  ]
+ ]
+}
