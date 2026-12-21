@@ -1,0 +1,40 @@
+# Fixed narrator voice spec for Curiosity 3D.
+# Core rule learned from 20 top viral 3D channels (Zack D. Films, Jared Owen, Branch Education, NYK Entertain):
+# The voice MUST stay calm, deadpan, authoritative, and matter-of-fact — contrasting sharply with bizarre,
+# visceral, or extreme 3D visuals. NEVER use hyperactive "YouTuber hype" delivery.
+
+engine: gemini-app (Task mode, Ultra account /u/1/)
+account_url: https://gemini.google.com/u/1/app
+pilot_chat: https://gemini.google.com/u/1/app/940a0f6a2fdcacaa   # Pilot #0 (Lifetime Water Usage Animation, 21 Dec 2026)
+
+speaker: calm-male-documentary
+language: en-US
+gender: male
+age_feel: "28-38"
+
+delivery:
+  tone: "Calm, deadpan, slightly ominous, matter-of-fact documentary narrator"
+  pace_wpm: "185-205 WPM (~3.1 to 3.4 words/second)"
+  pitch: "Low-mid steady baritone; minimal melodic bounce; downward authoritative inflection on facts"
+  pause_between_beats_ms: "80-150 ms max (tight breath cuts; zero dead air)"
+  trailing_silence_ms: "<60 ms (CRITICAL: final word must jump instantaneously back into word 1 on loop)"
+  forbidden:
+    - "No greetings ('Hey guys', 'Welcome back', 'Did you know')"
+    - "No excited shouting or infomercial pitch"
+    - "No slow dramatic theatrical pauses over 250 ms"
+    - "No 'Like and subscribe' or 'Follow for part 2' spoken outros"
+
+audio_mastering:
+  sample_rate_hz: 48000
+  channels: stereo           # mono centered VO + stereo foley/ambient
+  integrated_lufs: -14.0
+  true_peak_dbtp: -1.0
+  voice_eq: "High-pass 80 Hz, subtle presence boost +2 dB at 3-4 kHz, gentle de-esser at 6-8 kHz"
+  voice_compression: "3:1 ratio, fast attack 5 ms, release 60 ms so every consonant cuts cleanly on phone speakers"
+
+gemini_task_voice_prompt: >-
+  Generate a calm, deadpan, authoritative male documentary narrator voiceover in natural US English at a brisk,
+  steady ~3.2 words/second (no hype, no cheerful YouTuber energy, no greeting, no outro). Deliver every bizarre
+  or shocking fact in a completely flat, matter-of-fact clinical tone. Keep pauses between sentences ultra-tight
+  (under 120ms) and leave ZERO trailing silence at the end so the final word flows seamlessly straight back into
+  the very first word when the video loops.

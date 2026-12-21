@@ -1,0 +1,39 @@
+# Content pillar & episode tracker for Curiosity 3D.
+# Unlike serialized story channels, every Curiosity 3D Short MUST stand 100% alone for cold Shorts-feed viewers.
+# Continuity is achieved via consistent visual style, recurring voice, and themed pillars (not "Part 2" cliffhangers).
+series: "Curiosity 3D Daily Breakdowns"
+pillars:
+  - id: scale
+    name: "Crazy Scale & Lifetime Math"
+    share_pct: 25
+    benchmark: "Zack D. Films (Toenail Island 141M, Blood Vessels 158M), Kurzgesagt"
+  - id: body
+    name: "Human Body & Medical Cutaways"
+    share_pct: 30
+    benchmark: "Zack D. Films (Stitches 256M, Splinters 217M, Blown Veins 139M), Nucleus Medical Media"
+  - id: mechanics
+    name: "Everyday Hidden Designs & Mechanics"
+    share_pct: 20
+    benchmark: "Zack D. Films (McFlurry Spoon 167M), Jared Owen, Branch Education, Animagraffs"
+  - id: whatif
+    name: "What-If Survival & Extreme Physics"
+    share_pct: 15
+    benchmark: "Zack D. Films, NYK Entertain, Infographics Show, Veritasium"
+  - id: history
+    name: "Bizarre True History & Engineering"
+    share_pct: 10
+    benchmark: "Zack D. Films (Winter War 5M, Blank Round 139M), Professor Of How, TED-Ed"
+
+episodes:
+  - number: 0
+    slug: p00-lifetime-water-pilot
+    pillar: scale
+    title: "How Much Water Do You Drink In Your Life? 🤯"
+    duration_s: 23
+    status: pilot-generated
+    gemini_chat: "https://gemini.google.com/u/1/app/940a0f6a2fdcacaa"
+    summary: "Pilot test in Gemini Ultra Task Mode: 73-word 6-beat seamless loop (12 elephants / 150,000 bottles / swimming pool / dinosaur molecules), 10 rapid 3D shots, 1080x1920 30fps MP4 + custom UNDER THE LENS underscore."
+    youtube:
+      id: ""
+      url: ""
+      published: ""

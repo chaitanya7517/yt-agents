@@ -1,0 +1,75 @@
+# Channel profile - every agent reads this. Keep it short, exact, and handoff-ready.
+name: "Curiosity 3D"
+niche: "Hyper-visual 20-35 second 3D animated explainers of human body mysteries, crazy scale comparisons, everyday mechanics, survival physics, and bizarre true history"
+language: en
+audience: "Global English mobile viewers (US, UK, CA, AU, India Tier-1, 13-44) scrolling YouTube Shorts and Instagram Reels who stop for instant visual curiosity"
+promise: "One jaw-dropping 3D visual answer every day in under 30 seconds — zero fluff, rapid camera motion, seamless loop"
+made_for_kids: false
+contains_synthetic_media: true
+
+formats: [shorts, reels]   # vertical 9:16, 20-35 s; same master goes to YouTube Shorts and Instagram Reels
+
+video:
+  minutes: 0.4               # 20-30 s sweet spot (23-28 s target for >100% loop AVD)
+  fps: 30
+  width: 1080
+  height: 1920
+  crossfade: 0.0             # hard beat-synced cuts or whip transitions (no slow fades)
+  vignette: false            # keep clean minimalist studio lighting
+  style: 3d-video            # Gemini Ultra Task Mode (Omni 3D) or Blender/Hybrid 3D clips
+  crf: 20                    # crisp high-bitrate H.264 for sharp 3D textures and water/glass shaders
+
+short:
+  hook_instant: true         # Frame 1 must already be mid-action / macro visual shock
+  seamless_loop: true        # Last clause bridges grammatically & visually into Frame 1 (<80 ms trailing silence)
+  target_cut_seconds: 2.0    # New visual shift / camera angle every 1.5-2.5 seconds
+  no_outro: true             # NEVER add subscribe/like outros; they crash retention and break looping
+watermark: ""                # Clean frame; no intrusive watermark (channel brand builds via consistent 3D look + voice)
+
+image_style: >-
+  Clean stylized 3D Blender Cycles animation in the Zack D. Films visual grammar: smooth plasticine skin with soft
+  subsurface scattering, minimalist neutral-grey or soft slate-blue studio cyclorama background, crisp 3-point studio
+  and rim lighting, photorealistic water/glass/metal shaders, surgical X-ray anatomical cutaways, dynamic shallow depth
+  of field, zero visual clutter, zero text, zero watermarks, vertical 9:16.
+use_style_anchor: true
+
+music:
+  enabled: true
+  style: "Minimalist dark ambient documentary pulse (90-112 BPM ticking/sub-bass bed, low-passed under 2.5 kHz, bar-aligned seamless loop)"
+  volume: 0.14               # -22 to -26 dB relative to voiceover; never competes with narrator or foley
+  loudness: -14              # -14 LUFS integrated, -1.0 dBTP true peak
+
+subtitles:
+  font: "Montserrat ExtraBold"
+  size: 92
+  primary: "&H00FFFFFF"      # crisp white
+  accent: "&H0000E5FF"       # active spoken word highlight: bright yellow (&H00BBGGRR)
+  outline: "&H00000000"      # thick black outline (7-8 px) + subtle drop shadow
+  words_per_group: 3         # 2-3 words max per caption beat
+  margin_v: 620              # safe center-lower band (y ~1150-1300 on 1920h), clear of Shorts buttons & title
+
+youtube:
+  channel_id: ""             # filled in by: python -m ytagents connect curiosity-3d
+  token_secret: YT_TOKEN_CURIOSITY_3D
+  category_id: 27            # 27 = Education (or 28 = Science & Technology)
+  handle: ""
+
+instagram:
+  username: ""
+  user_id: ""
+  token_secret: IG_TOKEN_CURIOSITY_3D
+
+default_tags:
+  - 3d animation
+  - how it works
+  - what happens if
+  - science facts
+  - human body
+  - shorts
+  - explainer
+  - fascinating facts
+description_footer: |
+  Subscribe for one mind-blowing 3D visual breakdown every day.
+  (Visuals and audio created with AI-assisted 3D animation tools for educational visualization.)
+  #shorts #3danimation #science #facts #howitworks
+intro_chapter: "Hook"
