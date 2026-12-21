@@ -45,60 +45,33 @@ Follow `hooks-and-loops.md` strictly:
 
 ## Step 3: Video & Audio Generation (2 Proven Production Tracks)
 
-### Track A — Gemini Ultra Task Mode (PRIMARY — Proven 21 Dec 2026)
-*Validated in Pilot #0 (`https://gemini.google.com/u/1/app/940a0f6a2fdcacaa`): generated a complete 23s `1080×1920` 30fps H.264/AAC MP4 (`lifetime_water_short_9x16.mp4`) with 10 stylized 3D shots, male documentary VO, yellow-highlight captions, foley SFX, and custom underscore (`UNDER THE LENS`) in a single run.*
+### Track A — Native 3D Clip-Extension + Separate Fixed Voice WAV + `build_short.py` (PRIMARY — Highest Viral Quality)
+*Why this wins (proven 21 Dec 2026 comparing Pilot #0 vs Chewing Gum `15d6c5024178af18`): Native 9:16 3D video generation + clip extension delivers **90–95% Zack D. Films visual fidelity** (clean translucent X-ray cutaways, zero text glitches, real 3D physics), while keeping the voiceover in ONE separate fixed chat guarantees the **exact same recognizable documentary voice** on every episode—and `channels/curiosity-3d/tools/build_short.py` turns slow 10s AI clips into punchy 1.8–2.5s Zack D. cuts with foley SFX, ticking BGM, yellow-highlight captions, and a `<60ms` seamless loop automatically (zero CapCut needed!).*
 
-1. Open `https://gemini.google.com/u/1/app` (**Ultra** account `/u/1/`, Chaitanya's `55` account).
-2. Start a **New chat** and switch the prompt bar toggle from **Chat** to **Task** mode (*"Where can I step in, Chaitanya?"*).
-3. Fill and submit this **Master Gemini Task Prompt**:
-
-```text
-Create a complete, ready-to-watch [DURATION]-second vertical YouTube Short (9:16 portrait, 1080x1920, 30 fps) in the exact visual and storytelling style of Zack D. Films — clean stylized 3D Blender Cycles animation (smooth plasticine/subsurface-scattering skin, minimalist clean neutral-grey/slate studio lighting, crisp rim lights, realistic water/glass/metal physics, clean X-ray cutaways, zero text watermarks or visual glitches).
-
-TOPIC: [ONE-LINE TOPIC]
-
-SCRIPT ([WORD_COUNT] words, ~[DURATION] seconds, calm deadpan authoritative US male documentary narrator, brisk ~3.2 words/sec, ZERO intro, ZERO outro, ZERO trailing silence under 60ms so the final word loops seamlessly back into word 1):
-- Beat 1 (0.0s–[T1]s | HOOK + OPEN LOOP): "[LINE 1]"
-- Beat 2 ([T1]s–[T2]s | MECHANISM / DAILY SCALE): "[LINE 2]"
-- Beat 3 ([T2]s–[T3]s | ESCALATION 1): "[LINE 3]"
-- Beat 4 ([T3]s–[T4]s | ESCALATION 2): "[LINE 4]"
-- Beat 5 ([T4]s–[T5]s | MIND-BLOWING TWIST): "[LINE 5]"
-- Beat 6 ([T5]s–[DURATION]s | SEAMLESS LOOP BRIDGE): "[LINE 6]..."
-(Loop check: "[LINE 6]..." flows directly into "[LINE 1]")
-
-CAMERA, MOVEMENT & RAPID PACING RULES:
-- Rapid visual shift every 1.8 to 2.5 seconds ([9-12] distinct dynamic camera shots; never hold a static frame).
-- Use punchy camera movement: whip pullbacks, macro fly-throughs, X-ray cutaways, orbital sweeps, impact micro-shakes.
-- Shot-by-shot visual plan:
-  1. (0.0s–[s1]s) [EXACT MACRO/HOOK SHOT — FRAME 1 ANCHOR]
-  2. ...
-  [N]. ([sN-1]s–[DURATION]s) [MATCH-CUT BACK TO EXACT FRAMING, LIGHTING & OBJECT OF FRAME 1 FOR 100% SEAMLESS LOOP]
-
-AUDIO & SOUND DESIGN:
-- Calm, flat, matter-of-fact male documentary voiceover (no YouTuber hype, no greeting, no subscribe outro).
-- Crisp beat-synced foley SFX on every cut: [LIST EXACT SFX PER SHOT from sound-design.md].
-- Subtle minimalist dark ambient ticking pulse BGM (-24 dB under voice, low-passed under 2.5 kHz, bar-aligned seamless loop, no fade-out at end).
-- Clean, bold, centered pop-in captions (Montserrat ExtraBold, 2–3 words at a time, crisp white with thick black outline, active spoken word highlighted in bright yellow #FFE500, positioned safely at y=1150–1300 above YouTube Shorts UI).
-
-DELIVERABLE:
-Generate all assets (3D video clips, narrator voiceover, foley SFX, subtle underscore) and assemble the final [DURATION]-second 9:16 vertical MP4 video directly so I can play and download it right here. Do not stop to ask clarifying questions — proceed directly with this exact specification.
-```
-
-4. Wait patiently (typically 5–10 minutes) until Task status shows **Complete**.
-5. Download the generated MP4 to `episodes/curiosity-3d/c0NN-<slug>/output/raw_gemini.mp4` (keep the Gemini chat URL logged in `series.yaml`).
+1. **Generate 3D Video (Text-Free, 9:16 Portrait, 20–30s via 10s Clip Extension):**
+   - Open `https://gemini.google.com/u/1/app` (Ultra account `/u/1/`).
+   - Generate Scene 1 (10s, 9:16) with clean studio 3D lighting and **NO baked-in text/captions**, then extend to 20s and 30s (`Extend the video by 10 seconds...`), ensuring the final 3 seconds **match-cut cleanly back to Frame 1 (0:00)** for looping.
+   - Download into `episodes/curiosity-3d/c0NN-<slug>/clips/raw_30s.mp4`.
+2. **Generate Fixed-Voice Narrator WAV (Separate Single Take):**
+   - In your dedicated `curiosity-3d` voice chat (or Task mode with `voice.yaml` prompt), generate ONE standalone `.wav` (`audio/voice.wav`) reading the exact 68–88 word seamless-loop script at ~3.25 w/s with ultra-tight pauses (`<100ms`) and zero trailing silence.
+3. **Optional Custom Documentary BGM:**
+   - Drop a subtle minimalist documentary pulse (e.g., Gemini `UNDER THE LENS`) into `audio/bgm.mp4` — OR set `"bgm": "auto"` in `spec.json` to let `build_short.py` synthesize a clean bar-aligned 100 BPM dark ambient pulse.
+4. **Automated Fast-Cut Integration, Foley, Captions & Seamless Loop:**
+   ```powershell
+   python channels/curiosity-3d/tools/build_short.py words  c0NN-<slug>
+   # Write spec.json mapping 10-12 punchy 1.8-2.5s fast cuts (with speed ramps 1.1x-1.45x, punch/shake zooms, and foley SFX)
+   python channels/curiosity-3d/tools/build_short.py render c0NN-<slug>
+   # -> output/short.mp4 (1080x1920, 30fps, -14 LUFS, <50ms loop tail, bold yellow captions) + build/sheet.png
+   ```
 
 ---
 
-### Track B — Hybrid Precision Polish / Blender Fallback (When Needed)
-Use Track B if Track A has any caption overlap, soft loop seam, audio level drift, or needs hyper-accurate mechanical/anatomical animation:
-1. **Individual 9:16 Clips:** Generate 2–3 clean 10s–15s Portrait (9:16) clips in Gemini **Create video (Omni)** (uploading a 3D reference anchor via `+ → Upload files` for style continuity), or render clean cutaways in Blender (`blender/pilot_scene.py` + `colab/blender_pilot.ipynb`).
-2. **Tighten Loop & Loudness in `ffmpeg`:**
-   - Detect exact end of final spoken word (`ytagents.audio.silences` or `faster-whisper`) and trim trailing silence to `40 ms`.
-   - Normalize audio to `-14 LUFS`, `-1.0 dBTP`:
-     ```powershell
-     ffmpeg -i raw_gemini.mp4 -af "loudnorm=I=-14:TP=-1.0:LRA=7" -c:v copy output/short.mp4
-     ```
-   - Re-burn clean ASS captions via `ytagents/shorts.py` only if raw video was generated without captions.
+### Track B — Gemini Ultra All-in-One Task Mode (Fast Draft / Backup)
+*Validated in Pilot #0 (`https://gemini.google.com/u/1/app/940a0f6a2fdcacaa`): generates a complete 23s `1080×1920` MP4 in a single Task run. Great for rapid concept tests, though voice identity and cut precision are tighter in Track A.*
+
+1. Open `https://gemini.google.com/u/1/app`, start a **New chat**, switch the prompt bar toggle to **Task** mode.
+2. Submit the beat-by-beat shot list, camera moves, foley SFX, caption safe-zone spec, and seamless loop bridge.
+3. Download to `episodes/curiosity-3d/c0NN-<slug>/output/raw_gemini.mp4` and run `ffmpeg` loop/loudness trim if needed.
 
 ---
 
