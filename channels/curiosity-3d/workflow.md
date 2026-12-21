@@ -3,7 +3,7 @@
 This SOP is written so **any AI agent (Claude Code, Antigravity, Gemini)** can run the entire `curiosity-3d`
 channel from topic selection to published YouTube Short / Instagram Reel with zero ambiguity.
 
-Read alongside: `profile.yaml`, `style.md`, `voice.yaml`, `sound-design.md`, `hooks-and-loops.md`, `references.md`, `calendar.md`.
+Read alongside: `profile.yaml`, `style.md`, `voice.yaml`, `sound-design.md`, `hooks-and-loops.md`, `references.md`, `reference-links.md`, `instagram-strategy.md`, `calendar.md`.
 
 ---
 
