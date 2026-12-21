@@ -46,18 +46,36 @@ Channel Shorts tab: https://www.youtube.com/@JaredOwen/shorts
 
 Use these accounts with Instagram Reels outlier checks (see `instagram-strategy.md` and `channels/tinyverse-studio/workflow.md` for grid extraction) to verify viral Reels (`views >= 5× median`) and log top direct Reel URLs here as you inspect them in your logged-in browser:
 
-| Account | Platform Profile | Niche / Role |
-|---|---|---|
-| **Zack D. Films** | `https://www.instagram.com/zackdfilms/reels/` | Primary 3D viral Reels benchmark (identical master syndicated from YouTube Shorts; massive DM-share velocity) |
-| **Professor Of How** | `https://www.instagram.com/professorofhow/reels/` | Indian-team 3D science/history/tech Reels benchmark |
-| **Right To Shiksha** | `https://www.instagram.com/righttoshiksha/reels/` | High-velocity Hindi/Hinglish visual edutainment Reels |
-| **Kurzgesagt** | `https://www.instagram.com/kurzgesagt/reels/` | Absurd scale metaphors & save-heavy science Reels |
-| **The Infographics Show** | `https://www.instagram.com/theinfographicsshow/reels/` | Survival & "What If" animated Reels |
-| **Veritasium** | `https://www.instagram.com/veritasium/reels/` | Counter-intuitive physics debate hooks (huge comment-drawer looping) |
-| **AsapSCIENCE** | `https://www.instagram.com/asapscience/reels/` | Relatable human body countdown Reels |
+| Account | Platform Profile | Verified Followers | Niche / Role |
+|---|---|---|---|
+| **Zack D. Films** | `https://www.instagram.com/zackdfilms/reels/` | **11.6M** (`11,617,187`) | Primary 3D viral Reels benchmark (30M YT + 11.6M IG = 41.6M combined; massive DM-share velocity) |
+| **Professor Of How** (Kishor Naruka) | `https://www.instagram.com/professorofhow/reels/` | **5.0M** (`5,049,419`) | Indian-team 3D science/history/tech Reels benchmark (single Reels up to 153M views) |
+| **Right To Shiksha** | `https://www.instagram.com/righttoshiksha/reels/` | Multi-M | High-velocity Hindi/Hinglish visual edutainment Reels |
+| **Kurzgesagt** | `https://www.instagram.com/kurzgesagt/reels/` | Multi-M | Absurd scale metaphors & save-heavy science Reels |
+| **The Infographics Show** | `https://www.instagram.com/theinfographicsshow/reels/` | Multi-M | Survival & "What If" animated Reels |
+| **Veritasium** | `https://www.instagram.com/veritasium/reels/` | Multi-M | Counter-intuitive physics debate hooks (huge comment-drawer looping) |
+| **AsapSCIENCE** | `https://www.instagram.com/asapscience/reels/` | Multi-M | Relatable human body countdown Reels |
 
-### Logged Reference Reels (Append Direct `/reel/<shortcode>/` Links Here During Weekly Audits)
-- *(Add verified direct Instagram Reel links + view counts + hook notes here whenever an agent audits the logged-in Instagram Reels grid.)*
+### Verified Direct Instagram Reference Reels (Live-Checked 21 Dec 2026)
+
+#### Zack D. Films (`@zackdfilms` — 11.6M followers)
+| # | Views | Verified Direct Reel URL |
+|---|---:|---|
+| 1 | **9.8M** | https://www.instagram.com/reel/DhLEdMWtkcO/ |
+| 2 | **6.4M** | https://www.instagram.com/reel/DhJB8HbQ7PG/ |
+| 3 | **3.7M** | https://www.instagram.com/reel/DhL0gLRhawc/ |
+| 4 | **3.7M** | https://www.instagram.com/reel/DhJdcR8BHTB/ |
+| 5 | **2.5M** | https://www.instagram.com/reel/DhLmw9_BkhT/ |
+| 6 | **1.2M** | https://www.instagram.com/reel/DhLSOXkBXBc/ |
+| 7 | **707K** | https://www.instagram.com/reel/DhNpMqvK7v3/ |
+| 8 | **310K** | https://www.instagram.com/reel/DhN2_MPI6T4/ |
+
+#### Professor Of How (`@professorofhow` — 5.0M followers)
+| # | Views | Verified Direct Reel URL |
+|---|---:|---|
+| 9 | **153M** | https://www.instagram.com/reel/DD3iRbwvQU_/ |
+| 10 | **7.8M** | https://www.instagram.com/reel/DHcn9LkowcG/ |
+| 11 | **1.4M** | https://www.instagram.com/reel/DhMw8vjyBBm/ |
 
 ---
 
