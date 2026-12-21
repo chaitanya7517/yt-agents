@@ -39,3 +39,8 @@ our people leave at 12-16 s whatever the length, so fix the opening first. The f
 - q04 अकाल मृत्यु after ~44 h: Instagram 2,412 views (+222 since yesterday: growth has nearly stopped), reach 1,998, avg watch 20.9 s (38%), 9 shares, 15 saves.
   YouTube still only 5 views: the YouTube Short was not pushed at all (check in Studio if it is really public / not flagged).
 - No new Short since 18 Dec: 2 empty days in a row because of disk space. Free space is the blocker, not the topic.
+
+## Daily check - 21 Dec 2026, 08:15 IST (run stopped a third time: only 5.5 GB free on C:, rule is 10 GB; p02 still open)
+- q04 अकाल मृत्यु after ~3 days: Instagram 2,447 views (+35 since yesterday: finished growing), reach 2,030, avg watch 20.8 s (38%), 10 shares (0.4%), 17 saves, 77 likes. YouTube still 5 views.
+- Older Reels did not move: p01 189 (15.7 s, 1 share), q01 23 (16.0 s), q02 116 (13.2 s), q03 127 (12.3 s). YouTube: p01 178, q01 240, q02 54, q03 23. 5 subscribers.
+- No new Short since 18 Dec (3 empty days). The 24 Dec review will have only one Short made with the new rules (q04), so it can not judge them yet.
