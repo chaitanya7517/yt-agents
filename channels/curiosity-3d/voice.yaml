@@ -5,7 +5,7 @@
 
 engine: gemini-app (Task mode, Ultra account /u/1/)
 account_url: https://gemini.google.com/u/1/app
-voice_chat: https://gemini.google.com/u/1/app/a84653e8e5a9acf8   # c002 voice (Task mode) - reuse for the SAME voice
+voice_chat: https://gemini.google.com/u/1/app/6d645a02ea3c9ef0   # c003: owner picked take B = Gemini voice 'Orus' (crisp, human, slightly cinematic). Reuse this chat + ask for Orus.
 pilot_chat: https://gemini.google.com/u/1/app/940a0f6a2fdcacaa   # Pilot #0 (Lifetime Water Usage Animation, 21 Dec 2026)
 
 speaker: calm-male-documentary
