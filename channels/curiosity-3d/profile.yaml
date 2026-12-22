@@ -49,10 +49,10 @@ subtitles:
   margin_v: 620              # safe center-lower band (y ~1150-1300 on 1920h), clear of Shorts buttons & title
 
 youtube:
-  channel_id: ""             # filled in by: python -m ytagents connect curiosity-3d
+  channel_id: "UCLv3ildLQuGHj6Hvqkald7A"             # filled in by: python -m ytagents connect curiosity-3d
   token_secret: YT_TOKEN_CURIOSITY_3D
   category_id: 27            # 27 = Education (or 28 = Science & Technology)
-  handle: ""
+  handle: "@curiosity3dshorts"
 
 instagram:
   username: ""
