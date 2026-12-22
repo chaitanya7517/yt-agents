@@ -39,11 +39,11 @@ def _ts(t):
 
 
 def _words(text):
-    return [w.strip(",") for w in re.sub(r"\.\.\.", " ", text).split() if w.strip("।?,.")]
+    return [w.strip(",:“”\"") for w in re.sub(r"\.\.\.|…", " ", text).split() if w.strip("।?,.“”\"")]
 
 
-def _captions(lines, times, total):
-    """Groups of <=3 words; the word being spoken is yellow and a little bigger."""
+def _captions(lines, times, total, maxw=3, pop=False):
+    """Groups of <=maxw words; the word being spoken is yellow and a little bigger (pop = new group pops in)."""
     ev = []
     for ln, (t0, t1) in zip(lines, times):
         ws = _words(ln["text"])
@@ -57,11 +57,11 @@ def _captions(lines, times, total):
         groups, cur = [], []
         phrase_end = {len(_words(x)) for x in [""]}
         cut, n = set(), 0
-        for ph in re.split(r"\.\.\.|[,।?]", ln["text"]):
+        for ph in re.split(r"\.\.\.|…|[,।?:!]", ln["text"]):
             n += len(_words(ph)); cut.add(n)
         for j in range(len(ws)):
             cur.append(j)
-            if j + 1 in cut or len(cur) == 3:
+            if j + 1 in cut or len(cur) == maxw:
                 groups.append(cur); cur = []
         if cur:
             groups.append(cur)
@@ -69,6 +69,8 @@ def _captions(lines, times, total):
             for k in g:
                 txt = " ".join(
                     (r"{\c&H0000E5FF&\fscx112\fscy112}" + ws[j] + r"{\r}") if j == k else ws[j] for j in g)
+                if pop and k == g[0]:
+                    txt = r"{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}" + txt
                 ev.append((starts[k], starts[k + 1], "Cap", txt))
     return ev
 
@@ -99,6 +101,16 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     out = [hdr]
     if d.get("no_text"):
         return hdr                               # owner test (19 Dec): plain pictures + voice, no badge/hook/captions/end card/mark
+    if d.get("look") == "clean":
+        # owner (22 Dec, Curiosity-3D style): only the spoken words, small, 2 at a time, no badge/hook/end card
+        hdr = hdr.replace(f"Style: Cap,{FONT},{cap_size},&H00FFFFFF,&H000000FF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,7,3,2",
+                          f"Style: Cap,{FONT},{cap_size},&H00FFFFFF,&H000000FF,&H00101010,&H64000000,1,0,0,0,100,100,0,0,1,5,2,2")
+        out = [hdr]
+        if mark:
+            out.append(f"Dialogue: 0,{_ts(0)},{_ts(total + 0.6)},Mark,,0,0,0,,{mark}\n")
+        for t0, t1, st, txt in _captions(d["lines"], times, total, maxw=int(d.get("cap_words", 2)), pop=True):
+            out.append(f"Dialogue: 1,{_ts(t0)},{_ts(t1)},{st},,0,0,0,,{{\\blur0.6}}{txt}\n")
+        return "".join(out)
     end_t = times[d.get("end_from_line", len(times) - 1)][0]
     out.append(f"Dialogue: 2,{_ts(0)},{_ts(end_t)},Badge,,0,0,0,,{d['badge']}\n")
     if d.get("hook_text"):
@@ -135,6 +147,46 @@ def missing_asks(d):
     return out
 
 
+def _cuts(vid, out, frames, cuts, sp=1.0):
+    """Curiosity-style fast cuts: the line is split into ~1.2 s pieces taken from different moments of one clip,
+    every second piece pushed in (punch). cuts = "auto" or a list of start seconds inside the clip."""
+    clen = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(vid)],
+                                capture_output=True, text=True).stdout or 8)
+    n = max(1, round(frames / FPS / 1.2)) if cuts == "auto" else len(cuts)
+    offs = cuts if cuts != "auto" else [round(0.2 + k * max(0.0, clen - 1.6) / max(1, n - 1), 2) for k in range(n)]
+    if cuts == "auto" and n == 1:
+        offs = [0.3]
+    seg, parts = [frames // n + (1 if k < frames % n else 0) for k in range(n)], []
+    for k, (off, nf) in enumerate(zip(offs, seg)):
+        z = 1.0 if k % 2 == 0 else 1.18
+        pk = out.with_name(out.stem + f"_c{k}.mp4")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{off}", "-i", str(vid), "-an", "-vf",
+                        f"setpts=PTS/{sp},scale={W}*{z}:{H}*{z}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
+                        f"zoompan=z='1+0.0015*on':d=1:s={W}x{H}:fps={FPS},tpad=stop_mode=clone:stop_duration=60,format=yuv420p",
+                        "-frames:v", str(nf), "-c:v", "libx264", "-preset", "veryfast", "-crf", "15", str(pk)], check=True)
+        parts.append(pk)
+    lst = out.with_suffix(".txt"); lst.write_text("".join(f"file '{x.name}'\n" for x in parts), encoding="utf-8")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(out)], check=True)
+
+
+def _still_cuts(img, out, frames):
+    n = max(1, round(frames / FPS / 1.1))
+    seg = [frames // n + (1 if k < frames % n else 0) for k in range(n)]
+    looks = [(1.00, 1.10, 0.5, 0.5), (1.32, 1.40, 0.5, 0.42), (1.15, 1.22, 0.35, 0.5), (1.40, 1.30, 0.62, 0.45)]
+    parts = []
+    for k, nf in enumerate(seg):
+        z0, z1, cx, cy = looks[k % len(looks)]
+        pk = out.with_name(out.stem + f"_s{k}.mp4")
+        z = f"{z0}+({z1 - z0})*on/{max(1, nf - 1)}"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", str(img), "-vf",
+                        f"scale={W * 2}:{H * 2}:force_original_aspect_ratio=increase,crop={W * 2}:{H * 2},"
+                        f"zoompan=z='{z}':x='(iw-iw/zoom)*{cx}':y='(ih-ih/zoom)*{cy}':d=1:s={W}x{H}:fps={FPS},format=yuv420p",
+                        "-frames:v", str(nf), "-c:v", "libx264", "-preset", "veryfast", "-crf", "15", str(pk)], check=True)
+        parts.append(pk)
+    lst = out.with_suffix(".txt"); lst.write_text("".join(f"file '{x.name}'\n" for x in parts), encoding="utf-8")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(out)], check=True)
+
+
 def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, detail_span=0.07, push=0.07):
     from .config import profile
     from . import audio, living   # OpenCV/numpy only needed for rendering, not for publishing
@@ -167,6 +219,11 @@ def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, deta
                  "stream=nb_read_packets", "-of", "csv=p=0", str(out)], capture_output=True, text=True).stdout or 0) != frames):
             # fill the frame, optional "speed" (<1 = slower), hold the last frame if the clip is shorter than the line
             sp = float(ln.get("speed", 1.0))
+            if ln.get("cuts"):
+                _cuts(vid, out, frames, ln["cuts"], sp)
+                print(f"  clip {i + 1}/{len(d['lines'])} {ln['img']} (video, cuts) {frames / FPS:.1f}s")
+                lst.append(f"file '{out.as_posix()}'")
+                continue
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(vid), "-an", "-vf",
                             f"setpts=PTS/{sp},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
                             f"tpad=stop_mode=clone:stop_duration=60,format=yuv420p", "-frames:v", str(frames),
@@ -174,6 +231,10 @@ def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, deta
             print(f"  clip {i + 1}/{len(d['lines'])} {ln['img']} (video) {frames / FPS:.1f}s")
         elif vid.exists():
             pass
+        elif ln.get("cuts"):
+            # still picture, Curiosity-style: ~1.1 s pieces, each a different framing (wide push / close punch / pan)
+            _still_cuts(img, out, frames)
+            print(f"  clip {i + 1}/{len(d['lines'])} {ln['img']} (still, cuts) {frames / FPS:.1f}s")
         elif redo or not out.exists() or int(subprocess.run(
                 ["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v", "-show_entries",
                  "stream=nb_read_packets", "-of", "csv=p=0", str(out)], capture_output=True, text=True).stdout or 0) != frames:
@@ -190,7 +251,8 @@ def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, deta
     # relative paths (ffmpeg runs in ROOT): a Windows "C:" inside the filter breaks ffmpeg's option parser
     fonts = (ROOT / "assets" / "fonts").relative_to(ROOT).as_posix()
     ass = (e / "build" / "short.ass").relative_to(ROOT).as_posix()
-    dur = total + 0.6
+    loop = bool(d.get("loop"))                   # loop ending: no tail, no fade, end flows straight into frame 1
+    dur = total + (0.05 if loop else 0.6)
     music = d.get("music")                       # optional music file (relative to the episode folder)
     whoosh = d.get("whoosh")                     # optional: line numbers (1-based) that get a soft whoosh, or "all"
     if xf:
@@ -243,7 +305,7 @@ def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, deta
         # soft low drone under the voice (no copyrighted music)
         bed = (f"anoisesrc=color=brown:amplitude=0.5:d={dur},lowpass=f=180,volume=0.05[n];"
                f"sine=f=55:d={dur},volume=0.025[s];"
-               f"[n][s]amix=inputs=2,afade=t=in:d=1.5,afade=t=out:st={dur - 1.5}:d=1.5[bed];")
+               f"[n][s]amix=inputs=2" + ("" if loop else f",afade=t=in:d=1.5,afade=t=out:st={dur - 1.5}:d=1.5") + "[bed];")
     sfx, mix_n = "", 2
     if whoosh:
         pick = range(2, len(starts) + 1) if whoosh == "all" else [int(x) for x in whoosh]
@@ -259,7 +321,7 @@ def build(channel, ep, energy=0.0, embers=24, redo=False, detail_zoom=1.12, deta
             mix_n = 3
     # optional "voice_fx": extra ffmpeg audio filters for the voice only (warmth EQ, compression, light echo)
     vfx = ("," + d["voice_fx"]) if d.get("voice_fx") else ""
-    fc = (vchain + f"[{ai}:a]aresample=48000{vfx},apad=pad_dur=0.6" + ("[vo0];" if music else "[vo];") + bed + sfx
+    fc = (vchain + f"[{ai}:a]aresample=48000{vfx},apad=pad_dur=" + ("0.05" if loop else "0.6") + ("[vo0];" if music else "[vo];") + bed + sfx
           + "[vo][bed]" + ("[sfx]" if sfx else "")
           + f"amix=inputs={mix_n}:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]")
     if "[{P}:v]" in fc:                          # pillar picture = last input
