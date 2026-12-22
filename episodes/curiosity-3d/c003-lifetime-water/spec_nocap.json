@@ -1,0 +1,154 @@
+{
+ "voice": "audio/voice.wav",
+ "trim_tail_ms": 40,
+ "clip_audio": true,
+ "clip_audio_volume": 0.6,
+ "sfx_volume": 0.0,
+ "bgm": "auto",
+ "bgm_volume": 0.06,
+ "caption": {
+  "font": "Arial Black",
+  "size": 96,
+  "margin_v": 620,
+  "enabled": false
+ },
+ "shots": [
+  {
+   "start": 0.0,
+   "src": "clips/w1_drop.mp4",
+   "from": 0.6,
+   "speed": 1.2,
+   "zoom": "tight"
+  },
+  {
+   "start": 1.3,
+   "src": "clips/w1_drop.mp4",
+   "from": 3.4,
+   "speed": 1.3,
+   "zoom": "punch"
+  },
+  {
+   "start": 2.5,
+   "src": "clips/w1_drop.mp4",
+   "from": 6.6,
+   "speed": 1.0,
+   "zoom": "none",
+   "cx": 0.72
+  },
+  {
+   "start": 4.24,
+   "src": "clips/w2_bottles.mp4",
+   "from": 0.6,
+   "speed": 1.0,
+   "zoom": "tight",
+   "cx": 0.45
+  },
+  {
+   "start": 5.62,
+   "src": "clips/w2_bottles.mp4",
+   "from": 2.6,
+   "speed": 1.2,
+   "zoom": "shake",
+   "audio_gain": 1.2
+  },
+  {
+   "start": 6.95,
+   "src": "clips/w3_elephants.mp4",
+   "from": 2.3,
+   "speed": 1.2,
+   "zoom": "none",
+   "cx": 0.3
+  },
+  {
+   "start": 7.56,
+   "src": "clips/w3_elephants.mp4",
+   "from": 3.2,
+   "speed": 1.2,
+   "zoom": "punch",
+   "cx": 0.78
+  },
+  {
+   "start": 8.8,
+   "src": "clips/w4_bedroom.mp4",
+   "from": 0.0,
+   "speed": 1.3,
+   "zoom": "punch"
+  },
+  {
+   "start": 9.62,
+   "src": "clips/w4_bedroom.mp4",
+   "from": 2.0,
+   "speed": 1.3,
+   "zoom": "none",
+   "cx": 0.55
+  },
+  {
+   "start": 10.44,
+   "src": "clips/w4_bedroom.mp4",
+   "from": 6.2,
+   "speed": 1.2,
+   "zoom": "none",
+   "cx": 0.45
+  },
+  {
+   "start": 11.34,
+   "src": "clips/w5_body.mp4",
+   "from": 0.5,
+   "speed": 1.0,
+   "zoom": "tight"
+  },
+  {
+   "start": 12.58,
+   "src": "clips/w5_body.mp4",
+   "from": 2.0,
+   "speed": 1.0,
+   "zoom": "punch"
+  },
+  {
+   "start": 13.9,
+   "src": "clips/w5_body.mp4",
+   "from": 4.8,
+   "speed": 1.4,
+   "zoom": "none"
+  },
+  {
+   "start": 14.8,
+   "src": "clips/w5_body.mp4",
+   "from": 6.4,
+   "speed": 1.2,
+   "zoom": "punch"
+  },
+  {
+   "start": 16.0,
+   "src": "clips/w6_dino.mp4",
+   "from": 1.4,
+   "speed": 1.0,
+   "zoom": "none",
+   "cx": 0.68
+  },
+  {
+   "start": 17.1,
+   "src": "clips/w6_dino.mp4",
+   "from": 4.8,
+   "speed": 1.0,
+   "zoom": "punch",
+   "cx": 0.45
+  },
+  {
+   "start": 17.94,
+   "src": "clips/w6_dino.mp4",
+   "from": 6.4,
+   "speed": 1.0,
+   "zoom": "none",
+   "cx": 0.5
+  },
+  {
+   "start": 18.68,
+   "src": "clips/w7_glass.mp4",
+   "from": 5.0,
+   "speed": 1.2,
+   "zoom": "tight"
+  }
+ ],
+ "out": "output/short_nocaptions.mp4"
+}

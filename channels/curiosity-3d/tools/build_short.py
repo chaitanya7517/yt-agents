@@ -420,7 +420,7 @@ def render(ep: Path):
 
     # 4. Final audio-visual integration: crisp VO + layered foley + low-passed BGM -> -14 LUFS, zero loop fade!
     fc = (
-        f"[0:v]subtitles=captions.ass:shaping=complex[v];"
+        (f"[0:v]subtitles=captions.ass:shaping=complex[v];" if spec.get("caption", {}).get("enabled", True) else "[0:v]null[v];") +
         f"[1:a]atrim={v_start:.3f}:{v_end:.3f},asetpts=PTS-STARTPTS,"
         f"highpass=f=80,equalizer=f=3500:t=q:w=1.2:g=2.0,acompressor=threshold=-16dB:ratio=3:attack=5:release=60[vo];"
         f"[2:a]atrim=0:{length:.3f},asetpts=PTS-STARTPTS,volume={sfx_vol:.3f}[sfx];"
@@ -431,7 +431,7 @@ def render(ep: Path):
         f"loudnorm=I=-14:TP=-1.0:LRA=7[a]"
     )
 
-    final_mp4 = ep / "output" / "short.mp4"
+    final_mp4 = ep / spec.get("out", "output/short.mp4")
     run([
         "ffmpeg", "-y", "-v", "error",
         "-f", "concat", "-safe", "0", "-i", "list.txt",
