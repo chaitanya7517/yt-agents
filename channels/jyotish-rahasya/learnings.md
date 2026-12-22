@@ -44,3 +44,9 @@ our people leave at 12-16 s whatever the length, so fix the opening first. The f
 - q04 अकाल मृत्यु after ~3 days: Instagram 2,447 views (+35 since yesterday: finished growing), reach 2,030, avg watch 20.8 s (38%), 10 shares (0.4%), 17 saves, 77 likes. YouTube still 5 views.
 - Older Reels did not move: p01 189 (15.7 s, 1 share), q01 23 (16.0 s), q02 116 (13.2 s), q03 127 (12.3 s). YouTube: p01 178, q01 240, q02 54, q03 23. 5 subscribers.
 - No new Short since 18 Dec (3 empty days). The 24 Dec review will have only one Short made with the new rules (q04), so it can not judge them yet.
+
+## Daily check - 22 Dec 2026, 08:20 IST (run stopped a fourth time: only 5.1 GB free on C:, rule is 10 GB; p02 still open)
+- q04 अकाल मृत्यु after ~4 days: Instagram 2,478 views (+31), reach 2,060, avg watch 20.7 s (38%), 10 shares (0.4%), 17 saves, 77 likes. YouTube still 5 views.
+- Older Reels and YouTube Shorts unchanged (YouTube total 503 views, 5 subscribers).
+- Space seen in the repo: episodes/ 14 GB (hindi-horror 6.6, untold-narak 4.2, jyotish 1.7) and .claude/worktrees 9.6 GB. The owner must free space; Claude deletes nothing.
+- 4 empty days (19-22 Dec). The 24 Dec review still has only q04 under the new rules.
