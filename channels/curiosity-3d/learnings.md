@@ -38,3 +38,13 @@ Auditing our earlier channels (`untold-narak`, `jyotish-rahasya`, `tinyverse-stu
 - Veo's own foley (kept via `clip_audio: true`) sounds far more real than the synthesized SFX; no stray speech found.
 - Gemini Task voice left 0.6-1.1 s pauses between sentences: cut every gap to ~0.2 s -> 24.8 s became 20.1 s.
 - ElevenLabs workspace is out of credits (22 Dec), so voice came from Gemini.
+
+## c003 lifetime water - 22 Dec 2026 (owner feedback on c002 applied)
+- Owner did not like c002: wants EVERY shot a close-up/macro, cut to ~1-1.5 s pieces of 8-10 s clips. Prompts now say
+  "shot almost entirely in extreme close-ups and macro, subject in the centre third" -> Veo gave photoreal macro water,
+  bottles, scale, flooding bedroom, T-rex drip -> glass match cut. 18 cuts in 18.7 s.
+- Voice: asked Gemini Task for TWO takes with different voices and directions (stress numbers, low tone on the twist,
+  open last line). Take A (warm deep storyteller) came out tight (pauses <0.2 s) - no trimming needed.
+- Whisper splits "73,000" into "73" + ",000": merge them in words.json before rendering captions.
+- After ~10 generations + a page reload storm Google showed a "sorry/unusual traffic" page and refused uploads:
+  reuse the open Gemini tabs (in-app New chat), do not open many fresh tabs at once.
