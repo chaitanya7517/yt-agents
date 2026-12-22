@@ -331,6 +331,7 @@ def render(ep: Path):
     # 1. Cut, speed-ramp, and apply punchy camera framing to each 3D shot
     shots = sorted(spec["shots"], key=lambda x: x["start"])
     parts = []
+    aparts = []
     sfx_events = list(spec.get("sfx", []))
     for k, sh in enumerate(shots):
         t_start = float(sh["start"])
@@ -342,23 +343,27 @@ def render(ep: Path):
         speed = float(sh.get("speed", 1.0))
         # Dynamic framing / subtle punch zoom to break up flat AI shots
         zoom_mode = sh.get("zoom", "none")
+        cx = float(sh.get("cx", 0.5))
+        xo = f"(iw-ow)*{cx:.3f}"
         vf_chain = [
             f"setpts=(PTS-STARTPTS)/{speed:.4f}",
             f"fps={FPS}",
         ]
         if zoom_mode == "punch":
-            vf_chain.append(f"scale={int(W*1.12)}:{int(H*1.12)}:force_original_aspect_ratio=increase,crop={W}:{H}")
+            vf_chain.append(f"scale={int(W*1.12)}:{int(H*1.12)}:force_original_aspect_ratio=increase,crop={W}:{H}:{xo}")
         elif zoom_mode == "tight":
-            vf_chain.append(f"scale={int(W*1.22)}:{int(H*1.22)}:force_original_aspect_ratio=increase,crop={W}:{H}")
+            vf_chain.append(f"scale={int(W*1.22)}:{int(H*1.22)}:force_original_aspect_ratio=increase,crop={W}:{H}:{xo}")
         elif zoom_mode == "shake":
             # Crisp 3-frame damped impact shake on reveal cuts
             vf_chain.append(
                 f"scale={int(W*1.08)}:{int(H*1.08)}:force_original_aspect_ratio=increase,"
-                f"crop={W}:{H}:(iw-ow)/2+if(lt(t,0.18),14*sin(t*75)*(1-t/0.18),0):"
-                f"(ih-oh)/2+if(lt(t,0.18),10*cos(t*90)*(1-t/0.18),0)"
+                f"crop={W}:{H}:{xo}+if(lt(t\\,0.18)\\,14*sin(t*75)*(1-t/0.18)\\,0):"
+                f"(ih-oh)/2+if(lt(t\\,0.18)\\,10*cos(t*90)*(1-t/0.18)\\,0)"
             )
         else:
-            vf_chain.append(f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}")
+            vf_chain.append(f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}:{xo}")
+        if spec.get("sharpen", True):
+            vf_chain.append("unsharp=5:5:0.6:5:5:0.0")
         vf_chain.extend(["setsar=1", "format=yuv420p"])
 
         run([
@@ -370,6 +375,17 @@ def render(ep: Path):
             str(out),
         ])
         parts.append(out)
+        if spec.get("clip_audio"):
+            aout = b / f"shot{k:02d}.wav"
+            tempo = min(2.0, max(0.5, speed))
+            gain = float(sh.get("audio_gain", 1.0))
+            run([
+                "ffmpeg", "-y", "-v", "error",
+                "-ss", f"{from_s:.3f}", "-i", str(src),
+                "-af", f"aresample={SR},atempo={tempo:.4f},volume={gain:.3f},apad",
+                "-t", f"{dur:.3f}", "-ac", "2", "-ar", str(SR), str(aout),
+            ])
+            aparts.append(aout)
         if sh.get("sfx"):
             sfx_events.append({"t": t_start, "kind": sh["sfx"], "gain": float(sh.get("sfx_gain", 1.0))})
 
@@ -381,6 +397,16 @@ def render(ep: Path):
     # 3. SFX & BGM tracks
     sfx_wav = b / "sfx.wav"
     synth_sfx_track(length, sfx_events, sfx_wav)
+    foley_wav = b / "foley.wav"
+    if aparts:
+        # 15 ms fades at every cut so the real clip sounds never click
+        (b / "alist.txt").write_text("".join(f"file '{p.as_posix()}'\n" for p in aparts), encoding="utf-8")
+        run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", "alist.txt",
+             "-af", f"atrim=0:{length:.3f}", "-ar", str(SR), "-ac", "2", str(foley_wav)], cwd=b)
+    else:
+        run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", f"anullsrc=r={SR}:cl=stereo",
+             "-t", f"{length:.3f}", str(foley_wav)])
+    foley_vol = float(spec.get("clip_audio_volume", 0.55))
 
     bgm_spec = spec.get("bgm", "auto")
     if bgm_spec and bgm_spec != "auto" and (ep / bgm_spec).exists():
@@ -400,7 +426,8 @@ def render(ep: Path):
         f"[2:a]atrim=0:{length:.3f},asetpts=PTS-STARTPTS,volume={sfx_vol:.3f}[sfx];"
         f"[3:a]aloop=loop=-1:size=2000000000,atrim=0:{length:.3f},asetpts=PTS-STARTPTS,"
         f"lowpass=f=2200,volume={bgm_vol:.3f}[bgm];"
-        f"[vo][sfx][bgm]amix=inputs=3:duration=first:dropout_transition=0:normalize=0,"
+        f"[4:a]atrim=0:{length:.3f},asetpts=PTS-STARTPTS,highpass=f=40,volume={foley_vol:.3f}[fol];"
+        f"[vo][sfx][bgm][fol]amix=inputs=4:duration=first:dropout_transition=0:normalize=0,"
         f"loudnorm=I=-14:TP=-1.0:LRA=7[a]"
     )
 
@@ -411,6 +438,7 @@ def render(ep: Path):
         "-i", str(voice),
         "-i", str(sfx_wav),
         "-i", str(bgm_path),
+        "-i", str(foley_wav),
         "-filter_complex", fc,
         "-map", "[v]", "-map", "[a]",
         "-t", f"{length:.3f}",

@@ -28,3 +28,13 @@ Auditing our earlier channels (`untold-narak`, `jyotish-rahasya`, `tinyverse-stu
 - **Result:** Gemini Task mode autonomously generated and assembled `lifetime_water_short_9x16.mp4` (`0:23`, `1080×1920`, `30 fps`, H.264/AAC) plus a separate custom documentary underscore track (`UNDER THE LENS`) in **one single Task run** with zero clarifying interruptions and zero quota errors.
 - **Visual Observation (Frame 1):** Opening frame nailed the exact Zack D. Films studio look — macro translucent blue water droplet hanging on a clear glass rim with a smooth subsurface-scattered 3D human softly blurred in a clean neutral studio background.
 - **Next Check:** Owner reviews full 23s playback (motion smoothness, voice cadence, foley clarity, exact loop seam, caption safe zone) and logs any prompt refinements here before launching Episodes `c001`–`c010`.
+
+
+## c002 two magnets - 22 Dec 2026 (first Track A build)
+- Reference measured (Zack D. "How Stitches Work", 256M): ~2.7 words/s, frame 1 already shows the problem, the process
+  visibly moves on with every sentence (~2 s), crisp foley, very quiet music.
+- 5 Veo clips made IN PARALLEL (one Gemini Ultra chat per clip, ~2 min total). Veo ignores "9:16" in the prompt and gives
+  1280x720 with its own foley; center-crop (`cx` per shot) works because subjects sit in the middle, but it is soft (2.7x up).
+- Veo's own foley (kept via `clip_audio: true`) sounds far more real than the synthesized SFX; no stray speech found.
+- Gemini Task voice left 0.6-1.1 s pauses between sentences: cut every gap to ~0.2 s -> 24.8 s became 20.1 s.
+- ElevenLabs workspace is out of credits (22 Dec), so voice came from Gemini.
