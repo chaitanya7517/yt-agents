@@ -105,7 +105,12 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         # owner (22 Dec, Curiosity-3D style): only the spoken words, small, 2 at a time, no badge/hook/end card
         hdr = hdr.replace(f"Style: Cap,{FONT},{cap_size},&H00FFFFFF,&H000000FF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,7,3,2",
                           f"Style: Cap,{FONT},{cap_size},&H00FFFFFF,&H000000FF,&H00101010,&H64000000,1,0,0,0,100,100,0,0,1,5,2,2")
+        if d.get("tag"):
+            # small series label at the top (e.g. "दिन 1/30"), soft dark pill
+            hdr = hdr.replace("\n[Events]", f"Style: Tag,{FONT},52,&H00FFFFFF,&H000000FF,&H8C000000,&H8C000000,1,0,0,0,100,100,0,0,3,14,0,8,60,60,150,1\n\n[Events]")
         out = [hdr]
+        if d.get("tag"):
+            out.append(f"Dialogue: 2,{_ts(0)},{_ts(total + 0.6)},Tag,,0,0,0,,{d['tag']}\n")
         if mark:
             out.append(f"Dialogue: 0,{_ts(0)},{_ts(total + 0.6)},Mark,,0,0,0,,{mark}\n")
         for t0, t1, st, txt in _captions(d["lines"], times, total, maxw=int(d.get("cap_words", 2)), pop=True):
