@@ -7,3 +7,4 @@
 - Audio: Gemini Puck (voice chat f333ef4985df1398), tightened x1.16, 33.1 s; -16.1 LUFS. Video 1080x1920 h264, 33.2 s.
 - Text in the Instagram safe zone (cap_margin 700, title at 340), no watermark, no tag.
 - Verdict: PASS. Instagram only (owner 23 Dec: YouTube not a focus). Post 24 Dec 18:30 IST (best hour; one Reel per day).
+- Posted 23 Dec 2026 ~23:00 IST on owner's request: Instagram TRIAL Reel (MANUAL, non-followers only) https://www.instagram.com/reel/DhTIDkQBKwm/ (media 18151409089594035, comment 17985509165982257) + YouTube public https://youtube.com/shorts/SSoRiPtNTr8 . The 24 Dec 18:30 task was disabled.
