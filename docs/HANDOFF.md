@@ -5,6 +5,8 @@
 Owner: Chaitanya. Talk in Hindi/Hinglish. Repo: github.com/chaitanya7517/yt-agents (public).
 Laptop: Windows, repo at `C:\Users\chaitanya nalawade\yt-agents`; owner runs commands (no shell for Claude there).
 Secrets only in the laptop `.env` - never ask for, print or commit tokens. Owner approves before every post.
+GPT (23 Dec 2026): `ytagents/gpt.py` calls gpt-6.2-astra on the owner's Azure endpoint (key `OPENAI_API_KEY`, Azure-only).
+`gpt.text()` / `gpt.json_answer()` work like `llm.text()` / `llm.json_answer()`; test with `python -m ytagents gpt-check`.
 
 ## The 3 channels (state on 9 Dec 2026)
 | Channel | Where | Format | Voice | Last post |

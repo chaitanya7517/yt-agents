@@ -101,6 +101,7 @@ def main(argv=None):
     s.add_argument("--caption-file", help="text file with the caption (default: title + description from release/meta.json)")
     s = sub.add_parser("yt-check", help="check the YouTube token works for a channel")
     s.add_argument("channel")
+    sub.add_parser("gpt-check", help="check the Azure OpenAI key + model (GPT_MODEL, default gpt-6.2-astra) work")
     s = sub.add_parser("series", help="Series tracker: what was in the last episode, what was promised, poll votes")
     s.add_argument("channel")
     s.add_argument("--count-votes", action="store_true", help="read comments on the last episode and count 1/2 votes")
@@ -203,6 +204,11 @@ def main(argv=None):
         set_env(ROOT / ".env", {name: tok})
         print(f"\nSaved {name} into .env (never paste it in chats).\n"
               f"For GitHub Actions also add it under Settings -> Secrets -> Actions with the name {name}.")
+        return
+    if a.cmd == "gpt-check":
+        from . import gpt
+        m, reply, tokens = gpt.check()
+        print(f"OK: {m} at {gpt.endpoint()} replied {reply!r} ({tokens} tokens)")
         return
     if a.cmd == "yt-check":
         from .youtube import YouTube
