@@ -5,7 +5,7 @@
  "badge": "",
  "end_text": "",
  "cap_size": 76,
- "cap_margin": 360,
+ "cap_margin": 700,
  "whoosh": "all",
  "detail_zoom": 1.05,
  "push": 0.035,
@@ -146,5 +146,10 @@
    36.94
   ]
  ],
- "duration": 36.999792
+ "duration": 36.999792,
+ "tag_margin": 250,
+ "mark_margin": 630,
+ "top_text": "एक भगवान के तीन मुख क्यों?",
+ "top_margin": 340,
+ "top_to": 2.5
 }

@@ -207,3 +207,9 @@
 - N01 "नरक की सैर 1: वैतरणी" made from one Gemini (Veo) portrait clip + Puck voice. Owner: "not looking realistic, I want pure image, great quality" - PAUSED, not posted.
 - Veo in the Gemini app: pick Portrait (9:16) in the bar under the prompt, or it comes 1280x720 landscape. Clip = 10 s, 720x1280, with its own sound.
 - Series "अगले जन्म में क्या बनोगे?" (GP ch. V, animal rebirths only; disability lines left out) is the focus: 1/4 posted 19 Dec ~11:40, 2-4 at 17:00 / 21:00 / next morning.
+
+## Text safe zone (23 Dec 2026, owner's reference reel)
+- Instagram hides the top ~12%, the bottom ~22% (name, caption, music) and the right edge (like/share icons).
+- e04-e06 put the captions (cap_margin 360) and the channel name in that bottom zone, so they were covered on phones.
+- From e07, every clean-look short.json uses: "tag_margin": 250, "cap_margin": 700, "mark_margin": 630,
+  plus "top_text" (the title question) for the first 2.5 s at "top_margin": 340.

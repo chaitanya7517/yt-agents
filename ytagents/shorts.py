@@ -107,10 +107,17 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                           f"Style: Cap,{FONT},{cap_size},&H00FFFFFF,&H000000FF,&H00101010,&H64000000,1,0,0,0,100,100,0,0,1,5,2,2")
         if d.get("tag"):
             # small series label at the top (e.g. "दिन 1/30"), soft dark pill
-            hdr = hdr.replace("\n[Events]", f"Style: Tag,{FONT},52,&H00FFFFFF,&H000000FF,&H8C000000,&H8C000000,1,0,0,0,100,100,0,0,3,14,0,8,60,60,150,1\n\n[Events]")
+            hdr = hdr.replace("\n[Events]", f"Style: Tag,{FONT},52,&H00FFFFFF,&H000000FF,&H8C000000,&H8C000000,1,0,0,0,100,100,0,0,3,14,0,8,60,60,{int(d.get('tag_margin', 150))},1\n\n[Events]")
+        if d.get("top_text"):
+            # optional headline in the top safe box for the first seconds (Instagram safe-zone template)
+            hdr = hdr.replace("\n[Events]", f"Style: Top,{FONT},{int(d.get('top_size', 78))},&H0000E5FF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,6,3,8,90,90,{int(d.get('top_margin', 360))},1\n\n[Events]")
+        if d.get("mark_margin") is not None:
+            hdr = re.sub(r"(Style: Mark,[^\n]*,)\d+(,1\n)", lambda m: f"{m.group(1)}{int(d['mark_margin'])}{m.group(2)}", hdr)
         out = [hdr]
         if d.get("tag"):
             out.append(f"Dialogue: 2,{_ts(0)},{_ts(total + 0.6)},Tag,,0,0,0,,{d['tag']}\n")
+        if d.get("top_text"):
+            out.append(f"Dialogue: 3,{_ts(0)},{_ts(float(d.get('top_to', 2.5)))},Top,,0,0,0,,{{\\q0\\fad(0,200)}}{d['top_text']}\n")
         if mark:
             out.append(f"Dialogue: 0,{_ts(0)},{_ts(total + 0.6)},Mark,,0,0,0,,{mark}\n")
         for t0, t1, st, txt in _captions(d["lines"], times, total, maxw=int(d.get("cap_words", 2)), pop=True):
