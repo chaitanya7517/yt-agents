@@ -1,0 +1,254 @@
+{
+ "voice": "audio/voice_padded.wav",
+ "voice_start": 0.0,
+ "voice_end": 34.6,
+ "clip_audio": true,
+ "clip_audio_volume": 0.6,
+ "sfx_volume": 0.5,
+ "bgm": "auto",
+ "bgm_volume": 0.06,
+ "caption": {
+  "font": "Arial Black",
+  "size": 96,
+  "margin_v": 620
+ },
+ "sfx": [
+  {
+   "t": 29.85,
+   "kind": "whoosh",
+   "gain": 0.8
+  },
+  {
+   "t": 30.05,
+   "kind": "subdrop",
+   "gain": 0.7
+  }
+ ],
+ "shots": [
+  {
+   "start": 0.0,
+   "src": "clips/v1_stairs.mp4",
+   "from": 2.0,
+   "speed": 1.2,
+   "zoom": "tight"
+  },
+  {
+   "start": 0.95,
+   "src": "clips/v1_stairs.mp4",
+   "from": 4.6,
+   "speed": 1.0,
+   "zoom": "punch"
+  },
+  {
+   "start": 1.9,
+   "src": "clips/v2_xray.mp4",
+   "from": 2.0,
+   "speed": 1.2,
+   "zoom": "none"
+  },
+  {
+   "start": 2.62,
+   "src": "clips/v2_xray.mp4",
+   "from": 6.0,
+   "speed": 1.0,
+   "zoom": "punch"
+  },
+  {
+   "start": 3.22,
+   "src": "clips/v3_tear.mp4",
+   "from": 0.5,
+   "speed": 1.0,
+   "zoom": "tight"
+  },
+  {
+   "start": 4.4,
+   "src": "clips/v3_tear.mp4",
+   "from": 3.0,
+   "speed": 1.0,
+   "zoom": "none"
+  },
+  {
+   "start": 5.3,
+   "src": "clips/v3_tear.mp4",
+   "from": 5.4,
+   "speed": 1.0,
+   "zoom": "punch"
+  },
+  {
+   "start": 6.5,
+   "src": "clips/v3_tear.mp4",
+   "from": 6.8,
+   "speed": 1.0,
+   "zoom": "shake"
+  },
+  {
+   "start": 7.6,
+   "src": "clips/v3_tear.mp4",
+   "from": 8.0,
+   "speed": 1.0,
+   "zoom": "tight"
+  },
+  {
+   "start": 9.16,
+   "src": "clips/v4_immune.mp4",
+   "from": 0.3,
+   "speed": 1.2,
+   "zoom": "none"
+  },
+  {
+   "start": 10.2,
+   "src": "clips/v4_immune.mp4",
+   "from": 2.6,
+   "speed": 1.0,
+   "zoom": "tight"
+  },
+  {
+   "start": 11.1,
+   "src": "clips/v4_immune.mp4",
+   "from": 6.0,
+   "speed": 1.0,
+   "zoom": "punch"
+  },
+  {
+   "start": 12.0,
+   "src": "clips/v4_immune.mp4",
+   "from": 8.4,
+   "speed": 1.0,
+   "zoom": "none"
+  },
+  {
+   "start": 12.86,
+   "src": "clips/v5_nerve.mp4",
+   "from": 1.0,
+   "speed": 1.2,
+   "zoom": "tight"
+  },
+  {
+   "start": 13.86,
+   "src": "clips/v5_nerve.mp4",
+   "from": 5.6,
+   "speed": 1.0,
+   "zoom": "punch"
+  },
+  {
+   "start": 14.8,
+   "src": "clips/v5_nerve.mp4",
+   "from": 8.0,
+   "speed": 1.0,
+   "zoom": "shake"
+  },
+  {
+   "start": 15.84,
+   "src": "clips/v2_xray.mp4",
+   "from": 6.6,
+   "speed": 1.0,
+   "zoom": "none"
+  },
+  {
+   "start": 16.78,
+   "src": "clips/v1_stairs.mp4",
+   "from": 0.6,
+   "speed": 1.0,
+   "zoom": "tight"
+  },
+  {
+   "start": 17.8,
+   "src": "clips/v1_stairs.mp4",
+   "from": 6.4,
+   "speed": 1.0,
+   "zoom": "punch"
+  },
+  {
+   "start": 18.82,
+   "src": "clips/v6_lactic.mp4",
+   "from": 0.5,
+   "speed": 1.0,
+   "zoom": "none"
+  },
+  {
+   "start": 19.7,
+   "src": "clips/v6_lactic.mp4",
+   "from": 2.5,
+   "speed": 1.0,
+   "zoom": "tight"
+  },
+  {
+   "start": 20.56,
+   "src": "clips/v6_lactic.mp4",
+   "from": 5.0,
+   "speed": 1.0,
+   "zoom": "punch"
+  },
+  {
+   "start": 21.72,
+   "src": "clips/v6_lactic.mp4",
+   "from": 8.0,
+   "speed": 1.0,
+   "zoom": "none"
+  },
+  {
+   "start": 22.74,
+   "src": "clips/v7_repair.mp4",
+   "from": 0.2,
+   "speed": 1.0,
+   "zoom": "tight"
+  },
+  {
+   "start": 23.7,
+   "src": "clips/v7_repair.mp4",
+   "from": 1.4,
+   "speed": 1.0,
+   "zoom": "punch"
+  },
+  {
+   "start": 24.3,
+   "src": "clips/v7_repair.mp4",
+   "from": 3.6,
+   "speed": 1.0,
+   "zoom": "none"
+  },
+  {
+   "start": 25.4,
+   "src": "clips/v7_repair.mp4",
+   "from": 6.0,
+   "speed": 1.0,
+   "zoom": "tight"
+  },
+  {
+   "start": 26.88,
+   "src": "clips/v8_fuel.mp4",
+   "from": 0.5,
+   "speed": 1.0,
+   "zoom": "tight"
+  },
+  {
+   "start": 27.8,
+   "src": "clips/v8_fuel.mp4",
+   "from": 3.6,
+   "speed": 1.0,
+   "zoom": "punch"
+  },
+  {
+   "start": 28.68,
+   "src": "clips/v8_fuel.mp4",
+   "from": 9.1,
+   "speed": 1.0,
+   "zoom": "none"
+  },
+  {
+   "start": 29.18,
+   "src": "clips/v7_repair.mp4",
+   "from": 7.2,
+   "speed": 1.0,
+   "zoom": "none"
+  },
+  {
+   "start": 30.0,
+   "src": "clips/v7_repair.mp4",
+   "from": 5.0,
+   "speed": 1.0,
+   "zoom": "none",
+   "audio_gain": 0.0
+  }
+ ]
+}

@@ -464,5 +464,6 @@ if __name__ == "__main__":
     if len(sys.argv) < 3:
         sys.exit("usage: python channels/curiosity-3d/tools/build_short.py <words|render> <episode>")
     cmd, name = sys.argv[1], sys.argv[2]
-    ep_dir = ROOT / "episodes" / "curiosity-3d" / name
+    # "c003-x" -> episodes/curiosity-3d/c003-x ; "ayas-health/a001-x" -> episodes/ayas-health/a001-x (same look, other channel)
+    ep_dir = ROOT / "episodes" / (name if "/" in name else f"curiosity-3d/{name}")
     {"words": words, "render": render}[cmd](ep_dir)

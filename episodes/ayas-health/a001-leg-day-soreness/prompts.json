@@ -1,0 +1,13 @@
+{
+  "style": "Stylized-realistic 3D animation like a premium Blender Cycles render: clean studio 3-point lighting, soft subsurface scattering on skin and muscle, smooth slightly stylized neutral human (simple grey t-shirt and black shorts, no realistic face pores), shot almost entirely in extreme close-ups and macro with the subject in the centre third, crisp realistic foley sound only, no music, no speech, no text, no captions, no logos. Vertical 9:16.",
+  "clips": {
+    "v1_stairs": "Extreme close-up on a young man's thigh and knee as he steps down a staircase the day after leg day; he winces and grabs the rail. The skin on his front thigh turns softly translucent, revealing the red quadriceps muscle glowing with sore hot spots. Sound: slow footsteps on wooden stairs, a small pained exhale.",
+    "v2_xray": "Macro camera push straight into a translucent human thigh: the skin fades away, revealing the bundled red quadriceps muscle, small sore spots pulse with a warm orange glow. Smooth slow dolly-in. Sound: soft low whoosh, deep muscle creak.",
+    "v3_tear": "Extreme macro inside a leg muscle as the man lowers into a squat: long red muscle fibers stretch under load, tiny strands fray and micro-tear with little bright sparks, like threads of a rope snapping one by one. Sound: tight stretching creaks, tiny snaps.",
+    "v4_immune": "Extreme macro inside a tiny blood vessel: round white immune cells race through the red blood flow like a rescue crew, squeeze through the vessel wall and swarm onto a frayed red muscle fiber. Sound: rushing liquid, soft squelches.",
+    "v5_nerve": "Extreme macro between red muscle fibers: clear fluid slowly floods in and the area swells, then a thin pale nerve ending lights up with sharp electric blue pulses travelling along it. Sound: wet swelling, sharp electric zaps.",
+    "v6_lactic": "Extreme macro of a red bloodstream: small glowing yellow particles wash away downstream and fade out completely, the stream becomes clean; a small chrome stopwatch in soft focus in the background ticks one full turn. Sound: flowing liquid, stopwatch ticking.",
+    "v7_repair": "Extreme macro of frayed red muscle fibers knitting themselves back together, strands weaving and tightening into a strong smooth glowing bundle; then a quick pull-out to the young man doing a smooth confident squat with no pain. Sound: soft weaving stitches, a firm satisfying thump.",
+    "v8_fuel": "Extreme close-up food macro on a dark slate table: a plate of grilled paneer tikka, a bowl of yellow dal with steam rising, and fresh soft roti, warm golden rim light, very premium food commercial look; slow orbit. Sound: soft sizzle, steam."
+  }
+}
