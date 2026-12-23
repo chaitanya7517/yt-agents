@@ -213,3 +213,4 @@
 - e04-e06 put the captions (cap_margin 360) and the channel name in that bottom zone, so they were covered on phones.
 - From e07, every clean-look short.json uses: "tag_margin": 250, "cap_margin": 700, "mark_margin": 630,
   plus "top_text" (the title question) for the first 2.5 s at "top_margin": 340.
+- 23 Dec: owner removed the "Untold Story of Narak" name from the middle of the video (profile.yaml watermark off).

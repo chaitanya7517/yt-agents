@@ -24,7 +24,7 @@ video:
 
 short:
   hook_instant: true   # question title readable on frame 1 (Instagram research, 16 Dec 2026)
-watermark: "Untold Story of Narak"   # the name, not a handle (YouTube @untold_narak, Instagram @untold.narak); small, half-transparent, on every Short (owner, 15 Dec 2026)
+# watermark removed (owner, 23 Dec 2026): the channel name in the middle looked out of place
 
 image_style: >-
   Dark mythological painting, dramatic chiaroscuro, deep crimson, black and molten-gold palette, fire and smoke,
