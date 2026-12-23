@@ -50,3 +50,9 @@ our people leave at 12-16 s whatever the length, so fix the opening first. The f
 - Older Reels and YouTube Shorts unchanged (YouTube total 503 views, 5 subscribers).
 - Space seen in the repo: episodes/ 14 GB (hindi-horror 6.6, untold-narak 4.2, jyotish 1.7) and .claude/worktrees 9.6 GB. The owner must free space; Claude deletes nothing.
 - 4 empty days (19-22 Dec). The 24 Dec review still has only q04 under the new rules.
+
+## Daily check - 23 Dec 2026, 08:30 IST (run stopped a fifth time: only 2.8 GB free on C:, rule is 10 GB; p02 still open)
+- q04 अकाल मृत्यु after ~5 days: Instagram 2,493 views (+15), reach 2,068, avg watch 20.7 s (38%), 10 shares (0.4%), 17 saves, 77 likes. YouTube 8 views (+3).
+- Older Reels and YouTube Shorts barely moved (YouTube total 506 views, 5 subscribers).
+- Free space keeps falling (5.1 GB on 22 Dec -> 2.8 GB today) while other channels run. 5 empty days (19-23 Dec). The 24 Dec review still has only q04 under the new rules.
+- Tool note: `stats` / `insta-stats` crash on Windows cp1252 console when printing Hindi; run them with PYTHONIOENCODING=utf-8.
