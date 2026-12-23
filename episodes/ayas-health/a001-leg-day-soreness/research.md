@@ -20,3 +20,13 @@ Pilot Reel for AYAS Health AI (Play Store app.gymoryx.in). Curiosity 3D look and
 ## Not claimed (unsupported)
 - No exact number of torn fibres; no "fibres grow back thicker" (damage is not needed for growth); no cure claims.
 - App line only says what the app does (AI workout + diet plans, free) - from the Play Store listing and ayas.app.
+
+## v2 additions (what to do) - used in a002-leg-day-v2
+- Recovery methods for DOMS: meta-analysis of 99 studies (Dupuy et al. 2018, Front Physiol): massage was the most effective
+  for DOMS and perceived fatigue; active recovery (light exercise), compression, cold water also gave small-large decreases.
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC5932411 / https://pubmed.ncbi.nlm.nih.gov/29755363/
+- Protein: meta-analysis of 49 trials (Morton et al. 2018, BJSM): gains in fat-free mass plateau around 1.6 g/kg/day with
+  resistance training. 70 kg x 1.6 = 112 g ("around 110 g"). https://pubmed.ncbi.nlm.nih.gov/28698222/
+- Sleep: one night of total sleep deprivation cut muscle protein synthesis by 18% (Lamon et al. 2021, Physiol Rep, n=13).
+  https://pubmed.ncbi.nlm.nih.gov/33400856/ . 7-9 h = standard adult sleep recommendation (AASM / NSF).
+- Wording kept honest: "helps", "worked best"; protein line is about rebuilding muscle, not a soreness cure.

@@ -1,6 +1,6 @@
 """Premium AYAS end card (1080x1920, 30 fps) with gentle motion, made from the real app screen + icon.
 
-python channels/ayas-health/tools/endcard.py <episode folder> [seconds] [screen.png]
+python channels/ayas-health/tools/endcard.py <episode folder> [seconds] [screen.png] ["follow line"]
 -> <episode>/build/endcard.mp4 (no audio). Brand files: <episode>/brand/icon.png, shot1.png (Play Store screenshots).
 """
 import math
@@ -11,6 +11,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 W, H, FPS = 1080, 1920, 30
+FOLLOW = ""
 NAVY, BLUE, CYAN, GOLD = (8, 12, 28), (60, 110, 255), (70, 210, 255), (255, 214, 120)
 
 
@@ -95,6 +96,11 @@ def frame(t, dur, bg, ph, icon):
     d.rounded_rectangle((px, py, px + pill_w, py + pill_h), 46, fill=(255, 214, 120, int(255 * b)))
     w = d.textlength("FREE on Google Play", font=f3)
     d.text(((W - w) / 2, py + 22), "FREE on Google Play", font=f3, fill=(20, 22, 40, int(255 * b)))
+    if FOLLOW:  # small follow line under the pill, appears last
+        c = ease((t - 1.6) / 0.5)
+        ff = font(40, False)
+        w = d.textlength(FOLLOW, font=ff)
+        d.text(((W - w) / 2, py + pill_h + 34), FOLLOW, font=ff, fill=(220, 230, 255, int(255 * c)))
     over.putalpha(over.getchannel("A").point(lambda v: int(v * a)))
     im.paste(over, (0, 0), over)
     return im
@@ -103,7 +109,9 @@ def frame(t, dur, bg, ph, icon):
 def main():
     ep = Path(sys.argv[1])
     dur = float(sys.argv[2]) if len(sys.argv) > 2 else 4.5
-    screen = Path(sys.argv[3]) if len(sys.argv) > 3 else ep / "brand" / "shot1.png"
+    screen = Path(sys.argv[3]) if len(sys.argv) > 3 and sys.argv[3] else ep / "brand" / "shot1.png"
+    global FOLLOW
+    FOLLOW = sys.argv[4] if len(sys.argv) > 4 else ""
     out = ep / "build" / "endcard.mp4"
     out.parent.mkdir(exist_ok=True)
     bg, ph = background(), phone(screen)
