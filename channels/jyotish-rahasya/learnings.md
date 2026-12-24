@@ -56,3 +56,9 @@ our people leave at 12-16 s whatever the length, so fix the opening first. The f
 - Older Reels and YouTube Shorts barely moved (YouTube total 506 views, 5 subscribers).
 - Free space keeps falling (5.1 GB on 22 Dec -> 2.8 GB today) while other channels run. 5 empty days (19-23 Dec). The 24 Dec review still has only q04 under the new rules.
 - Tool note: `stats` / `insta-stats` crash on Windows cp1252 console when printing Hindi; run them with PYTHONIOENCODING=utf-8.
+
+## Daily check - 24 Dec 2026, 09:30 IST (review day; 10.06 GB free on C:, just at the rule, so the run goes on: p02 today)
+- q04 अकाल मृत्यु after ~6 days: Instagram 2,498 views, reach 2,074, avg watch 20.7 s (38%), 10 shares (0.4%), 17 saves, 77 likes. YouTube 9 views.
+- Older Reels flat (p01 190, q01 24, q02 117, q03 127). YouTube total 510 views, 5 subscribers.
+- 24 Dec review of the "Rules from 17 Dec": only ONE Short (q04) was made under them (19-23 Dec lost to disk space), so they can not be judged yet.
+  q04 vs the 4 older Reels: ~13x the views and +6 s watch, but 38% watch (target 50%) and 0.4% shares (target 1%). Keep the rules; new judge date = after 5 more Shorts.
