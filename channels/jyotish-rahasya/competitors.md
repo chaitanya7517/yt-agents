@@ -56,11 +56,17 @@ Earlier research (16 Dec) adds: रावण-शनि 14M + 9M, शनि न�
 | Podtak30 | 0.61M | 53K | podcast clips with astrologers |
 | Atharv Animations | 40K | 17K (197) | AI animated Shani/Hanuman kathas |
 | Lex Sanatan | 70K | 8.5K | puja-vidhi shorts |
-| Real Yash, KaliYug, My Divya Gyan, DivyaChronix, Maya Effects | 0.14-0.59M | no business account found | AI kathas, YouTube only |
+| Jai Madaan | 1.42M | **7.39M** (1.5K posts) | astrologer/vastu on camera |
+| Maya Effects | 0.38M | **497K** (262 posts, "AI-generated profile") | AI mythology kathas (Shani-Pippalad 5.9M on YouTube) |
+| DivyaChronix (@divyachronix1) | 0.14M | 26K (230) | AI Hindu mythology shorts |
+| kalyugkedata_shanidevmaharaj | - | 6.5K (97) | Shani devotional page |
+| Astro Trishla | 1.36M | no main account found (small fan pages only) | upay shorts |
+| Real Yash, KaliYug, My Divya Gyan, Vastu Tips | 0.39-5.9M | not found on Instagram (searched 24 Dec) | YouTube only |
 | **We** (@grahonkerahasya / @jyotish__rahasya) | 5 | 12 (5 posts) | |
 
 Read: on Instagram the big jyotish pages are astrologers on camera (predictions/upay). **Animated graha stories on Instagram are
-almost empty**: Priyansh Shukla (general mythology) and small pages like Atharv. astrosync.in shows that jyotish story reels can
+almost empty**: Priyansh Shukla and Maya Effects (general mythology, 850K / 497K) and small pages like DivyaChronix 26K and
+Atharv 17K; no Shani/graha-only story page above 7K. astrosync.in shows that jyotish story reels can
 reach ~96K followers with few posts.
 
 ## 4. Spoken hooks (auto-captions)
