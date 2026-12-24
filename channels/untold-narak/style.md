@@ -51,3 +51,11 @@ Step-by-step production (images, voice, timing, build, publish): see `workflow.m
 - `watermark` in profile.yaml puts "Untold Story of Narak" (same name on YouTube and Instagram; the handles differ) on every Short for its full length, right under the captions, and adds
   the same name to the end card. `ytagents short` does both by itself: do not write them in short.json.
 - QA: the name must be readable on the first, a middle and the last frame. Keep that spot free of important picture detail.
+
+## New format tools (s028, 24 Dec 2026 - trial, owner still to judge)
+- Source on screen: per line `"src": "अध्याय 1, श्लोक 41"` in short.json (+ `"src_prefix": "गरुड़ पुराण • "`, `src_size` 66,
+  `src_margin` 270) shows a small pill in the top safe box while that line runs. Our chapter numbers = Saroddhara (Wood 1911).
+- Cover: `ytagents.thumbnail.reel_cover(img, pre, word, post, "release/cover.jpg")` - same layout every reel: tag at the top,
+  the highlighted word/number in a gold box, the rest of the question below, all inside the 3:4 grid crop; picture = a Gemini
+  "COVER" image with an empty dark top 40% and Bhola's face in the lower half. `publish-short` uses release/cover.jpg itself.
+- Captions at `cap_margin` 540 (chest) when the pictures are face close-ups; 700 puts them on the mouth.
