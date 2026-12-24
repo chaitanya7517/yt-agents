@@ -79,7 +79,7 @@ SS_PERFORMANCE), YouTube copy as a free extra. Ask the owner only for logins.
 ### 21:00 post run (task `narak-autopilot-post-9pm`)
 `python -X utf8 -m ytagents publish-short untold-narak <today's "Fixed dates" episode in autopilot.md, else the first line of queue.txt> --only insta --yes` (trial + cover
 come from meta.json / reels branch); comment the pinned_comment (URL replaced by "लिंक बायो में 👆") on the Reel;
-when the YouTube Short is public, post the pinned_comment there. Remove the line from queue.txt, append
+when the YouTube Short is public, post the pinned_comment there. Remove that episode's line from queue.txt (only if it is in it; a fixed-date reel is not), append
 `<ep> <date> Instagram TRIAL <code> + YouTube <id>` to posted.txt, commit published.json + push.
 Nothing queued -> report "aaj reel nahi bani" and stop. Token/login error -> report it; never enter a password.
 
