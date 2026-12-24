@@ -1,6 +1,6 @@
 """Premium AYAS end card (1080x1920, 30 fps) with gentle motion, made from the real app screen + icon.
 
-python channels/ayas-health/tools/endcard.py <episode folder> [seconds] [screen.png] ["follow line"]
+python channels/fitxray-3d/tools/endcard.py <episode folder> [seconds] [screen.png] ["follow line"]
 -> <episode>/build/endcard.mp4 (no audio). Brand files: <episode>/brand/icon.png, shot1.png (Play Store screenshots).
 """
 import math

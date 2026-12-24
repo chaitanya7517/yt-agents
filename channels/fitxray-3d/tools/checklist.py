@@ -1,6 +1,6 @@
 """Glass "save this" checklist cards (RGBA 1080x1920 PNGs) that build up one step at a time.
 
-python channels/ayas-health/tools/checklist.py <episode folder> "TITLE" "step 1" "step 2" "step 3"
+python channels/fitxray-3d/tools/checklist.py <episode folder> "TITLE" "step 1" "step 2" "step 3"
 -> <episode>/build/check_1.png ... check_N.png (step k shows steps 1..k; the newest one is gold).
 Overlay them with ffmpeg (enable=between(t,a,b)) at the top of the frame, above the captions.
 """

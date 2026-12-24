@@ -1,5 +1,8 @@
 # AYAS Health AI - 3D video marketing plan (23 Dec 2026)
 
+> 24 Dec 2026: the videos now go out on a GENERIC fitness channel, **FitXray 3D** (`channels/fitxray-3d`, @fitxray3d).
+> AYAS is its first sponsor (end card + caption link); other gyms/apps can be promoted the same way.
+
 Goal: Zack D.-style 3D "inside your body" Shorts/Reels that people share, each ending with a soft
 push to the free AYAS app (Play Store `app.gymoryx.in`, web ayas.app).
 

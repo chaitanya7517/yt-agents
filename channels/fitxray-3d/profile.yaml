@@ -1,0 +1,53 @@
+# Channel profile - every agent reads this. Keep it short and true.
+# Owner, 24 Dec 2026: a GENERIC gym / diet channel (not tied to one app) so any gym, app or supplement brand can
+# be promoted at the end of a video. AYAS Health AI is the first sponsor (end card), not the channel's identity.
+name: "FitXray 3D"
+niche: "3D views inside the body: what exercise, food, sleep and recovery really do to your muscles, fat and heart - plus the 3 steps to act on it"
+language: en               # English voice + captions; Hinglish test later if India reach is weak
+audience: "Gym-goers and people starting fitness (India + global, 16-40) on Instagram Reels and YouTube Shorts who want to know WHY, then WHAT TO DO"
+promise: "Every Reel: see it happen inside the body in 3D, then 3 save-able steps you can follow today"
+made_for_kids: false
+contains_synthetic_media: true
+
+formats: [shorts, reels]   # vertical 9:16, 35-45 s; same master to Instagram Reels and YouTube Shorts
+
+video:
+  fps: 30
+  width: 1080
+  height: 1920
+  crf: 20
+  style: 3d-video          # Curiosity 3D look: Veo 9:16 clips, close-up-only, 1-1.5 s cuts (build_short.py)
+
+voice:
+  engine: gemini-web
+  name: Orus               # same as Curiosity 3D
+
+episode_recipe:            # proven on a002 (leg-day v2, 45.6 s)
+  - "0-3 s hook: speaks to the viewer about their own body ('This is what's happening inside your legs…')"
+  - "3-18 s WHY in 3D (fibres, cells, organs), one myth busted"
+  - "18-37 s THREE steps with numbers from research.md; save-this checklist card builds up (tools/checklist.py)"
+  - "last 8 s: sponsor end card (tools/endcard.py) + 'Follow for one body fact you can actually use'"
+
+sponsor:
+  current: "AYAS Health AI"        # free AI workout + Indian diet app, Play Store app.gymoryx.in, web ayas.app
+  rules: >-
+    One sponsor per video, only on the end card and caption link; the teaching part stays brand-free so the
+    channel keeps trust. Each new client gets its own brand/ folder (logo, app or gym screenshots) in the episode.
+    Paid promotion: tick YouTube's "paid promotion" box and use Instagram's Paid partnership label when a client pays.
+
+handles:                   # owner creates the accounts; YouTube @fitxray3d was free on 24 Dec 2026
+  youtube: "@fitxray3d"
+  instagram: "@fitxray3d"  # backup @fitxray.3d if taken
+bio: "See what really happens inside your body 🔬 Gym • Diet • Recovery — in 3D. New fact daily."
+
+youtube:
+  channel_id: ""
+  token_secret: YT_TOKEN_FITXRAY_3D
+  category_id: 26          # Howto & Style
+instagram:
+  username: ""
+  user_id: ""
+  token_secret: IG_TOKEN_FITXRAY_3D
+
+default_tags: [fitness, gym, workout, diet, protein, muscle, 3d animation, health facts]
+description_footer: "General information, not medical advice."
