@@ -37,8 +37,16 @@ def words(ep: Path):
     from faster_whisper import WhisperModel
     spec = json.loads((ep / "spec.json").read_text(encoding="utf-8")) if (ep / "spec.json").exists() else {}
     song = ep / spec.get("song", "audio/song.mp3")
-    model = WhisperModel("small", device="cpu", compute_type="int8")
-    segs, _ = model.transcribe(str(song), language="en", word_timestamps=True, vad_filter=False)
+    import numpy as np  # decode with ffmpeg: the installed PyAV is too new for faster_whisper's own decoder (24 Dec 2026)
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(song), "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
+                         capture_output=True).stdout
+    audio = np.frombuffer(raw, np.float32)
+    try:
+        model = WhisperModel("small", device="cpu", compute_type="int8")
+    except MemoryError:  # low RAM on the laptop: "base" is enough for clear sung words
+        model = WhisperModel("base", device="cpu", compute_type="int8")
+    segs, _ = model.transcribe(audio, language="en", word_timestamps=True, vad_filter=False,
+                               initial_prompt=spec.get("lyrics"))
     out = [{"t": round(w.start, 2), "end": round(w.end, 2), "text": w.word.strip()} for s in segs for w in s.words]
     (ep / "words.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
     for w in out:

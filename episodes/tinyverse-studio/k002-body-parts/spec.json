@@ -1,0 +1,44 @@
+{
+ "song": "audio/song.mp3",
+ "song_start": 7.3,
+ "end": 38.8,
+ "shots": [
+  {
+   "src": "clips/c01_head.mp4",
+   "start": 0.0
+  },
+  {
+   "src": "clips/c02_nose.mp4",
+   "start": 5.1
+  },
+  {
+   "src": "images/i03_eyes.png",
+   "start": 9.68,
+   "move": "in"
+  },
+  {
+   "src": "clips/c04_hands.mp4",
+   "start": 13.88
+  },
+  {
+   "src": "images/i05_tummy.png",
+   "start": 18.0,
+   "move": "in"
+  },
+  {
+   "src": "clips/c06_feet.mp4",
+   "start": 22.02
+  },
+  {
+   "src": "clips/c07_yay.mp4",
+   "start": 26.5
+  }
+ ],
+ "captions": "words",
+ "caption": {
+  "color": "#FFE600",
+  "y": 1250,
+  "size": 150
+ },
+ "fix_words": {}
+}

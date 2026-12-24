@@ -23,10 +23,13 @@ children's faces. (YouTube removes "reused"/copied content from monetization; In
 ## 3. Make (episode `k0NN-<slug>`, next number)
 1. Song: Gemini (55 account, `gemini.google.com/u/1/app`) -> `+` -> **Create music** (Length ~30 s, Vocals on, kids/children genre),
    cute child singer, our lyrics. Save the track as `audio/song.mp3` (fetch the response's audio src, zip_tab way in gemini-web).
-   "Temporary technical issue" -> retry in a NEW chat with Create music selected again; still failing -> use Veo clips' own
+   Check the input shows the "Deselect Music" chip before sending (a stray click removes it and Gemini only writes text).
+   Song arrives as an mp4 (picture + audio): `ffmpeg -i song.mp4 -vn audio/song.mp3`. Songs have a ~7 s intro: set song_start.
+   "Temporary technical issue" / "encountering an error" -> retry in a NEW chat with Create music selected again; still failing -> use Veo clips' own
    sound (ask Veo for the singing line in each clip) or an instrumental from `k001-rainbow-colors/build/audio.py`.
 2. Pictures: Gemini images in ONE chat (same look all through), 9:16, no text. Motion: Gemini **Create video** (Veo, Portrait 9:16)
-   for the 3-5 most important lines (55 account = Ultra), images with slow zoom for the rest. Files: `clips/*.mp4`, `images/*.png`.
+   for the 3-5 most important lines (55 account = Ultra; attach our own picture with `file_upload` on the `image/*,video/*` input
+   = same character; several Veo tabs can run at once, pass blobs to the image tab with BroadcastChannel), images with slow zoom for the rest. Files: `clips/*.mp4`, `images/*.png`.
 3. `python channels/tinyverse-studio/tools/remake.py words <ep>` -> word times of the song; write `spec.json` (shots start on the
    line starts, captions "words", fix_words for whisper mistakes) -> `remake.py render <ep>` -> look at `build/sheet.png`
    and the first 3 s: hook in second 1, captions readable, nothing hidden by the Shorts buttons (keep captions y 1150-1300).
