@@ -92,3 +92,4 @@ short.json: `"xfade": 0.45`, then per line `"trans"` + `"xf"` (how the picture o
   Gemini gave "I encountered an error" again and again in the first chat after ~10 pictures: new chat + upload the sheet, then it works.
 - Image chat q04 (Garuda, Vishnu, Charaka, kisaan, Dadi, seth): https://gemini.google.com/u/1/app/d56d2abb73c05f94 (55 account in Claude in Chrome).
   18 Dec: after 7 pictures it said "Is turn mein image generation tool ki limit poori ho gayi"; a resend a few minutes later worked for all the rest.
+- Image chat p02 (Shani, Parvati, baal Ganesha, Vishnu, Garuda): https://gemini.google.com/u/1/app/b5c2f0653c4ecaa5 (55 account in Claude in Chrome). 24 Dec: 15 pictures in one go, no limit hit. BroadcastChannel 'voice' is shared by all gemini tabs: another session's file (c01_head.mp4) slipped into the zip; grab_zip refused it, the rest was fine.
