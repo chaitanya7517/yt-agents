@@ -48,8 +48,8 @@ youtube:
 
 instagram:
   username: "untold.narak"
-  user_id: ""              # filled in by: python -m ytagents insta-connect untold-narak
-  token_secret: IG_TOKEN_NARAK   # owner already has this token in .env
+  user_id: "17841414584011673"              # filled in by: python -m ytagents insta-connect untold-narak
+  token_secret: "IG_TOKEN_NARAK"   # owner already has this token in .env
 
 default_tags: [untold narak, garuda purana, narak, yamraj, karma, hindu mythology, garud puran ki kahani, shorts]
 description_footer: |
