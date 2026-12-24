@@ -2,6 +2,18 @@
 DRAFT for the pilot (14 Dec 2026). Not approved yet: the owner gives 2-3 reference videos, then the
 reference-style agent rewrites this and the owner approves.
 
+## Direction from 24 Dec 2026 (owner: "ज्योतिष रहस्य = har topic; log dar rahe hain, don't want this") - wins over older rules where they differ
+Four parts, all on this channel (research: competitors.md):
+1. 🪔 त्योहार + शुभ मुहूर्त: what to do on which day, time windows; posted 1-2 days before so people save it.
+2. ♈ राशि: shubh rang, swabhav, sankalp for 12 rashis - positive and general, never fear predictions.
+3. 🌙 सपने + संकेत: what the old book says, plainly called "मान्यता".
+4. 🪐 ग्रह कथाएँ: Shani / Rahu-Ketu / Surya stories (the q04/p02 formula).
+- Look for parts 1-3: BRIGHT and auspicious - morning gold light, diya, saffron, cream, lotus, marigold, smiling warm faces. No dark night,
+  no glowing eyes, no snakes on faces, nothing that scares. Kathas may stay dramatic but never horror.
+- List reels: 30-45 s, numbered big text per item ("1️⃣ ..."), one picture per item, last line "Save करें और अपनों को भेजें".
+- Muhurat/panchang times only from research.md (Drik Panchang, New Delhi) + "अपने शहर का समय थोड़ा अलग हो सकता है".
+- Still never: fear, paid/costly remedies, selling, "100% होगा". Upay only free and simple (दीपक, जल, दान, नाम-जप) and called परंपरा/मान्यता.
+
 ## Rules from 17 Dec 2026 (owner: "check what is wrong and implement it"; reasons in learnings.md). They win over anything older below.
 1. ONE post a day, 13:00 IST, both apps. Never a second one the same day, never late at night. No "भाग 1 / भाग 2": each Short stands alone.
 2. Best kind of topic (viral research 16 Dec): something the viewer has SEEN or DONE at home (प्याज-लहसुन, शनिवार का तेल, रात में कुत्ते का रोना) and the graha/god story behind it.

@@ -9,6 +9,18 @@ The daily run takes the first open row and ticks it. The end card of each Short 
 - [x] q02 क्या सच में नज़र लगती है? (भाग 1, posted 15 Dec 22:30 on the owner's word) - Atharvaveda 4.9.6, Bhagavata 10.6.19, Plutarch; episode q02-nazar
 - [x] q03 नज़र कैसे उतारते हैं? (भाग 2, posted 16 Dec 13:00) - Bhagavata 10.6.19-21, home custom; episode q03-nazar-utarna
 
+## YEAR-END SERIES (owner 24 Dec 2026: "saal ka ant, saal ki shuruaat - log share, save karenge") - FIRST, one per day at 13:00 IST
+Bright, auspicious look (style.md "Direction from 24 Dec"). 30-45 s list reels, big numbered text, last line "Save करें, अपनों को भेजें".
+Every item = tradition/मान्यता said as such; facts and dates from research.md (panchang: Drik Panchang, New Delhi, "अपने शहर का समय अलग हो सकता है").
+- [ ] y01 साल ख़त्म होने से पहले घर से ये 5 चीज़ें निकाल दें (26 Dec)
+- [ ] y02 2027 किस ग्रह का साल है? अंक ज्योतिष: 2+0+2+7=11 -> 2 = चंद्र (27 Dec)
+- [ ] y03 12 राशियों का 2027 का शुभ रंग - "अपनी राशि ढूंढो, अपनों को भेजो" (28 Dec)
+- [ ] y04 राशि के अनुसार नए साल का एक संकल्प (29 Dec)
+- [ ] y05 31 दिसंबर की रात क्या करें, क्या न करें (30 Dec)
+- [ ] y06 साल के आख़िरी दिन ये 3 काम - दीपक, दान, आभार (31 Dec)
+- [ ] y07 नए साल के पहले दिन सुबह ये 5 काम + 1 Jan का पंचांग, राहुकाल (1 Jan)
+- then festivals: लोहड़ी / मकर संक्रांति (post the evening before, with muhurat), पौष पूर्णिमा, वसंत पंचमी ...
+
 ## NEXT - new order from 17 Dec 2026 (owner: "fix what is wrong, from tomorrow"; rules: style.md "Rules from 17 Dec")
 (Order changed 16 Dec 21:00 after the viral research: research-2026-12-16-viral.md)
 - [x] q04 क्या अकाल मृत्यु सच में होती है? (owner's own question, 17 Dec 13:00 slot, 50-60 s) - Garuda Purana Preta Kalpa 24.1-2, Charaka Vimana 3.38 + 3.24, Manusmriti 1.83 (sources and - POSTED 18 Dec 13:00 (YT UROSMKZ9Mhw; IG reel DhFSbefQ8VI, 13:40)
