@@ -71,3 +71,25 @@ Our pick ("simple but prime"): style 2 picture quality + a short style 1 questio
 number or word), Bhola as the soul, same layout every reel so the grid looks like one series.
 Where the cover shows: Instagram grid, Reels tab, search, shares; YouTube search and the Shorts shelf (set in the
 app/Studio). In the scrolling feed people see the first second of the video instead, so the hook frame matters too.
+
+## Spoken hooks (Hindi auto-captions of 9 top videos, 24 Dec)
+| Video | First words | Last words / CTA |
+|---|---|---|
+| Hindu Puran Tv 99M, 0:56 | "मृत्यु के 24 घंटे बाद आत्मा अपने घर वापस क्यों आती है… गरुड़ पुराण के अनुसार…" | "भगवान श्री हरि विष्णु के लिए वीडियो को लाइक जरूर कर दीजिए" |
+| Kahani Box 48M, 0:34 | same question, then "दो यमदूत आत्मा को यमलोक ले जाते हैं…" | "भगवान श्री कृष्ण के लिए चैनल को सब्सक्राइब करके…" |
+| Sanatan Katha 34M, 2:59 | "मृत्यु के ठीक बाद आत्मा के साथ क्या होता है? जानिए गरुड़ पुराण का वह खौफनाक सच…" | "कमेंट में ओम नमः शिवाय लिखें" |
+| Priyansh Shukla 26M, 2:36 | "आखिर मृत्यु के बाद की पहली रात आत्मा क्या करती है… क्या अपने सगे संबंधियों को देख सकती है? यही प्रश्न एक बार… गरुड़ ने…" | "इस यात्रा की पीड़ा से वही बचता है जो मेरा भक्त है और मेरा नाम लेता है" |
+| DK Mythos 18M, 2:46 | "मृत्यु के पश्चात एक जीवात्मा का सफर कैसा होता है? वह कहां भटकती है? और क्या अपने परिजनों को देख पाती है?" | Vishnu's promise to the devotee |
+| Dev Kathan 39M, 2:52 | opens inside the story: Gayasur's prayer "प्रभु मेरे इस पूरे शरीर को मुक्ति की परम भूमि बना दीजिए…" | Super Thanks ask |
+| Swarg Dwaar 17M, 0:15 | "सब सोचते हैं नरक सिर्फ आग और लावा से भरा है। लेकिन सच और भी डरावना है।" | question back to viewer |
+
+Hook rules: (1) first spoken words = the title question, no greeting; (2) stack 2-3 questions in 5 s;
+(3) shock word/number (खौफनाक सच, 86,000 योजन, 24 घंटे); (4) long hits use the Garuda-asks-Vishnu frame = trust;
+(5) end with Vishnu's promise/remedy + deity CTA. Pace about 4.4 words/s (short) and 3.3 words/s (3 min).
+
+## Instagram accounts (follower counts from profile pages, 24 Dec)
+YouTube numbers above are YouTube subscribers. On Instagram the niche is much smaller:
+priyanshshukla_07 844K (348 posts) · arkaduhita "Unnati | Simplifying Garud Puran" 354K (539, a woman presenter on camera) ·
+_hindu_puran_ 122K (221) · divine_tales_official 39K · divine_tales_0 31K · hindhu.puranam 6.4K · garud__puran__ 3K.
+Hindu Puran Tv, Kahani Box, Sanatan Katha, Dev Kathan: no Instagram account found. On Instagram we (1.16K) compete
+mainly with Priyansh Shukla and Unnati - the space is wide open.
