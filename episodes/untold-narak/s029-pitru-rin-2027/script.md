@@ -2,11 +2,12 @@
 
 No voice: soft bansuri + santoor + tanpura (Gemini Create music, instrumental, 40 s) under thin on-screen text (Mukta Light).
 Own renderer: `render.py` + `spec.json` (12 pictures, slow zooms, 0.9 s crossfades, fadewhite into the golden blessing and the dawn).
-Length 38.7 s. Bhola ALIVE (human skin, family_v1.jpg), अम्मा = soft soul, blue -> golden (amma_soul_v1.png). Gemini chat 56c8e75e14fdb524 (/u/1/).
+Length 41.1 s (hook added 24 Dec on owner's ask). Bhola ALIVE (human skin, family_v1.jpg), अम्मा = soft soul, blue -> golden (amma_soul_v1.png). Gemini chat 56c8e75e14fdb524 (/u/1/).
 
 | # | picture | text on screen |
 |---|---|---|
-| 1 | N01_NIGHT - Bhola on the roof, Amma's photo, unlit diya | साल की आख़िरी रात… |
+| 0 | HOOK (N11_SPLIT, 3.3 s, from frame 1) | **2026 \| 2027** bold (Mukta SemiBold, 2026 blue-white, 2027 gold) / साल जाने से पहले… ये एक काम ज़रूर करना |
+| 1 | N01_NIGHT - Bhola on the roof, Amma's photo, unlit diya | अम्मा की याद आई… |
 | 2 | N02_MEMORY - young Amma teaches little Bhola to fold hands | किसी ने हाथ जोड़ना सिखाया था… |
 | 3 | N03_SANSKAR - Amma feeds him, he gives roti to the cow | साँस… नाम… संस्कार… |
 | 4 | N04_PHOTO - Bhola holds her photo, soft smile | सब उनसे मिला। |

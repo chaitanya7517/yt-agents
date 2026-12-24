@@ -60,7 +60,9 @@ ass = [
     "StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
     "Style: T,Mukta Light,84,&H00FFFFFF,&H00FFFFFF,&H78000000,&H8C000000,0,0,0,0,100,100,0,0,1,1.4,3,5,70,70,0,1",
     "Style: S,Mukta Light,56,&H00D8F0FF,&H00FFFFFF,&H78000000,&H8C000000,0,0,0,0,100,100,0,0,1,1.2,3,5,70,70,0,1",
-    "Style: Y,Mukta Light,150,&H00FFFFFF,&H00FFFFFF,&H50000000,&H96000000,0,0,0,0,100,100,18,0,1,1,2,5,40,40,0,1",
+    "Style: Y,Mukta SemiBold,140,&H00FFFFFF,&H00FFFFFF,&H50000000,&H96000000,0,0,0,0,100,100,18,0,1,1,2,5,40,40,0,1",
+    "Style: H,Mukta SemiBold,176,&H00FFFFFF,&H00FFFFFF,&H90000000,&H96000000,0,0,0,0,100,100,10,0,1,2.5,6,5,20,20,0,1",
+    "Style: HS,Mukta SemiBold,70,&H00FFFFFF,&H00FFFFFF,&H90000000,&H96000000,0,0,0,0,100,100,0,0,1,2,4,5,60,60,0,1",
     "Style: M,Mukta Light,40,&H00FFFFFF,&H00FFFFFF,&H64000000,&H96000000,0,0,0,0,100,100,6,0,1,0.8,1.5,5,40,40,0,1",
     "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
 ]
@@ -72,6 +74,8 @@ for i, s in enumerate(scenes):
         la = a + ln.get("delay", 0)
         yy = spec.get("text_y", 1290) + dy
         anim = r"\fad(550,450)"
+        if style in ("H", "HS"):   # hook: on screen from the first frame, small pop
+            anim = (r"\fad(0,350)" if not ln.get("delay") else r"\fad(200,350)") + r"\fscx116\fscy116\t(0,450,\fscx100\fscy100)"
         if style == "Y":   # years: letters open up slowly
             anim += r"\fsp6\t(0,2200,\fsp22)"
         ass.append(f"Dialogue: {k},{ts(la)},{ts(b)},{style},,0,0,0,,{{\\pos({W//2},{yy}){anim}\\blur0.6}}{txt}")
@@ -98,11 +102,11 @@ ins += ["-loop", "1", "-i", str(grad)]
 gi = len(scenes)
 fc.append(f"{prev}[{gi}:v]overlay=0:0:shortest=1[g]")
 prev = "[g]"
-fc.append(f"{prev}ass='{assp}':fontsdir='{fonts}':shaping=complex,fade=t=in:st=0:d=0.6,"
+fc.append(f"{prev}ass='{assp}':fontsdir='{fonts}':shaping=complex,"
           f"fade=t=out:st={total-0.5:.2f}:d=0.5,format=yuv420p[v]")
 mi = len(scenes) + 1
 mstart = spec.get("music_start", 0)
-fc.append(f"[{mi}:a]atrim=start={mstart},asetpts=PTS-STARTPTS,aresample=48000,afade=t=in:d=1.2,"
+fc.append(f"[{mi}:a]atrim=start={mstart},asetpts=PTS-STARTPTS,aresample=48000,afade=t=in:d=0.25,"
           f"afade=t=out:st={total-2.5:.2f}:d=2.5,atrim=0:{total:.2f},loudnorm=I=-15.5:TP=-1.5:LRA=11[a]")
 out = EP / "output" / "short.mp4"
 out.parent.mkdir(exist_ok=True)
