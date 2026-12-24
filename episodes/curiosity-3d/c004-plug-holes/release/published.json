@@ -1,0 +1,16 @@
+{
+  "youtube": {
+    "video_id": "gCvcKZll-mI",
+    "url": "https://youtube.com/shorts/gCvcKZll-mI",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "public",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "madeForKids": false,
+      "selfDeclaredMadeForKids": false
+    },
+    "at": "2026-12-24T16:49:50+00:00"
+  }
+}
