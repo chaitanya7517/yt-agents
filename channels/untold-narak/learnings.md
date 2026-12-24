@@ -214,3 +214,11 @@
 - From e07, every clean-look short.json uses: "tag_margin": 250, "cap_margin": 700, "mark_margin": 630,
   plus "top_text" (the title question) for the first 2.5 s at "top_margin": 340.
 - 23 Dec: owner removed the "Untold Story of Narak" name from the middle of the video (profile.yaml watermark off).
+
+## Scorecard (autopilot, from 25 Dec 2026 - rules in autopilot.md)
+date | ep | views | avg watch s | watch % | shares | saves | follows | grade
+2026-12-23 | s027-ghar-lautti-aatma | 124807 | 17.2 | ? | 424 | 100 | ? | HIT (trial reel, 21:00-22:38 slot)
+
+## Experiments (max one rule change per week; judged after 7 days)
+- 25 Dec 2026: NEW FORMAT starts (question hook, complete 60-90 s answer, source on screen, remedy, premium cover,
+  trial SS_PERFORMANCE, 21:00 IST). Judge on 1 Jan 2027 against the Dec median (about 2,000 views).

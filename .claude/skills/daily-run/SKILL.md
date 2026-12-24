@@ -6,7 +6,7 @@ description: Unattended daily production of ONE episode for ONE channel, up to a
 
 | Channel | Days | Start |
 |---|---|---|
-| untold-narak | every day | 07:30 (AUTOPILOT, see end) |
+| untold-narak | every day | 07:30 make + 21:00 post (AUTOPILOT, see end) |
 | jyotish-rahasya | every day from 16 Dec 2026 | 08:00, posts 13:00 (owner approves, see end) |
 | old-india (Mitti) | Mon, Wed, Fri | 14:30 |
 | dadi-ki-kahaniyan | Tue, Thu, Sat | 17:00 |
@@ -50,36 +50,44 @@ do not ask questions mid-run. When blocked, stop and report what the owner must 
   publish commands for the owner. Send the video file or a small preview if it can be sent.
 - A step failed twice -> stop, say which step and what is already done, so the next run can continue.
 
-## Untold Narak AUTOPILOT (owner, 13 Dec 2026: "pura automate, mujhe interfere nahi karna")
-For untold-narak only, steps 3 changes: the run DOES post, one Short per day, at 13:00 IST on YouTube and Instagram (owner 14 Dec: 1 PM instead of 7 PM).
-Order of the 07:30 run:
-1. Checks as above (pull, other work, space, Gemini). Step 1.3 does not apply to Narak.
-2. **Today's post first** (so a failed production never leaves a day empty): take the first line of
-   `channels/untold-narak/queue.txt`. Its `output/short.mp4` must exist and QA must PASS.
-   - No `release/meta.json` -> write it like S011's (title with emoji + #shorts, description with the L01 link
-     https://youtu.be/AJBlmiLOfBM, source line, "चित्र और आवाज़ AI से बनाए गए हैं।", insta_caption with "लिंक बायो में और कमेंट में",
-     pinned_comment). `publish_at` = today 07:30:00Z (13:00 IST). If it is already past 13:00 IST, use tomorrow.
-   - `python -m ytagents approve untold-narak <ep> --by autopilot`, then
-     `python -m ytagents publish-short untold-narak <ep> --only youtube --yes` (YouTube holds it private until 13:00).
-   - Put the mp4 on the `reels` branch as `untold-narak/<ep>.mp4` (as earlier Shorts) so Instagram can fetch it.
-   - Post the pinned_comment text as a comment on the YouTube Short (API can not pin; fine).
-   - Remove the line from queue.txt, append `<ep> <date>` to `channels/untold-narak/posted.txt`. Commit + push to main.
-   - Queue empty -> make today's new Short first (step 3), then post it the same way.
-3. **Make tomorrow's Short** (new format in style.md "Shorts format from S012"): topic = first open row of
-   `channels/untold-narak/calendar.md` (tick it), its search phrase in the title and first caption line; 10 titles per
-   `prompts/titles.md`, best one wins. Next number, research.md, short.json with
-   18-24 short lines, images + voice via `gemini-web`, `python -m ytagents short`, QA until PASS. Append the slug to queue.txt.
-   Commit text/json + push. QA fails twice -> do not queue it; report.
-4. Report in simple Hinglish (the owner will read it later, do not wait): what is scheduled tonight (title, link), what was made
-   for tomorrow, anything the owner must do (login only). Send the short preview file.
+## Untold Narak AUTOPILOT (owner 13 Dec 2026; NEW PLAN 24 Dec 2026 - read `channels/untold-narak/autopilot.md` first)
+For untold-narak the run DOES post, without asking: one reel per day at 21:00 IST, Instagram first (trial reel,
+SS_PERFORMANCE), YouTube copy as a free extra. Ask the owner only for logins.
 
-## 13:00 IST Instagram run (separate scheduled task)
-Instagram's API can not schedule. At the 13:00 run, in the main folder:
-`python -m ytagents publish-short untold-narak <today's ep from posted.txt> --only insta --yes`, then comment the
-pinned_comment text (without the URL; "लिंक बायो में") on the Reel.
-Also post the YouTube pinned_comment now if the morning run could not (YouTube refuses comments on a still-private
-scheduled video: 'insufficient permissions'; seen 14 Dec on S008). Then commit release/published.json and push.
-Token/login error -> report it and stop; never enter a password.
+### 07:30 morning run (task `narak-autopilot-morning-2`)
+1. Checks as above (pull, other work, disk: `clean-posted --yes`, Gemini). Step 1.3 does not apply.
+2. **Scorecard:** `python -X utf8 -m ytagents insta-stats untold-narak`; add a line to learnings.md "Scorecard" for
+   every reel 48 h or older not scored yet; grade it (HIT/OK/FLOP vs the median of the last 14). Apply the change
+   rules of autopilot.md: one FLOP = no change; a weakness in 3 of the last 7 -> PROPOSE one fix under "Experiments"
+   (the Sunday review decides). A HIT -> add its "भाग 2" as the next P row in calendar.md.
+3. **Tonight's reel already queued?** (first line of `channels/untold-narak/queue.txt` with QA PASS and
+   `output/short.mp4`) -> skip to step 5.
+4. **Make tonight's reel**: topic by the 70/20/10 rule of autopilot.md from `calendar.md` (tick it). Format of
+   autopilot.md (question hook, complete 60-90 s answer, source, remedy, CTA, premium `release/cover.jpg`).
+   research.md first, images + voice via `gemini-web`, `python -m ytagents short`, QA until PASS, then
+   `release/meta.json` with `"insta_trial": "SS_PERFORMANCE"`, `publish_at` = today 15:30:00Z (21:00 IST), insta_caption
+   (Hindi, question first line, source line, "चित्र और आवाज़ AI से बनाए गए हैं।", 5-8 hashtags), pinned_comment.
+   Append the slug to queue.txt. QA fails twice -> do not queue; report.
+5. **Prepare the post**: `python -m ytagents approve untold-narak <ep> --by autopilot`;
+   `python -m ytagents publish-short untold-narak <ep> --only youtube --yes` (private until 21:00);
+   put the mp4 and `release/cover.jpg` on the `reels` branch as `untold-narak/<ep>.mp4` and `untold-narak/<ep>_cover.jpg`.
+   Commit text/json + push to main.
+6. Report in 4-5 lines of simple Hinglish: tonight's reel (title, hook line, length), yesterday's grade, anything
+   the owner must do (login only). Send a small preview file.
+
+### 21:00 post run (task `narak-autopilot-post-9pm`)
+`python -X utf8 -m ytagents publish-short untold-narak <first line of queue.txt> --only insta --yes` (trial + cover
+come from meta.json / reels branch); comment the pinned_comment (URL replaced by "लिंक बायो में 👆") on the Reel;
+when the YouTube Short is public, post the pinned_comment there. Remove the line from queue.txt, append
+`<ep> <date> Instagram TRIAL <code> + YouTube <id>` to posted.txt, commit published.json + push.
+Nothing queued -> report "aaj reel nahi bani" and stop. Token/login error -> report it; never enter a password.
+
+### Sunday 10:00 weekly review (task `narak-weekly-review`)
+Median, best and worst reel of the week and why (hook / ending / topic / cover); judge last week's experiment
+(keep or roll back, write it); decide at most ONE new rule (learnings.md "Experiments"); refresh calendar.md
+(>= 30 open rows: new viral topics of the last 30 days in the niche via the YouTube API, and viewer questions from
+our comments); for the 7-day time test (8-14 Jan 2027 at 13:30) tell the owner on 4 Jan to change the 21:00 task time (a scheduled run can not edit tasks); on 18 Jan compare and keep the winner.
+Report to the owner in 5 lines.
 
 ## Jyotish Rahasya (owner, 15 Dec 2026: "make the video every morning, like Narak")
 Steps 1-3 above apply, with these changes. Posting still needs the owner's yes for each video (CLAUDE.md), so no approve/publish in the run.

@@ -111,6 +111,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         if d.get("top_text"):
             # optional headline in the top safe box for the first seconds (Instagram safe-zone template)
             hdr = hdr.replace("\n[Events]", f"Style: Top,{FONT},{int(d.get('top_size', 78))},&H0000E5FF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,6,3,8,90,90,{int(d.get('top_margin', 360))},1\n\n[Events]")
+        if any(ln.get("src") for ln in d["lines"]):
+            # source on screen (trust): small pill "गरुड़ पुराण, अध्याय 1, श्लोक 41" in the top safe box while that line runs
+            hdr = hdr.replace("\n[Events]", f"Style: Src,{FONT},{int(d.get('src_size', 46))},&H00B8E6FF,&H000000FF,&H8C000000,&H8C000000,1,0,0,0,100,100,0,0,3,12,0,8,60,60,{int(d.get('src_margin', 270))},1\n\n[Events]")
         if d.get("mark_margin") is not None:
             hdr = re.sub(r"(Style: Mark,[^\n]*,)\d+(,1\n)", lambda m: f"{m.group(1)}{int(d['mark_margin'])}{m.group(2)}", hdr)
         out = [hdr]
@@ -120,6 +123,11 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             out.append(f"Dialogue: 3,{_ts(0)},{_ts(float(d.get('top_to', 2.5)))},Top,,0,0,0,,{{\\q0\\fad(0,200)}}{d['top_text']}\n")
         if mark:
             out.append(f"Dialogue: 0,{_ts(0)},{_ts(total + 0.6)},Mark,,0,0,0,,{mark}\n")
+        src_pre = d.get("src_prefix", "")
+        for i, ln in enumerate(d["lines"]):
+            if ln.get("src"):
+                t1 = times[i + 1][0] if i + 1 < len(times) else total
+                out.append(f"Dialogue: 2,{_ts(times[i][0])},{_ts(t1)},Src,,0,0,0,,{{\\fad(150,100)}}{src_pre}{ln['src']}\n")
         for t0, t1, st, txt in _captions(d["lines"], times, total, maxw=int(d.get("cap_words", 2)), pop=True):
             out.append(f"Dialogue: 1,{_ts(t0)},{_ts(t1)},{st},,0,0,0,,{{\\blur0.6}}{txt}\n")
         return "".join(out)
@@ -397,8 +405,20 @@ def publish(channel, ep, video=None, only=None, yes=False, force=False):
                 subprocess.run(["gh", "release", "upload", tag, str(tmp), "--clobber", "-R", repo], check=True)
             url = f"https://github.com/{repo}/releases/download/{tag}/{name}"
         print(f"  public video link: {url}")
-        res = publish_reel(channel, url, m.get("insta_caption") or m["title"])
+        # optional cover: release/cover.jpg pushed to the reels branch as <channel>/<ep>_cover.jpg
+        cover = None
+        if (rel / "cover.jpg").exists():
+            cu = f"https://raw.githubusercontent.com/{repo}/reels/{channel}/{ep}_cover.jpg"
+            try:
+                urllib.request.urlopen(urllib.request.Request(cu, method="HEAD"), timeout=30)
+                cover = cu
+            except Exception:
+                print("  cover.jpg not on the reels branch - Instagram will pick a frame")
+        trial = m.get("insta_trial")   # None, "MANUAL" or "SS_PERFORMANCE" (auto-share to followers if it does well)
+        res = publish_reel(channel, url, m.get("insta_caption") or m["title"], cover_url=cover, trial=trial)
         done["instagram"] = {"media_id": res[0], "url": res[1]}
+        if trial:
+            done["instagram"]["trial"] = trial
         (rel / "published.json").write_text(json.dumps(done, indent=2, ensure_ascii=False), encoding="utf-8")
     print(json.dumps(done, indent=2, ensure_ascii=False))
     if "youtube" in done and "instagram" in done:

@@ -5,6 +5,28 @@ episode's research.md: if the Garuda Purana (Wood & Subrahmanyam 1911, or the Gi
 skip it and note why. Format: style.md "Shorts format from S012". Search phrase = from analytics/keywords.md.
 Core of every topic: family / grief + "आप अपने के लिए क्या कर सकते हैं".
 
+## 24 Dec 2026: new order (see autopilot.md)
+7 out of 10 days take a P row (proven: millions of views on YouTube, those channels are not on Instagram); 2 out of 10 a
+Hindu-calendar date with a pitar/naraka angle (posted the evening before); 1 out of 10 an `[exp]`. Our own script and
+pictures always; check every claim in research.md (if the text does not say it, say so or skip).
+
+| # | proven topic (question hook) | YouTube proof | done |
+|---|---|---|---|
+| P1 | मृत्यु के 24 घंटे बाद आत्मा घर क्यों आती है? | 99M, 49M, 32M | s028 (trial, 24 Dec session) |
+| P2 | मृत्यु के बाद 13 दिन आत्मा कहाँ रहती है? क्या परिवार को देखती है? | 18M, 14M | |
+| P3 | मृत्यु के बाद की पहली रात आत्मा क्या करती है? | 26M | |
+| P4 | गया में पिंडदान से ही मोक्ष क्यों? (गयासुर) | 39M, 22M | |
+| P5 | मृत्यु के समय आत्मा को कितना कष्ट होता है - किसे नहीं होता? | 18M | |
+| P6 | बच्चों की आत्मा के साथ क्या होता है? | 13M | |
+| P7 | शव को अकेला क्यों नहीं छोड़ा जाता? | 23M | |
+| P8 | मरने के बाद नया जन्म कब और कैसे मिलता है? | 22M | |
+| P9 | आत्मा को कौन ले जाता है - पुण्यात्मा के लिए कैसे दूत आते हैं? | 11M | |
+| P10 | सब सोचते हैं नरक सिर्फ आग है… वैतरणी / ठंडा नरक | 17M | |
+| P11 | मृत्यु के बाद यमलोक का रास्ता कितना लंबा - 86,000 योजन? | 35M | |
+| P12 | मरे हुए अपनों की 3 चीज़ें क्यों नहीं लेनी चाहिए? (check text!) | 17M | |
+| P13 | रावण मरने के बाद स्वर्ग गया या नर्क? | 12M | |
+| P14 | पितर नाराज़ हों तो क्या संकेत मिलते हैं - और क्या करें | (Insta comments) | |
+
 **Rows A1-A8 come first** (owner, 16 Dec 2026; why: learnings.md "Instagram research 16 Dec 2026"). Each one is a custom everybody has SEEN
 but cannot explain. Open with that custom as a question, never with a general claim. Where the text gives no reason, say so.
 
