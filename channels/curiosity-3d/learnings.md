@@ -48,3 +48,10 @@ Auditing our earlier channels (`untold-narak`, `jyotish-rahasya`, `tinyverse-stu
 - Whisper splits "73,000" into "73" + ",000": merge them in words.json before rendering captions.
 - After ~10 generations + a page reload storm Google showed a "sorry/unusual traffic" page and refused uploads:
   reuse the open Gemini tabs (in-app New chat), do not open many fresh tabs at once.
+
+## c004 plug holes - 24 Dec 2026 (pilot of the approved plan)
+- Whole Short made in ~25 min: voice Orus (1 take, 25.9 s, no trimming) + 6 Veo clips in 3 parallel tabs (2 rounds of 3),
+  collected in one page via BroadcastChannel and saved as ONE zip (Brave: one download per tab). No robot check with 3 tabs.
+- Veo now gives true portrait 720x1280 (aspect picker set to Portrait by veo_send.js): no side crop needed.
+- Veo glitches to check on the contact sheet: morphing/doubled parts in the first 2-4 s, extra objects in the background
+  (asked for "ONLY one plug and one socket" -> clean). Fix = use the clean seconds or regenerate one clip (~2 min).

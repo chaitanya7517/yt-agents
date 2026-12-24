@@ -1,0 +1,185 @@
+{
+ "voice": "audio/voice.wav",
+ "trim_tail_ms": 40,
+ "clip_audio": true,
+ "clip_audio_volume": 0.6,
+ "sfx_volume": 0.0,
+ "bgm": "auto",
+ "bgm_volume": 0.06,
+ "caption": {
+  "font": "Arial Black",
+  "size": 96,
+  "margin_v": 620
+ },
+ "shots": [
+  {
+   "start": 0.0,
+   "src": "clips/v1_blade.mp4",
+   "from": 4.0,
+   "speed": 1.2,
+   "zoom": "none"
+  },
+  {
+   "start": 1.1,
+   "src": "clips/v1_blade.mp4",
+   "from": 6.0,
+   "speed": 1.2,
+   "zoom": "punch"
+  },
+  {
+   "start": 2.2,
+   "src": "clips/v1_blade.mp4",
+   "from": 7.8,
+   "speed": 1.1,
+   "zoom": "tight"
+  },
+  {
+   "start": 3.4,
+   "src": "clips/v2_detent.mp4",
+   "from": 0.5,
+   "speed": 1.2,
+   "zoom": "none"
+  },
+  {
+   "start": 4.6,
+   "src": "clips/v2_detent.mp4",
+   "from": 2.2,
+   "speed": 1.1,
+   "zoom": "tight"
+  },
+  {
+   "start": 5.9,
+   "src": "clips/v2_detent.mp4",
+   "from": 4.0,
+   "speed": 1.0,
+   "zoom": "punch"
+  },
+  {
+   "start": 7.1,
+   "src": "clips/v2_detent.mp4",
+   "from": 6.0,
+   "speed": 1.1,
+   "zoom": "shake"
+  },
+  {
+   "start": 8.0,
+   "src": "clips/v2_detent.mp4",
+   "from": 8.0,
+   "speed": 1.0,
+   "zoom": "tight"
+  },
+  {
+   "start": 8.8,
+   "src": "clips/v3_spring.mp4",
+   "from": 1.0,
+   "speed": 1.2,
+   "zoom": "none"
+  },
+  {
+   "start": 9.9,
+   "src": "clips/v3_spring.mp4",
+   "from": 3.0,
+   "speed": 1.2,
+   "zoom": "punch"
+  },
+  {
+   "start": 11.0,
+   "src": "clips/v3_spring.mp4",
+   "from": 6.5,
+   "speed": 1.1,
+   "zoom": "tight"
+  },
+  {
+   "start": 12.1,
+   "src": "clips/v1_blade.mp4",
+   "from": 8.3,
+   "speed": 1.0,
+   "zoom": "punch"
+  },
+  {
+   "start": 13.3,
+   "src": "clips/v4_factory.mp4",
+   "from": 0.5,
+   "speed": 1.2,
+   "zoom": "none"
+  },
+  {
+   "start": 14.4,
+   "src": "clips/v4_factory.mp4",
+   "from": 2.5,
+   "speed": 1.1,
+   "zoom": "tight"
+  },
+  {
+   "start": 15.5,
+   "src": "clips/v4_factory.mp4",
+   "from": 5.0,
+   "speed": 1.2,
+   "zoom": "punch"
+  },
+  {
+   "start": 16.6,
+   "src": "clips/v5_molding.mp4",
+   "from": 1.0,
+   "speed": 1.1,
+   "zoom": "none"
+  },
+  {
+   "start": 17.7,
+   "src": "clips/v5_molding.mp4",
+   "from": 3.0,
+   "speed": 1.2,
+   "zoom": "tight"
+  },
+  {
+   "start": 18.6,
+   "src": "clips/v5_molding.mp4",
+   "from": 6.0,
+   "speed": 1.2,
+   "zoom": "punch"
+  },
+  {
+   "start": 19.3,
+   "src": "clips/v6b_ground.mp4",
+   "from": 1.0,
+   "speed": 1.0,
+   "zoom": "none"
+  },
+  {
+   "start": 20.4,
+   "src": "clips/v6b_ground.mp4",
+   "from": 3.0,
+   "speed": 1.0,
+   "zoom": "tight"
+  },
+  {
+   "start": 21.5,
+   "src": "clips/v6b_ground.mp4",
+   "from": 4.6,
+   "speed": 1.0,
+   "zoom": "punch"
+  },
+  {
+   "start": 22.7,
+   "src": "clips/v6b_ground.mp4",
+   "from": 7.8,
+   "speed": 1.0,
+   "zoom": "tight"
+  },
+  {
+   "start": 23.8,
+   "src": "clips/v3_spring.mp4",
+   "from": 8.0,
+   "speed": 1.0,
+   "zoom": "tight"
+  },
+  {
+   "start": 24.7,
+   "src": "clips/v1_blade.mp4",
+   "from": 8.6,
+   "speed": 1.0,
+   "zoom": "punch"
+  }
+ ],
+ "out": "output/short.mp4"
+}
