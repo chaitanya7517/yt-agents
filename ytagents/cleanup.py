@@ -54,6 +54,11 @@ def posted_state(ep_dir):
         return True, False, "published.json empty - skipped"
     if "video_id" in done:                     # long video (pipeline.publish): YouTube only
         done = {"youtube": done}
+    ig = done.get("instagram")
+    if isinstance(ig, dict) and ig.get("trial") and not ig.get("shared"):
+        # Instagram trial reel: non-followers only. Keep the video in case it must be re-posted as a normal Reel.
+        # After "Share to everyone" in the app, add "shared": true to published.json (or clean with --now).
+        return True, False, "Instagram trial reel not shared to followers yet"
     if "youtube" in done and "instagram" in done:
         return True, True, "YouTube + Instagram done"
     age = (time.time() - pj.stat().st_mtime) / 86400
