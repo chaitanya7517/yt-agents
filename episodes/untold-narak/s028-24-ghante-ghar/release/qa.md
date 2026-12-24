@@ -17,3 +17,4 @@
 - Cover: release/cover.jpg 1080x1920 (ytagents.thumbnail.reel_cover): question in the 3:4 grid crop, "24 घंटे" in gold box.
 - Ending: golden Bhola + "कमेंट में जय श्री हरि लिखिए… और ये बात अपने परिवार तक पहुँचाइए।" (no like/follow ask: new format, not a rule break warning).
 - Verdict: PASS (technical + facts). Owner to judge: length 77 s (vs our 30-35 s), Instagram API token invalid (code 190) - reconnect before posting.
+- 24 Dec 2026 ~16:55 IST: owner approved in chat ("you can post this tonight. I approve."). Approved --by Chaitanya; YouTube PcYvTwsp0Ug uploaded private, publishAt 21:00 IST; mp4 + cover on reels branch; queued for the 21:00 Instagram trial run (SS_PERFORMANCE).
