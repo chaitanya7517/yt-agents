@@ -12,6 +12,8 @@ Four parts, all on this channel (research: competitors.md):
   no glowing eyes, no snakes on faces, nothing that scares. Kathas may stay dramatic but never horror.
 - List reels: 30-45 s, numbered big text per item ("1️⃣ ..."), one picture per item, last line "Save करें और अपनों को भेजें".
 - Muhurat/panchang times only from research.md (Drik Panchang, New Delhi) + "अपने शहर का समय थोड़ा अलग हो सकता है".
+- Year-end/festival image chat (character sheet मीरा 32 + दादी 70, bright 3D family look): https://gemini.google.com/u/1/app/9d834af4e736cb8a (55 account in Brave).
+  Voice = same Algenib chat, prompt adds "andaaz GARAM, pyaara, bharose wala, koi thriller ya darr nahi" (y01, 44 s). Model episode: y01-saal-ant-5-cheezen (mk.py).
 - Still never: fear, paid/costly remedies, selling, "100% होगा". Upay only free and simple (दीपक, जल, दान, नाम-जप) and called परंपरा/मान्यता.
 
 ## Rules from 17 Dec 2026 (owner: "check what is wrong and implement it"; reasons in learnings.md). They win over anything older below.
