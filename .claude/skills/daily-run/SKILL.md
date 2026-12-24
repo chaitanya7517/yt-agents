@@ -60,7 +60,8 @@ SS_PERFORMANCE), YouTube copy as a free extra. Ask the owner only for logins.
    every reel 48 h or older not scored yet; grade it (HIT/OK/FLOP vs the median of the last 14). Apply the change
    rules of autopilot.md: one FLOP = no change; a weakness in 3 of the last 7 -> PROPOSE one fix under "Experiments"
    (the Sunday review decides). A HIT -> add its "भाग 2" as the next P row in calendar.md.
-3. **Tonight's reel already queued?** (first line of `channels/untold-narak/queue.txt` with QA PASS and
+3. **Fixed date?** If today's date is in autopilot.md "Fixed dates" with an episode, tonight's reel is that one
+   (go to step 5 with it; leave queue.txt as it is). Else: **tonight's reel already queued?** (first line of `channels/untold-narak/queue.txt` with QA PASS and
    `output/short.mp4`) -> skip to step 5.
 4. **Make tonight's reel**: topic by the 70/20/10 rule of autopilot.md from `calendar.md` (tick it). Format of
    autopilot.md (question hook, complete 60-90 s answer, source, remedy, CTA, premium `release/cover.jpg`).
@@ -76,7 +77,7 @@ SS_PERFORMANCE), YouTube copy as a free extra. Ask the owner only for logins.
    the owner must do (login only). Send a small preview file.
 
 ### 21:00 post run (task `narak-autopilot-post-9pm`)
-`python -X utf8 -m ytagents publish-short untold-narak <first line of queue.txt> --only insta --yes` (trial + cover
+`python -X utf8 -m ytagents publish-short untold-narak <today's "Fixed dates" episode in autopilot.md, else the first line of queue.txt> --only insta --yes` (trial + cover
 come from meta.json / reels branch); comment the pinned_comment (URL replaced by "लिंक बायो में 👆") on the Reel;
 when the YouTube Short is public, post the pinned_comment there. Remove the line from queue.txt, append
 `<ep> <date> Instagram TRIAL <code> + YouTube <id>` to posted.txt, commit published.json + push.

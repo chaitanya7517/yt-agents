@@ -13,6 +13,13 @@ video as a free extra. Posting needs NO owner approval (Narak autopilot exceptio
 One reel per day, never more (2-3 a day split the views in Dec). Time test: 21:00 fixed until 7 Jan 2027, then
 13:30 for 7 days (8-14 Jan), keep the slot with the higher median views; never change time and format in the same week.
 
+## Fixed dates (a reel made for one date)
+A reel listed here is posted at 21:00 on that date INSTEAD of the first queue line (the queue waits one day).
+Such reels are NOT put in queue.txt. The morning run of that date only prepares it (approve, YouTube, reels branch).
+| date | episode | note |
+|---|---|---|
+| 2026-12-31 | (filled by the year-end session) | पितृ ऋण year-end reel: Bhola alive, Amma's soul blesses him |
+
 ## Reel format (see competitors.md for the evidence)
 1. 0-1 s: the title question spoken + on screen, no greeting. Bhola (= the viewer's own soul) close-up. 2-3 stacked
    questions in the first 5 s, one shock word or number.
