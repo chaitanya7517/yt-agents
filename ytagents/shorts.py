@@ -401,3 +401,7 @@ def publish(channel, ep, video=None, only=None, yes=False, force=False):
         done["instagram"] = {"media_id": res[0], "url": res[1]}
         (rel / "published.json").write_text(json.dumps(done, indent=2, ensure_ascii=False), encoding="utf-8")
     print(json.dumps(done, indent=2, ensure_ascii=False))
+    if "youtube" in done and "instagram" in done:
+        from .cleanup import clean
+        print("Both posted - deleting this episode's images/audio/video to keep the disk free:")
+        clean(channel, ep, yes=True)

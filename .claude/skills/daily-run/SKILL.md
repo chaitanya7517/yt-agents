@@ -24,7 +24,8 @@ do not ask questions mid-run. When blocked, stop and report what the owner must 
    Found -> do not start an episode. Report the branch and say it must be finished and merged into main first.
 3. Videos waiting for approval (`output/*.mp4` exists, no `release/APPROVED`): if Narak has 2, or a long channel has 1, do not
    make more. Remind the owner to review. An unfinished episode in the main folder -> continue it, do not start a new one.
-4. Free space on C: at least 10 GB.
+4. Free disk first: `python -m ytagents clean-posted --yes` (deletes images/audio/video of episodes already posted on
+   both platforms, or posted 2+ days ago; text and json stay). Then free space on C: at least 10 GB.
 5. Gemini: open the channel's chat in a NEW built-in browser tab (never touch another chat's tab). Sign-in page or image limit
    -> stop; the owner signs in. A hidden pane is fine (S003 was made that way): files stay `.tmp`, see `gemini-web`. Never enter a password.
 

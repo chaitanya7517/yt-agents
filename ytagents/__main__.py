@@ -94,6 +94,10 @@ def main(argv=None):
     s.add_argument("channel"); s.add_argument("episode"); s.add_argument("--video"); s.add_argument("--only", choices=["youtube", "insta"])
     s.add_argument("--yes", action="store_true", help="no question (for a scheduled run the owner set up)")
     s.add_argument("--force", action="store_true", help="with --only youtube: upload again after deleting the old one")
+    s = sub.add_parser("clean-posted", help="free disk: delete images/audio/video of episodes already posted (dry run without --yes)")
+    s.add_argument("channel", nargs="?"); s.add_argument("episode", nargs="?")
+    s.add_argument("--yes", action="store_true", help="really delete (without it: only list)")
+    s.add_argument("--now", action="store_true", help="with an episode: clean it even if one platform is still waiting")
     s = sub.add_parser("insta-stats", help="recent Instagram posts with views/likes/comments/saves/shares")
     s.add_argument("channel")
     s = ep_cmd("publish-insta", "publish the episode's video as an Instagram Reel (needs a public video URL)")
@@ -149,6 +153,10 @@ def main(argv=None):
     if a.cmd == "publish-short":
         from .shorts import publish as publish_short
         publish_short(a.channel, a.episode, video=a.video, only=a.only, yes=a.yes, force=a.force)
+        return
+    if a.cmd == "clean-posted":
+        from .cleanup import clean
+        clean(a.channel, a.episode, yes=a.yes, now=a.now)
         return
     if a.cmd == "short":
         from .shorts import build as build_short
