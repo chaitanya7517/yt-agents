@@ -18,7 +18,7 @@ A reel listed here is posted at 21:00 on that date INSTEAD of the first queue li
 Such reels are NOT put in queue.txt. The morning run of that date only prepares it (approve, YouTube, reels branch).
 | date | episode | note |
 |---|---|---|
-| 2026-12-31 | (filled by the year-end session) | पितृ ऋण year-end reel: Bhola alive, Amma's soul blesses him |
+| 2026-12-31 | s029-pitru-rin-2027 | पितृ ऋण year-end reel: Bhola alive, Amma's soul blesses him (QA PASS 24 Dec, 38.7 s, music only, cover ready) |
 
 ## Reel format (see competitors.md for the evidence)
 1. 0-1 s: the title question spoken + on screen, no greeting. Bhola (= the viewer's own soul) close-up. 2-3 stacked
