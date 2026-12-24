@@ -51,10 +51,11 @@ do not ask questions mid-run. When blocked, stop and report what the owner must 
 - A step failed twice -> stop, say which step and what is already done, so the next run can continue.
 
 ## Untold Narak AUTOPILOT (owner 13 Dec 2026; NEW PLAN 24 Dec 2026 - read `channels/untold-narak/autopilot.md` first)
-For untold-narak the run DOES post, without asking: one reel per day at 21:00 IST, Instagram first (trial reel,
+For untold-narak the run DOES post, without asking: three reels a day (13:00, 18:00, 21:00 IST, see autopilot.md), Instagram first (trial reel,
 SS_PERFORMANCE), YouTube copy as a free extra. Ask the owner only for logins.
 
-### 07:30 morning run (task `narak-autopilot-morning-2`)
+### Make runs 07:30 / 11:30 / 15:30 (task `narak-autopilot-morning-2`)
+Steps 2 (scorecard) only at 07:30. Make reels until queue.txt has 2 QA-passed reels (max 2 per run), then step 6.
 1. Checks as above (pull, other work, disk: `clean-posted --yes`, Gemini). Step 1.3 does not apply.
 2. **Scorecard:** `python -X utf8 -m ytagents insta-stats untold-narak`; add a line to learnings.md "Scorecard" for
    every reel 48 h or older not scored yet; grade it (HIT/OK/FLOP vs the median of the last 14). Apply the change
@@ -66,28 +67,27 @@ SS_PERFORMANCE), YouTube copy as a free extra. Ask the owner only for logins.
 4. **Make tonight's reel**: topic by the 70/20/10 rule of autopilot.md from `calendar.md` (tick it). Format of
    autopilot.md (question hook, complete 60-90 s answer, source, remedy, CTA, premium `release/cover.jpg`).
    research.md first, images + voice via `gemini-web`, `python -m ytagents short`, QA until PASS, then
-   `release/meta.json` with `"insta_trial": "SS_PERFORMANCE"`, `publish_at` = today 15:30:00Z (21:00 IST), insta_caption
+   `release/meta.json` with `"insta_trial": "SS_PERFORMANCE"`, NO `publish_at` (the post run makes YouTube public at once), insta_caption
    (Hindi, question first line, source line, "चित्र और आवाज़ AI से बनाए गए हैं।", 5-8 hashtags), pinned_comment.
    Append the slug to queue.txt. QA fails twice -> do not queue; report.
 5. **Prepare the post**: `python -m ytagents approve untold-narak <ep> --by autopilot`;
-   `python -m ytagents publish-short untold-narak <ep> --only youtube --yes` (private until 21:00);
    put the mp4 and `release/cover.jpg` on the `reels` branch as `untold-narak/<ep>.mp4` and `untold-narak/<ep>_cover.jpg`.
    Commit text/json + push to main.
-6. Report in 4-5 lines of simple Hinglish: tonight's reel (title, hook line, length), yesterday's grade, anything
+6. Report in 4-5 lines of simple Hinglish: the reel(s) made (title, hook line, length), yesterday's grade, anything
    the owner must do (login only). Send a small preview file.
 
-### 21:00 post run (task `narak-autopilot-post-9pm`)
-`python -X utf8 -m ytagents publish-short untold-narak <today's "Fixed dates" episode in autopilot.md, else the first line of queue.txt> --only insta --yes` (trial + cover
+### Post runs 13:00 / 18:00 / 21:00 (task `narak-autopilot-post-9pm`)
+`python -X utf8 -m ytagents publish-short untold-narak <at 21:00 today's "Fixed dates" episode in autopilot.md, else the first line of queue.txt> --yes` (both platforms, YouTube public at once; trial + cover
 come from meta.json / reels branch); comment the pinned_comment (URL replaced by "लिंक बायो में 👆") on the Reel;
 when the YouTube Short is public, post the pinned_comment there. Remove that episode's line from queue.txt (only if it is in it; a fixed-date reel is not), append
 `<ep> <date> Instagram TRIAL <code> + YouTube <id>` to posted.txt, commit published.json + push.
-Nothing queued -> report "aaj reel nahi bani" and stop. Token/login error -> report it; never enter a password.
+Nothing queued -> skip this slot, report "is slot ki reel nahi bani" in one line and stop. Token/login error -> report it; never enter a password.
 
 ### Sunday 10:00 weekly review (task `narak-weekly-review`)
 Median, best and worst reel of the week and why (hook / ending / topic / cover); judge last week's experiment
 (keep or roll back, write it); decide at most ONE new rule (learnings.md "Experiments"); refresh calendar.md
 (>= 30 open rows: new viral topics of the last 30 days in the niche via the YouTube API, and viewer questions from
-our comments); for the 7-day time test (8-14 Jan 2027 at 13:30) tell the owner on 4 Jan to change the 21:00 task time (a scheduled run can not edit tasks); on 18 Jan compare and keep the winner.
+our comments); compare the three post slots (13:00 / 18:00 / 21:00) by median views; on 3 Jan 2027 judge 3-a-day vs the 1-a-day week (views per reel AND total) and recommend 2, 3 or 4 a day to the owner (a scheduled run can not edit tasks).
 Report to the owner in 5 lines.
 
 ## Jyotish Rahasya (owner, 15 Dec 2026: "make the video every morning, like Narak")

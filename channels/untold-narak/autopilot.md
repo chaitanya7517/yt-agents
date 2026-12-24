@@ -3,15 +3,20 @@
 Owner: "rozana ek reel, mera daily intervention nahi rahega." Instagram is the main platform; YouTube gets the same
 video as a free extra. Posting needs NO owner approval (Narak autopilot exception in CLAUDE.md). Ask the owner only for logins.
 
-## Schedule (IST)
+## Schedule (IST) - 3 reels a day from 25 Dec 2026 (owner 24 Dec: "continuous rakho, limit nahi")
 | When | Task | What |
 |---|---|---|
-| 07:30 daily | `narak-autopilot-morning-2` | score reels, pick topic, make tonight's reel, queue it |
-| 21:00 daily | `narak-autopilot-post-9pm` | post the queued reel: Instagram trial (SS_PERFORMANCE) + YouTube, comment |
+| 07:30, 11:30, 15:30 | `narak-autopilot-morning-2` | make reels until 2 QA-passed reels wait in queue.txt (max 2 per run); the 07:30 run also does the scorecard |
+| 13:00, 18:00, 21:00 | `narak-autopilot-post-9pm` | post the first queue line: Instagram trial (SS_PERFORMANCE) + YouTube public, comments |
 | Sun 10:00 | `narak-weekly-review` | topic bank refresh, at most one rule change, 5-line report to owner |
 
-One reel per day, never more (2-3 a day split the views in Dec). Time test: 21:00 fixed until 7 Jan 2027, then
-13:30 for 7 days (8-14 Jan), keep the slot with the higher median views; never change time and format in the same week.
+Why 3 is fine now: every reel is a TRIAL reel, shown to non-followers first, so followers' feeds are not flooded
+(in Dec, 2-3 normal posts a day split the views; trials change that). Limits: Instagram API 100 posts / 24 h (we use 3);
+the real limit is making quality reels in Gemini web (images, voice, Veo) - if Gemini blocks or slows, post fewer,
+never lower the quality. Test for 7 days (25-31 Dec): compare views per reel and total views with the 1-a-day week;
+the Sunday review of 3 Jan decides 3, 2 or 4 a day. Empty queue at a post slot = skip that slot (no rushed reel).
+The Sunday review also compares the three slots (13:00 / 18:00 / 21:00) instead of the old 13:30 time test.
+Backlog: `s026-agla-janam-4` (35 s, made 23 Dec, never posted, no QA yet) - QA it, add cover + trial meta, queue it if PASS.
 
 ## Fixed dates (a reel made for one date)
 A reel listed here is posted at 21:00 on that date INSTEAD of the first queue line (the queue waits one day).
