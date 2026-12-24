@@ -28,8 +28,13 @@ Step-by-step production (images, voice, timing, build, publish): see `workflow.m
 ## Voice and cast are fixed (owner rule, 2026-12-10)
 - ONE voice only in every Short: the series Puck voice. No character voices, no pitch or echo effects. Say who speaks in the text ("भोला बोला…").
 - Only the cast of brand/characters_v1.jpg (भोला, यमदूत, यमराज, चित्रगुप्त), with the same soft round faces and clothes as the sheet.
-  No new characters. Realistic close-ups drift away from the sheet: use medium shots and describe the sheet clothes in the prompt
+  No new characters (except अम्मा below). Realistic close-ups drift away from the sheet: use medium shots and describe the sheet clothes in the prompt
   (see suffix_v3 in episodes/untold-narak/t01-adalat-chappal/prompts.json).
+- Owner approved (24 Dec 2026): भोला = the viewer's own soul on screen (hook speaks to "you", as in s027, 118K views).
+  Colour code: BLUE glow = suffering / waiting; GOLDEN glow = peace / mukti, only at the end.
+  Expression sheet v2: brand/bhola_expressions_v2.png (8 poses: रोना, प्रणाम, डर, घर की याद, अकेला, चुप, रस्सी, मुक्ति);
+  attach it with characters_v1.jpg for every Bhola image. Gemini chat 9b39efa5d31ad811 (/u/1/).
+- अम्मा (brand/amma_soul_v1.png: alive, blue soul, golden) is the ONE female soul, only for mother/wife topics.
 
 ## Shorts format from S012 (owner OK 13 Dec 2026, after measuring @sochozaratv)
 - Every Short is a complete story on its own: a new viewer understands it without any earlier part. Bhola and family stay
