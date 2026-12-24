@@ -18,3 +18,4 @@ Checked by Claude (session that made it):
 Not in queue.txt (fixed-date reel, autopilot.md "Fixed dates").
 
 24 Dec, v2: new 3.3 s hook (bold 2026 | 2027 + 'साल जाने से पहले… ये एक काम ज़रूर करना' on screen from frame 1, no fade-in); line 1 now 'अम्मा की याद आई…'. Frames 0/0.3/1.2/1.5/2.6/3.6/4.5 checked; the answer to the hook comes at 'साल का आख़िरी पुण्य — उनके नाम' (~15 s).
+- 24 Dec 17:40 IST: owner moved the post to 24 Dec 19:00 IST (trial). Approved by Chaitanya, YouTube uploaded private with publishAt 13:30Z, mp4 + cover on the reels branch, one-time task post-narak-s029-trial-7pm posts the Instagram trial.
