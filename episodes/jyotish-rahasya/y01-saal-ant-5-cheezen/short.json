@@ -1,10 +1,9 @@
 {
- "badge": "ज्योतिष रहस्य",
- "hook_text": "ये 5 चीज़ें निकालें",
- "hook_from": 0,
- "hook_to_line": 2,
- "end_text": "{\\fs70\\c&H00E5FF&}वास्तु मान्यता\\N{\\fs60\\c&HFFFFFF&}Save • Share • Follow\\N{\\fs56\\c&HFFFFFF&}कल: 2027 किस ग्रह का साल?",
- "end_from_line": 10,
+ "look": "clean",
+ "cap_size": 90,
+ "cap_margin": 540,
+ "badge": "",
+ "end_text": "",
  "source": "Vastu folk beliefs (research.md)",
  "lines": [
   {

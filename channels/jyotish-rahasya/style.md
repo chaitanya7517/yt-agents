@@ -2,6 +2,9 @@
 DRAFT for the pilot (14 Dec 2026). Not approved yet: the owner gives 2-3 reference videos, then the
 reference-style agent rewrites this and the owner approves.
 
+## Text on video (owner 24 Dec 2026 evening, wins over everything below): ONLY the spoken words as captions, Narak look
+(short.json `"look": "clean"`, cap_size 90, cap_margin 540). No badge, no hook text, no end card, no channel name/watermark.
+
 ## Direction from 24 Dec 2026 (owner: "ज्योतिष रहस्य = har topic; log dar rahe hain, don't want this") - wins over older rules where they differ
 Four parts, all on this channel (research: competitors.md):
 1. 🪔 त्योहार + शुभ मुहूर्त: what to do on which day, time windows; posted 1-2 days before so people save it.

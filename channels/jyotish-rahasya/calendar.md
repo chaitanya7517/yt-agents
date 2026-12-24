@@ -26,7 +26,7 @@ Every item = tradition/मान्यता said as such; facts and dates from 
 - [x] q04 क्या अकाल मृत्यु सच में होती है? (owner's own question, 17 Dec 13:00 slot, 50-60 s) - Garuda Purana Preta Kalpa 24.1-2, Charaka Vimana 3.38 + 3.24, Manusmriti 1.83 (sources and - POSTED 18 Dec 13:00 (YT UROSMKZ9Mhw; IG reel DhFSbefQ8VI, 13:40)
   texts in research-2026-12-16-viral.md). Hook: "गरुड़ ने विष्णु से पूछा… वेद कहते हैं, समय से पहले कोई नहीं मरता। फिर लोग जल्दी क्यों चले जाते हैं?" Then the cart axle (full time / breaks early),
   then 400-300-200-100 years, twist: it began with people eating too much. Gentle, no fear, no remedy, no suicide.
-- [ ] p02 शनि की एक नज़र… और गणेश जी का सिर कट गया (18 Dec, 30-35 s) - Brahma Vaivarta Purana, Ganapati Khanda (check chapter). Hook: "शनि ने एक बार देखा… और गणेश जी का सिर कट गया।"
+- [-] SKIPPED (owner 24 Dec: "false video" - Shani's look causing Ganesha's head loss is not settled, do not post; video stays unposted) p02 शनि की एक नज़र… और गणेश जी का सिर कट गया (18 Dec, 30-35 s) - Brahma Vaivarta Purana, Ganapati Khanda (check chapter). Hook: "शनि ने एक बार देखा… और गणेश जी का सिर कट गया।"
 - [ ] p12 व्रत में प्याज-लहसुन क्यों नहीं खाते? (राहु-केतु) - probably लोककथा: find the text first, say लोककथा if none
 - [ ] p13 रात में कुत्ता क्यों रोता है? यमराज के दो कुत्ते - Rigveda 10.14.10-12 (the dogs are there; the crying is folk belief: say so)
 - [ ] p14 शनिदेव लंगड़ाकर धीरे क्यों चलते हैं? - find the text first (पिप्पलाद / यम-छाया versions differ)

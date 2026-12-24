@@ -20,8 +20,7 @@ for i,t,p,tr,xf,_ in L:
     if tr: d["trans"]=tr
     lines.append(d)
 f=os.path.join(E,"short.json"); old=json.load(open(f,encoding="utf-8")) if os.path.exists(f) else {}
-s={"badge":"ज्योतिष रहस्य","hook_text":"ये 5 चीज़ें निकालें","hook_from":0,"hook_to_line":2,
-"end_text":"{\\fs70\\c&H00E5FF&}वास्तु मान्यता\\N{\\fs60\\c&HFFFFFF&}Save • Share • Follow\\N{\\fs56\\c&HFFFFFF&}कल: 2027 किस ग्रह का साल?","end_from_line":len(L)-1,
+s={"look":"clean","cap_size":90,"cap_margin":540,"badge":"","end_text":"",
 "source":"Vastu folk beliefs (research.md)","lines":lines,"xfade":.45,
 "whoosh":[n+1 for n,l in enumerate(L) if l[3]],"music":"none",
 "voice_fx":"highpass=f=70,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3000:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=2:attack=15:release=200:makeup=2"}
