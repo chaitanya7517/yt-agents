@@ -14,6 +14,7 @@ NOTE: this translation is the Saroddhara (summary of the Pretakalpa); chapter nu
 - So the script asks the popular question, then says honestly: शास्त्र घंटे नहीं गिनता, बस "कुछ समय बाद" कहता है.
 
 ## Facts used (only these go in the script)
+0. ch. I v.7-13: the teaching is Vishnu's answer to Garuda's question (v.10 "Now I wish to hear about the fearsome Way of Yama"; v.13 "The Blessed Lord said: Listen, O Lord of Birds..."). Line 3 uses this frame.
 1. ch. I v.32: at death Yama's servants drag the thumb-sized soul out of the body.
 2. ch. I v.33: a noose round the neck; they lead him a long way.
 3. ch. I v.36-38: hears relatives weeping; hungry, thirsty, shelterless, waterless road.
@@ -38,3 +39,6 @@ NOTE: this translation is the Saroddhara (summary of the Pretakalpa); chapter nu
 - Never "24 घंटे में होता है" as a fact; never "मैंने देखा". Say "शास्त्र कहता है".
 - No fear line about souls without pinda (ch. I v.45 exists, but left out: no "share or else" fear).
 - Remedy is for everybody (dan in their name), not only the son's pinda.
+
+## v2 (24 Dec, orchestrator's hook findings from 9 top competitor videos)
+Stacked questions in the first 5 s, Garuda-asks-Vishnu trust frame, faster pace (~3.3 words/s). Wording is ours.
