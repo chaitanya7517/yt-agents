@@ -151,6 +151,14 @@ def publish_reel(channel, video_url, caption, share_to_feed=True, cover_url=None
     return mid, link
 
 
+def comment(channel, media_id, text):
+    """Post a comment on our own post as the page (the API cannot pin it; pin by hand in the app if wanted)."""
+    tok = _token(channel)
+    r = _req("POST", f"{_api(tok)}/{media_id}/comments", {"message": text, "access_token": tok})
+    print(f"OK: comment {r.get('id')} posted")
+    return r.get("id")
+
+
 def stats(channel, limit=30):
     """Recent posts with likes / comments / views (if the token allows insights) - printed as a table."""
     tok = _token(channel)
