@@ -1,0 +1,30 @@
+{
+ "speed": 0.85,
+ "hold_end": 3.2,
+ "end_zoom": 1.05,
+ "year_y": 520,
+ "closing_start": 9.4,
+ "closing_y": 700,
+ "mark_y": 200,
+ "watermark": false,
+ "music": "clips/M3_music.mp4",
+ "music_start": 0,
+ "cover_at": 6.0,
+ "cta": {
+  "text": "कमेंट करें {\\c&H50C8F5&}ॐ नमो नारायण",
+  "sub": "उनके नाम एक प्रार्थना",
+  "y": 330,
+  "w": 720,
+  "h": 112,
+  "start": 11.4
+ },
+ "clip": "clips/L_wc_maa.mp4",
+ "seam_x": 566,
+ "out": "option_maa.mp4",
+ "cover": "cover_maa.jpg",
+ "closing_note": [
+  "माँ की शॉल में",
+  "आज भी माँ की खुशबू है…"
+ ],
+ "closing": []
+}
