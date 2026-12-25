@@ -13,6 +13,7 @@ Posting starts only when BOTH exist in `profile.yaml`: `youtube.channel_id` and 
 system user jyotish-publisher). Until then: the morning run still makes reels, but keeps at most 3 waiting in
 `queue.txt` (then it makes nothing and only reminds the owner), and the 19:00 run reports "accounts missing" in 1 line.
 If only one account is connected, post to that one.
+**Status 25 Dec 2026: both connected** (YouTube UCFamEjrXem7an-CxTdicAUw, Instagram 17841454660231870, Creator/Education). Gate open.
 
 ## Schedule (IST)
 | When | Task | What |
