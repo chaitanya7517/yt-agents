@@ -11,11 +11,12 @@ The daily run takes the first open row and ticks it. The end card of each Short 
 
 ## YEAR-END SERIES (owner 24 Dec 2026: "saal ka ant, saal ki shuruaat - log share, save karenge") - FIRST, one per day at 13:00 IST
 Bright, auspicious look (style.md "Direction from 24 Dec"). 30-45 s list reels, big numbered text, last line "Save करें, अपनों को भेजें".
+Owner 25 Dec: "aaj 5-6 reels daalni hai, rukna nahi" - this series is approved to post the same day it is ready (IG + YT), till 1 Jan.
 Every item = tradition/मान्यता said as such; facts and dates from research.md (panchang: Drik Panchang, New Delhi, "अपने शहर का समय अलग हो सकता है").
-- [ ] y01 साल ख़त्म होने से पहले घर से ये 5 चीज़ें निकाल दें (26 Dec)
+- [x] y01 साल ख़त्म होने से पहले घर से ये 5 चीज़ें निकाल दें - IG posted 25 Dec 11:05 (normal; trial needs 1000 followers), YT public 26 Dec 13:00
 - [ ] y02 2027 किस ग्रह का साल है? अंक ज्योतिष: 2+0+2+7=11 -> 2 = चंद्र (27 Dec) - VIDEO READY 25 Dec, QA PASS, owner said yes; scheduled 27 Dec 13:00 (YT Cw9h3HDlPrQ; IG by task jyotish-y02-insta-1pm; episode y02-2027-chandra-saal)
 - [ ] y03 12 राशियों का 2027 का शुभ रंग - "अपनी राशि ढूंढो, अपनों को भेजो" (28 Dec)
-- [ ] y04 राशि के अनुसार नए साल का एक संकल्प (29 Dec)
+- [x] y04 2027 के 4 संकल्प - "ये वीडियो ख़ुद को भेजें" (owner 25 Dec manifestation ask; replaced राशि संकल्प) - posted 25 Dec ~11:15 IST, YT 3nONC72oGIs, IG DhXCPtMBBTR
 - [ ] y05 31 दिसंबर की रात क्या करें, क्या न करें (30 Dec)
 - [ ] y06 साल के आख़िरी दिन ये 3 काम - दीपक, दान, आभार (31 Dec)
 - [ ] y07 नए साल के पहले दिन सुबह ये 5 काम + 1 Jan का पंचांग, राहुकाल (1 Jan)
