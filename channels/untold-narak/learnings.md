@@ -240,3 +240,10 @@ date | ep | views | avg watch s | watch % | shares | saves | follows | grade
   (e02 29, e03 24, e04 22, e06 23; e05 43 with fast cuts). That is the hook rule (3 of 7), but all of them are the Dadaji format that
   was stopped on 23 Dec. s027 (Narak theme, "आपकी आत्मा" hook, fast cuts) has 53%. So: keep the s027 hook shape and judge the
   60-90 s answer format (s028, s030) first; note their length makes watch % lower, so compare watch seconds too.
+
+## 25 Dec 2026 - why s027 got 3.2 lakh and s031 (panchak) 4k
+- s027: 33 s, Veo clip per line + auto cuts + whoosh, emotional family angle (soul cries, son's pind), "आपकी आत्मा" first words,
+  answer in the last line, 53% avg watch (17.7 s). s031: 43 s, still pictures + slow crossfades, no whoosh, rules/fear topic,
+  remedy list at the end, 31% avg watch. s028 (same topic as s027, 25 lines lecture) got 703.
+- 6 trial reels on 25 Dec (5 shawl + panchak) competed with each other.
+- Lesson: keep the s027 recipe (30-35 s, motion every line, family emotion, payoff at the end). Test: s032 = भाग 2 with the same recipe.
