@@ -16,3 +16,8 @@
 - Frames 1/4/7/8.7/11/13.5 s looked at: same 3 faces all through, no morphing, hands OK; papa starts partly on the 2027
   side (Veo) and steps back - fine. Nobody dies or cries hard; parents smile and wave.
 - Text above the Instagram bottom zone (lowest = closing line y=545); watermark small at the top.
+
+## v4 (felt family, viral formula) - checked again
+- 15.00 s, 1080x1920; frames at 1/5/7/8.3/10/13 s: same 3 faces, no morphing; the dissolve is golden sparkles (gentle).
+- Text: years with soft shadow so 2027 reads on peach; closing line at y=700-800, far above the Instagram bottom zone.
+- Caption/comment: gratitude + daan in Hari's name + name-in-comments; no luck promises, no threats.

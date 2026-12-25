@@ -1,13 +1,14 @@
-# x2027-roshni - 2026 | 2027 split-screen trial (owner, 25 Dec 2026) - Instagram ONLY
+# x2027-roshni v4 - 2026 | 2027 split-screen trial (owner, 25 Dec 2026) - Instagram ONLY
 
-v3 (owner rejected v1/v2 "diya dada": wants feel - maa, papa, beta walking, the two stop behind - and strong audio).
-Format from the viral year-end split reels (kosmosdesignlab, u.gumus1 ...): format only, our own family, nothing traced.
-
-- One Veo clip (Gemini Ultra, Create video, Portrait), 10 s, Pixar-style 3D, locked wide side view:
-  LEFT = cold blue snowy night (2026), RIGHT = warm peach dawn (2027); Veo's edge at x=369/720 -> our line at x=553/1080.
-- Story: maa (saree), papa (kurta + shawl) and their son walk hand in hand; at the line the parents stop, the boy turns and
-  hugs maa, papa kneels and joins; maa puts a small lit diya in his hands; he walks into 2027, turns back; they smile and wave.
-- Last frame held 4 s with a slow push-in (seam stays fixed) + "माँ-पापा का आशीर्वाद… / हर नए साल की पहली रोशनी".
-- Audio: Gemini Create music, our own instrumental (bansuri + felt piano + tanpura, swell with drum hit + wordless choir at ~7 s
-  = the moment the boy crosses). No voice. 14.0 s.
-- Unused takes in clips/: D (tracking, tilak), F (clay family), A/B/C (diya / cow, v1).
+v1/v2 (diya dada) and v3 (Pixar family with scenery) rejected by the owner: "go to Instagram and see how people make it".
+v4 copies the FORMAT of the top reels (see research.md), with our own family and pictures:
+- One Veo clip (Gemini Ultra), felt/wool stop-motion miniature, locked symmetrical shot; LEFT navy snowy night, RIGHT plain
+  peach glow, only a snowy floor; edge at x=372/720 (no drawn line, like the originals).
+- Maa (maroon saree), papa (brown shawl) and their son (mustard sweater) walk hand in hand to the edge; the parents stop,
+  papa gives him a lit clay diya, maa bends to him; the parents turn into golden sparkles that rise; the boy stands alone in
+  2027, diya at his heart, eyes closed.
+- Clip slowed to 0.85x (11.8 s) + 3.2 s held end with a slow push-in = 15.0 s. Closing line: "जो 2027 में साथ नहीं आ सके… /
+  उनकी रोशनी साथ आई". Years thin white at 27% height.
+- Audio: Gemini Create music (solo felt piano -> bansuri + tanpura -> strings + soft choir), started at 2.0 s so the swell lands
+  on the golden sparkles (~8 s). No voice.
+- Unused takes in clips/: H (dada-dadi-pota felt, also good - backup / part 2), I (clay, run-back hug), D/E/F (v3), A/B/C (v1).

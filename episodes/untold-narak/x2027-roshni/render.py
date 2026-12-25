@@ -1,7 +1,7 @@
-"""x2027-roshni v3 - year-end split-screen reel (2026 | 2027): maa-papa walk their son to the new year.
+"""x2027-roshni v4 - year-end split-screen reel (2026 | 2027), the viral formula (research.md) with our own family.
 Run from the repo root:  python -X utf8 episodes/untold-narak/x2027-roshni/render.py
-Needs clips/E_family_hug.mp4 (Gemini Veo, 720x1280) and clips/M_music.mp4 (Gemini Create music, 28 s).
-Writes output/short.mp4 and release/cover.jpg.  (v1/v2 = diya dada, rejected by the owner 25 Dec.)
+Needs spec.clip (Gemini Veo, 720x1280) and spec.music (Gemini Create music).
+Writes output/short.mp4 and release/cover.jpg.  (v1/v2 diya dada, v3 Pixar family: rejected by the owner 25 Dec.)
 """
 import json
 import subprocess
@@ -27,6 +27,8 @@ def run(cmd):
 
 clip_len = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(CLIP)],
                                 capture_output=True, text=True).stdout)
+SPEED = spec.get("speed", 1.0)          # <1 = slower (felt stop-motion hides the frame repeats)
+clip_len = clip_len / SPEED
 total = round(clip_len + HOLD, 2)
 
 
@@ -41,8 +43,8 @@ ass = [
     "[V4+ Styles]",
     "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, "
     "StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-    "Style: Y,Mukta ExtraLight,132,&H00FFFFFF,&H00FFFFFF,&H70000000,&H96000000,0,0,0,0,100,100,10,0,1,0.6,1.5,5,20,20,0,1",
-    "Style: C,Mukta Light,78,&H00FFFFFF,&H00FFFFFF,&H70000000,&H96000000,0,0,0,0,100,100,0,0,1,1.0,2.5,5,60,60,0,1",
+    "Style: Y,Mukta ExtraLight,132,&H00FFFFFF,&H00FFFFFF,&H50402020,&H70402020,0,0,0,0,100,100,10,0,1,0.9,2.5,5,20,20,0,1",
+    "Style: C,Mukta Light,78,&H00FFFFFF,&H00FFFFFF,&H50402020,&H70402020,0,0,0,0,100,100,0,0,1,1.3,3,5,60,60,0,1",
     "Style: M,Mukta Light,40,&H00FFFFFF,&H00FFFFFF,&H64000000,&H96000000,0,0,0,0,100,100,6,0,1,0.8,1.5,5,40,40,0,1",
     "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
 ]
@@ -64,13 +66,12 @@ zmax = spec["end_zoom"]
 # zoom 1.0 during the clip, then 1.0 -> zmax over the held frame; x keeps the seam at the same screen x
 z = f"if(lt(on,{n0}),1,1+({zmax}-1)*(on-{n0})/{max(n_tot-n0,1)})"
 fc = [
-    f"[0:v]fps={FPS},scale={W}:{H}:flags=lanczos,setsar=1,tpad=stop_mode=clone:stop_duration={HOLD},"
+    f"[0:v]setpts=PTS/{SPEED},fps={FPS},scale={W}:{H}:flags=lanczos,setsar=1,tpad=stop_mode=clone:stop_duration={HOLD},"
     f"zoompan=z='{z}':x='{SEAM}*(1-1/zoom)':y='(ih-ih/zoom)*0.45':d=1:s={W}x{H}:fps={FPS},"
     f"unsharp=5:5:0.4,eq=saturation=1.04[s]",
-    f"[s]drawbox=x={SEAM-6}:y=0:w=12:h={H}:color=0xFFE6C0@0.14:t=fill,"
-    f"drawbox=x={SEAM-1}:y=0:w=2:h={H}:color=0xFFFFFF@0.85:t=fill[ln]",
+    "[s]null[ln]",   # v4: no drawn line - Veo's own clean edge, like the viral reels
     f"color=black:s={W}x{H}:d={total},format=rgba,geq=r=0:g=0:b=0:"
-    f"a='255*(0.30*clip((700-Y)/700,0,1)+0.45*clip((Y-1300)/620,0,1))'[gr]",
+    f"a='0'[gr]",
     f"[ln][gr]overlay=0:0:shortest=1,ass='{assp}':fontsdir='{fonts}':shaping=complex,"
     f"fade=t=in:st=0:d=0.2,fade=t=out:st={total-0.7:.2f}:d=0.7,format=yuv420p[v]",
     f"[1:a]atrim=start={spec['music_start']},asetpts=PTS-STARTPTS,aresample=48000,afade=t=in:d=0.3,"

@@ -1,17 +1,18 @@
 {
- "clip": "clips/E_family_hug.mp4",
- "seam_x": 553,
- "hold_end": 4.0,
- "end_zoom": 1.07,
- "year_y": 300,
- "closing_start": 10.2,
+ "clip": "clips/G_felt_parents.mp4",
+ "seam_x": 558,
+ "speed": 0.85,
+ "hold_end": 3.2,
+ "end_zoom": 1.05,
+ "year_y": 520,
+ "closing_start": 9.6,
  "closing": [
-  "माँ-पापा का आशीर्वाद…",
-  "हर नए साल की पहली रोशनी"
+  "जो 2027 में साथ नहीं आ सके…",
+  "उनकी रोशनी साथ आई"
  ],
- "closing_y": 445,
+ "closing_y": 700,
  "mark_y": 200,
- "music": "clips/M_music.mp4",
- "music_start": 0,
- "cover_at": 8.8
+ "music": "clips/M2_music.mp4",
+ "music_start": 2.0,
+ "cover_at": 6.4
 }
