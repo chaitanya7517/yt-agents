@@ -41,9 +41,10 @@ handles:                   # owner creates the accounts; checked 24 Dec 2026 eve
 bio: "See what really happens inside your body 🔬 Gym • Diet • Recovery — in 3D. New fact daily."
 
 youtube:
-  channel_id: ""
+  channel_id: "UCFamEjrXem7an-CxTdicAUw"
   token_secret: YT_TOKEN_FITXRAY_3D
   category_id: 26          # Howto & Style
+  handle: "@fitxray3d"
 instagram:
   username: ""
   user_id: ""
