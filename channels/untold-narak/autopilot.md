@@ -3,14 +3,11 @@
 Owner: "rozana ek reel, mera daily intervention nahi rahega." Instagram is the main platform; YouTube gets the same
 video as a free extra. Posting needs NO owner approval (Narak autopilot exception in CLAUDE.md). Ask the owner only for logins.
 
-## ON HOLD (owner, 25 Dec 2026 09:30 IST) - read this first
-Owner: the trial reels get few views, the fast-cut transitions are not good; he wants short reels in the s029 theme (silent soft
-crossfades, thin written text, no whoosh) and wants to SEE A SAMPLE first.
-Correction (owner, 25 Dec ~11:00): NOT the silent music version - a regular reel with Puck VOICE, NO background music, soft crossfades
-(short.json `music: none`, `xfade: 0.45`, no `cuts`, no `whoosh`), topic researched first. v2 of s031 is that sample. Until he says yes to the sample `s031-panchak-maut`:
-- make runs: make and queue NOTHING (the 07:30 scorecard still runs). Post runs: queue is empty, skip the slot.
-- `s030-maut-ka-dard` and `s026-agla-janam-4` (old fast-cut style) are finished but held; do not put them back without the owner.
-After his yes: remove this block and write the new format below.
+## PAUSED (owner, 25 Dec 2026 13:06 IST) - read this first
+Owner paused ALL schedulers ("main jo bolta hoon wo karta hoon"). Make, queue or post nothing on your own; work only on what he asks for
+in chat. Do not switch the scheduled tasks on again unless he says so.
+- `s031-panchak-maut` = the approved sample of the new format (owner's yes, 25 Dec).
+- `s030-maut-ka-dard` and `s026-agla-janam-4` (old fast-cut style) are finished but held; do not post them without the owner.
 
 ## Schedule (IST) - 3 reels a day from 25 Dec 2026 (owner 24 Dec: "continuous rakho, limit nahi")
 | When | Task | What |
@@ -25,7 +22,7 @@ the real limit is making quality reels in Gemini web (images, voice, Veo) - if G
 never lower the quality. Test for 7 days (25-31 Dec): compare views per reel and total views with the 1-a-day week;
 the Sunday review of 3 Jan decides 3, 2 or 4 a day. Empty queue at a post slot = skip that slot (no rushed reel).
 The Sunday review also compares the three slots (13:00 / 18:00 / 21:00) instead of the old 13:30 time test.
-Backlog: none (`s026-agla-janam-4` fixed, QA PASS and queued on 25 Dec).
+Backlog: none.
 
 ## Fixed dates (a reel made for one date)
 A reel listed here is posted at 21:00 on that date INSTEAD of the first queue line (the queue waits one day).
@@ -35,9 +32,12 @@ Such reels are NOT put in queue.txt. The morning run of that date only prepares 
 | 2026-12-31 | (none - s029 posted 24 Dec) | s029-pitru-rin-2027 was moved by the owner to 24 Dec 19:00 IST (trial, one-time task post-narak-s029-trial-7pm); nothing extra on 31 Dec, the queue runs as usual |
 
 ## Reel format (see competitors.md for the evidence)
+Look and sound (owner, 25 Dec 2026, replaces fast cuts; sample = s031): Puck voice, NO background music, soft crossfades
+(short.json `look: clean`, `music: none`, `xfade: 0.45`, no `cuts`, no `whoosh`), short (s031 is 43 s). Strong first 3 s.
+End with a line of bhakti and a comment ask ("जय श्री हरि"). Research the topic first. Nothing vulgar.
 1. 0-1 s: the title question spoken + on screen, no greeting. Bhola (= the viewer's own soul) close-up. 2-3 stacked
    questions in the first 5 s, one shock word or number.
-2. Complete answer, step by step, 60-90 s (up to 120 s if every line adds a fact). Garuda asks Vishnu frame is welcome.
+2. Complete answer, step by step, as short as the topic allows (about 45 s). Garuda asks Vishnu frame is welcome.
 3. Source on screen: "गरुड़ पुराण, <कल्प/अध्याय>". Say "शास्त्र कहता है", never "मैंने देखा".
 4. One remedy the viewer can do for their family (only from research.md).
 5. Golden mukti beat + "कमेंट में जय श्री हरि लिखें" + share line.
