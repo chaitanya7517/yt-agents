@@ -1,0 +1,70 @@
+{
+ "look": "clean",
+ "loop": true,
+ "cap_size": 104,
+ "cap_margin": 620,
+ "badge": "",
+ "end_text": "",
+ "top_text": "सपने में हाथी दिखा?",
+ "top_to": 3.2,
+ "top_size": 185,
+ "top_margin": 235,
+ "source": "BVP 4.77.14-15, 43-45; 4.82.37",
+ "lines": [
+  {
+   "img": "D10_A_HOOK",
+   "text": "सपने में… हाथी ने सूँड से उठा लिया?",
+   "cuts": "auto"
+  },
+  {
+   "img": "D10_B_LOOP",
+   "text": "डरिए मत… ये राजा वाला सपना है!",
+   "cuts": "auto"
+  },
+  {
+   "img": "D10_C_RAJ",
+   "text": "ब्रह्मवैवर्त पुराण कहता है… हाथी उठाकर सिर पर बिठाए, तो राज मिलता है।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D10_D_AAJ",
+   "text": "आज के हिसाब से समझिए… बड़ा पद, बड़ा सम्मान।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D10_E_CHADHA",
+   "text": "हाथी पर चढ़े… तो धन।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D10_F_GAAY",
+   "text": "अचानक गाय मिल गई? तो ज़मीन का लाभ।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D10_G_BHAAGI",
+   "text": "पर गाय बछड़े के साथ… घर से डरकर भाग जाए?",
+   "cuts": "auto"
+  },
+  {
+   "img": "D10_H_LAXMI",
+   "text": "मान्यता है… लक्ष्मी भी साथ चली जाती है।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D10_Y_MANYATA",
+   "text": "ये पुरानी मान्यता है… भविष्यवाणी नहीं।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D10_Z_ASK",
+   "text": "आपको कौन सा सपना आया था? लिखिए… अगली बार उसी का राज़।",
+   "cuts": "auto"
+  }
+ ],
+ "whoosh": "all",
+ "music": "none",
+ "detail_zoom": 1.05,
+ "push": 0.035,
+ "voice_fx": "highpass=f=70,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3000:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=2:attack=15:release=200:makeup=2"
+}

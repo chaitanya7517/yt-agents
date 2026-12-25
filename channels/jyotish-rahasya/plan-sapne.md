@@ -1,4 +1,4 @@
-# "सपनों का राज़" reels - plan (25 Dec 2026, owner's idea; owner said yes; no. 1 = episode d01-sapne-mein-maut, 28.3 s, 25 shots, QA PASS 25 Dec, waits for his yes to post; proposed slot 26 Dec 19:00)
+# "सपनों का राज़" reels - plan (25 Dec 2026, owner's idea; owner said yes; no. 1 = episode d01-sapne-mein-maut, 28.3 s, 25 shots, QA PASS 25 Dec, approved 25 Dec: YouTube scheduled 26 Dec 19:00, Instagram by task jyotish-d01-insta-7pm)
 
 ## What we copy from Narak s027 (323K views, 787 shares, 48 h, trial reel) - structure only
 33 s · 24 shots, one about every 1.4 s (wide -> close-up of the same moment) · ONE character from first to last frame · big face with feeling
@@ -22,12 +22,10 @@ Our y09 for scale: 36 s, 9 pictures, 42% left early, 12.7 s watch.
 Length 25-33 s, 18-24 shots, calm blue-violet night -> gold light; wonder, never horror. "अग्नि पुराण की मान्यता", never "ये होगा". One line: मान्यता है, भविष्यवाणी नहीं.
 राघव in bed as the one character; his dream self glows.
 
-## Order
-1. सपने में अपनी मौत देखना (script below)
-2. सुबह का सपना सच होता है? (दस दिन)
-3. सपने में साँप को मारना - शुभ या अशुभ?
-4. सपने में अपनी शादी देखना
-5. सपने में मरे हुए माता-पिता: biggest topic, find the text first; none -> skip
+## Order (owner 25 Dec: ten common dreams, same format, tell the benefit; make them overnight, he looks in the morning)
+Texts, prompts and post texts: `sapne/series.py`; verses: `sapne/sources.md`.
+1 d01 own death · 2 d02 snake bite · 3 d03 a loved one dies · 4 d04 weeping · 5 d05 teeth fall · 6 d06 falling · 7 d07 river/sea · 8 d08 dead parents · 9 d09 god/Shivling · 10 d10 elephant/cow
+Last line of every reel asks for the viewer's dream; dreams from the comments become the next reels (only with a verse in the sources).
 
 ## No. 1 draft (~30 s). Top text: "सपने में अपनी मौत देखी?"
 1. सपने में… अपनी ही मौत देखी है?

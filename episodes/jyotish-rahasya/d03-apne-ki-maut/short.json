@@ -1,0 +1,70 @@
+{
+ "look": "clean",
+ "loop": true,
+ "cap_size": 104,
+ "cap_margin": 620,
+ "badge": "",
+ "end_text": "",
+ "top_text": "अपने को मरते देखा?",
+ "top_to": 3.2,
+ "top_size": 185,
+ "top_margin": 235,
+ "source": "BVP 4.77.10, 70; 4.82.57; Agni 229. Note: 4.82.26 lists seeing a lifeless corpse as bad; said in the caption",
+ "lines": [
+  {
+   "img": "D03_A_HOOK",
+   "text": "सपने में… किसी अपने को मरते देखा?",
+   "cuts": "auto"
+  },
+  {
+   "img": "D03_B_LOOP",
+   "text": "रोइए मत… इसका फल सुनकर चौंक जाएँगे।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D03_C_BOOK",
+   "text": "ब्रह्मवैवर्त पुराण में… श्रीकृष्ण इसका राज़ बताते हैं।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D03_D_UMAR",
+   "text": "जिसे सपने में मरा हुआ देखा… उसकी उम्र लंबी होती है!",
+   "cuts": "auto"
+  },
+  {
+   "img": "D03_E_MAA",
+   "text": "माँ दिखी… तो माँ की लंबी उम्र।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D03_F_DOST",
+   "text": "दोस्त दिखा… तो दोस्त की।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D03_G_KHUD",
+   "text": "और ख़ुद को देखा? अग्नि पुराण कहता है… वो भी शुभ।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D03_H_RAAT",
+   "text": "बस रात में मत बताइए… सुबह होने पर ही बताइए।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D03_Y_MANYATA",
+   "text": "ये पुरानी मान्यता है… भविष्यवाणी नहीं।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D03_Z_ASK",
+   "text": "आपको कौन सा सपना आया था? लिखिए… अगली बार उसी का राज़।",
+   "cuts": "auto"
+  }
+ ],
+ "whoosh": "all",
+ "music": "none",
+ "detail_zoom": 1.05,
+ "push": 0.035,
+ "voice_fx": "highpass=f=70,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3000:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=2:attack=15:release=200:makeup=2"
+}

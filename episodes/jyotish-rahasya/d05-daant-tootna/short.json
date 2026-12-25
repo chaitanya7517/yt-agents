@@ -1,0 +1,75 @@
+{
+ "look": "clean",
+ "loop": true,
+ "cap_size": 104,
+ "cap_margin": 620,
+ "badge": "",
+ "end_text": "",
+ "top_text": "सपने में दाँत टूटे?",
+ "top_to": 3.2,
+ "top_size": 185,
+ "top_margin": 235,
+ "source": "BVP 4.82.3, 30, 44-45",
+ "lines": [
+  {
+   "img": "D05_A_HOOK",
+   "text": "सपने में… दाँत टूटकर हाथ में आ गए?",
+   "cuts": "auto"
+  },
+  {
+   "img": "D05_B_LOOP",
+   "text": "ये सपना… बहुत लोगों को आता है।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D05_C_HAANI",
+   "text": "ब्रह्मवैवर्त पुराण इसे… धन की हानि का इशारा मानता है।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D05_D_BAAL",
+   "text": "बाल झड़ते दिखें… तो भी वही।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D05_E_RUKO",
+   "text": "पर रुकिए… उसी अध्याय में उपाय भी है!",
+   "cuts": "auto"
+  },
+  {
+   "img": "D05_F_POORAB",
+   "text": "सुबह नहाकर… पूरब की ओर मुँह कीजिए।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D05_G_DAS",
+   "text": "और दस बार… विष्णु के आठ नाम लीजिए।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D05_H_NAAM",
+   "text": "अच्युत, केशव, विष्णु, हरि… सत्य, जनार्दन, हंस, नारायण।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D05_I_SHUBH",
+   "text": "मान्यता है… बुरा सपना भी शुभ बन जाता है।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D05_Y_MANYATA",
+   "text": "ये पुरानी मान्यता है… भविष्यवाणी नहीं।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D05_Z_ASK",
+   "text": "आपको कौन सा सपना आया था? लिखिए… अगली बार उसी का राज़।",
+   "cuts": "auto"
+  }
+ ],
+ "whoosh": "all",
+ "music": "none",
+ "detail_zoom": 1.05,
+ "push": 0.035,
+ "voice_fx": "highpass=f=70,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3000:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=2:attack=15:release=200:makeup=2"
+}

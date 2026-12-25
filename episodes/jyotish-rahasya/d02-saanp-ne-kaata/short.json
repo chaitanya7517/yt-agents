@@ -1,0 +1,70 @@
+{
+ "look": "clean",
+ "loop": true,
+ "cap_size": 104,
+ "cap_margin": 620,
+ "badge": "",
+ "end_text": "",
+ "top_text": "सपने में साँप ने काटा?",
+ "top_to": 3.2,
+ "top_size": 185,
+ "top_margin": 235,
+ "source": "BVP 4.77.26, 29, 70; 4.82.55-57; Agni 229",
+ "lines": [
+  {
+   "img": "D02_A_HOOK",
+   "text": "सपने में… साँप ने काटा है?",
+   "cuts": "auto"
+  },
+  {
+   "img": "D02_B_LOOP",
+   "text": "घबराइए मत… पुराण में इसका फल उल्टा है।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D02_C_BOOK",
+   "text": "ब्रह्मवैवर्त पुराण में… श्रीकृष्ण ख़ुद सपनों का राज़ बताते हैं।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D02_D_DHAN",
+   "text": "साँप ने काटा… तो धन का लाभ।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D02_E_DIKHA",
+   "text": "साँप सिर्फ़ दिखा… तो धन, संतान, विजय या सम्मान।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D02_F_SAFED",
+   "text": "और सफ़ेद साँप दिखे? तो लक्ष्मी की प्राप्ति।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D02_G_MARA",
+   "text": "पर साँप को मार दिया… तो अग्नि पुराण में ये अशुभ है!",
+   "cuts": "auto"
+  },
+  {
+   "img": "D02_H_BATANA",
+   "text": "और ये सपना… किसी समझदार दोस्त को ही बताइए।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D02_Y_MANYATA",
+   "text": "ये पुरानी मान्यता है… भविष्यवाणी नहीं।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D02_Z_ASK",
+   "text": "आपको कौन सा सपना आया था? लिखिए… अगली बार उसी का राज़।",
+   "cuts": "auto"
+  }
+ ],
+ "whoosh": "all",
+ "music": "none",
+ "detail_zoom": 1.05,
+ "push": 0.035,
+ "voice_fx": "highpass=f=70,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3000:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=2:attack=15:release=200:makeup=2"
+}

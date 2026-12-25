@@ -1,0 +1,70 @@
+{
+ "look": "clean",
+ "loop": true,
+ "cap_size": 104,
+ "cap_margin": 620,
+ "badge": "",
+ "end_text": "",
+ "top_text": "सपने में पानी दिखा?",
+ "top_to": 3.2,
+ "top_size": 185,
+ "top_margin": 235,
+ "source": "BVP 4.77.25, 48-49, 69-70; Agni 229",
+ "lines": [
+  {
+   "img": "D07_A_HOOK",
+   "text": "सपने में… नदी या समंदर देखा है?",
+   "cuts": "auto"
+  },
+  {
+   "img": "D07_B_LOOP",
+   "text": "पानी साफ़ था… या गंदा? पूरा राज़ इसी में है।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D07_C_LAXMI",
+   "text": "ब्रह्मवैवर्त पुराण कहता है… नदी, तालाब या समंदर दिखे, तो लक्ष्मी की प्राप्ति।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D07_D_TAIR",
+   "text": "आराम से तैर गए? तो बड़ा पद मिलता है।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D07_E_KALASH",
+   "text": "किसी ने पानी से भरा कलश दिया… तो संतान या संपत्ति।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D07_F_GANDA",
+   "text": "पर पानी गंदा हो… या आप डूब रहे हों?",
+   "cuts": "auto"
+  },
+  {
+   "img": "D07_G_ASHUBH",
+   "text": "वो… अग्नि पुराण में अशुभ है!",
+   "cuts": "auto"
+  },
+  {
+   "img": "D07_H_JAGO",
+   "text": "और अच्छा सपना आए… तो दोबारा मत सोइए।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D07_Y_MANYATA",
+   "text": "ये पुरानी मान्यता है… भविष्यवाणी नहीं।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D07_Z_ASK",
+   "text": "आपको कौन सा सपना आया था? लिखिए… अगली बार उसी का राज़।",
+   "cuts": "auto"
+  }
+ ],
+ "whoosh": "all",
+ "music": "none",
+ "detail_zoom": 1.05,
+ "push": 0.035,
+ "voice_fx": "highpass=f=70,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3000:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=2:attack=15:release=200:makeup=2"
+}

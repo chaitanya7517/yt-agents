@@ -1,0 +1,75 @@
+{
+ "look": "clean",
+ "loop": true,
+ "cap_size": 104,
+ "cap_margin": 620,
+ "badge": "",
+ "end_text": "",
+ "top_text": "सपने में रोए थे?",
+ "top_to": 3.2,
+ "top_size": 185,
+ "top_margin": 235,
+ "source": "BVP 4.77.10, 14-15; 4.82.2; Agni 229",
+ "lines": [
+  {
+   "img": "D04_A_HOOK",
+   "text": "सपने में… फूट-फूटकर रोए हैं?",
+   "cuts": "auto"
+  },
+  {
+   "img": "D04_B_LOOP",
+   "text": "और उठे… तो आँखें सच में गीली थीं?",
+   "cuts": "auto"
+  },
+  {
+   "img": "D04_C_BOOK",
+   "text": "ब्रह्मवैवर्त पुराण में… इसका फल लिखा है।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D04_D_DHAN",
+   "text": "सपने में रोना… धन देने वाला सपना है!",
+   "cuts": "auto"
+  },
+  {
+   "img": "D04_E_AGNI",
+   "text": "अग्नि पुराण भी… इसे शुभ ही गिनता है।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D04_F_HANSI",
+   "text": "पर सपने में… ज़ोर-ज़ोर से हँसे?",
+   "cuts": "auto"
+  },
+  {
+   "img": "D04_G_ULTA",
+   "text": "वो उल्टा है… अशुभ माना गया है!",
+   "cuts": "auto"
+  },
+  {
+   "img": "D04_H_YAAD",
+   "text": "यानी सपनों में… आँसू अच्छे, हँसी नहीं।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D04_I_RAAT",
+   "text": "बस… ये सपना रात में किसी को मत बताइए।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D04_Y_MANYATA",
+   "text": "ये पुरानी मान्यता है… भविष्यवाणी नहीं।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D04_Z_ASK",
+   "text": "आपको कौन सा सपना आया था? लिखिए… अगली बार उसी का राज़।",
+   "cuts": "auto"
+  }
+ ],
+ "whoosh": "all",
+ "music": "none",
+ "detail_zoom": 1.05,
+ "push": 0.035,
+ "voice_fx": "highpass=f=70,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3000:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=2:attack=15:release=200:makeup=2"
+}

@@ -1,0 +1,70 @@
+{
+ "look": "clean",
+ "loop": true,
+ "cap_size": 104,
+ "cap_margin": 620,
+ "badge": "",
+ "end_text": "",
+ "top_text": "सपने में नीचे गिरे?",
+ "top_to": 3.2,
+ "top_size": 185,
+ "top_margin": 235,
+ "source": "BVP 4.77.14-15; 4.82.34, 44-45; Agni 229",
+ "lines": [
+  {
+   "img": "D06_A_HOOK",
+   "text": "सपने में… ऊँचाई से गिरे, और झटके से उठ गए?",
+   "cuts": "auto"
+  },
+  {
+   "img": "D06_B_LOOP",
+   "text": "ये झटका… बहुत लोगों को लगता है।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D06_C_ISHARA",
+   "text": "पुराण इसे… मुश्किल आने का इशारा मानता है।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D06_D_ULTA",
+   "text": "पर वही सपना उल्टा हो… तो फल भी उल्टा!",
+   "cuts": "auto"
+  },
+  {
+   "img": "D06_E_PAHAD",
+   "text": "पहाड़ पर चढ़े… तो धन।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D06_F_PED",
+   "text": "पेड़ पर चढ़े… हाथी पर चढ़े… तो भी धन।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D06_G_UPAY",
+   "text": "और गिरने का उपाय? नहाकर… पूरब की ओर मुँह कीजिए।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D06_H_NAAM",
+   "text": "दस बार… विष्णु के आठ नाम। नीचे लिखे हैं।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D06_Y_MANYATA",
+   "text": "ये पुरानी मान्यता है… भविष्यवाणी नहीं।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D06_Z_ASK",
+   "text": "आपको कौन सा सपना आया था? लिखिए… अगली बार उसी का राज़।",
+   "cuts": "auto"
+  }
+ ],
+ "whoosh": "all",
+ "music": "none",
+ "detail_zoom": 1.05,
+ "push": 0.035,
+ "voice_fx": "highpass=f=70,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3000:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=2:attack=15:release=200:makeup=2"
+}

@@ -1,0 +1,70 @@
+{
+ "look": "clean",
+ "loop": true,
+ "cap_size": 104,
+ "cap_margin": 620,
+ "badge": "",
+ "end_text": "",
+ "top_text": "सपने में माँ-पापा आए?",
+ "top_to": 3.2,
+ "top_size": 185,
+ "top_margin": 235,
+ "source": "BVP 4.77.34-35 (देवता, द्विज, गाय, पितर, लिंगी... यद्ददाति)",
+ "lines": [
+  {
+   "img": "D08_A_HOOK",
+   "text": "सपने में… गुज़रे हुए माँ-पापा आए थे?",
+   "cuts": "auto"
+  },
+  {
+   "img": "D08_B_LOOP",
+   "text": "याद कीजिए… उन्होंने आपको क्या दिया था?",
+   "cuts": "auto"
+  },
+  {
+   "img": "D08_C_LIKHA",
+   "text": "ब्रह्मवैवर्त पुराण में लिखा है… सपने में पितर जो दें, वो सच में मिलता है।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D08_D_KYA",
+   "text": "फल दिया? पैसे दिए? या सिर पर हाथ रखा?",
+   "cuts": "auto"
+  },
+  {
+   "img": "D08_E_FAL",
+   "text": "मान्यता है… वैसा ही फल मिलता है।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D08_F_GAAY",
+   "text": "यही बात… देवता और गाय के लिए भी लिखी है।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D08_G_CHUP",
+   "text": "और कुछ न दिया हो… बस चुपचाप देखा हो?",
+   "cuts": "auto"
+  },
+  {
+   "img": "D08_H_SAATH",
+   "text": "तो इतना समझिए… वो आज भी आपकी यादों में हैं।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D08_Y_MANYATA",
+   "text": "ये पुरानी मान्यता है… भविष्यवाणी नहीं।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D08_Z_ASK",
+   "text": "आपके सपने में कौन आया था? कमेंट में लिखिए।",
+   "cuts": "auto"
+  }
+ ],
+ "whoosh": "all",
+ "music": "none",
+ "detail_zoom": 1.05,
+ "push": 0.035,
+ "voice_fx": "highpass=f=70,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3000:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=2:attack=15:release=200:makeup=2"
+}

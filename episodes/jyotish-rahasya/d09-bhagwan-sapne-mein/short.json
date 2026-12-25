@@ -1,0 +1,70 @@
+{
+ "look": "clean",
+ "loop": true,
+ "cap_size": 104,
+ "cap_margin": 620,
+ "badge": "",
+ "end_text": "",
+ "top_text": "सपने में भगवान दिखे?",
+ "top_to": 3.2,
+ "top_size": 185,
+ "top_margin": 235,
+ "source": "BVP 4.77.32, 34-35, 47-48; 4.82.10, 51",
+ "lines": [
+  {
+   "img": "D09_A_HOOK",
+   "text": "सपने में… शिवलिंग या भगवान दिखे हैं?",
+   "cuts": "auto"
+  },
+  {
+   "img": "D09_B_LOOP",
+   "text": "तो इस सपने को… छोटा मत समझिए।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D09_C_JEET",
+   "text": "ब्रह्मवैवर्त पुराण कहता है… शिवलिंग या मूर्ति दिखे, तो जीत और धन।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D09_D_TEERTH",
+   "text": "तीर्थ दिखे… तो तीर्थ में स्नान भी मिलता है।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D09_E_DIYA",
+   "text": "देवता ने कुछ दिया… तो वैसा ही फल मिलता है।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D09_F_ULTA",
+   "text": "पर एक सपना… बिल्कुल उल्टा है।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D09_G_NAACH",
+   "text": "देवता नाचते या हँसते दिखें… तो वो अशुभ है!",
+   "cuts": "auto"
+  },
+  {
+   "img": "D09_H_UPAY",
+   "text": "तब नहाकर… भगवान का नाम लीजिए।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D09_Y_MANYATA",
+   "text": "ये पुरानी मान्यता है… भविष्यवाणी नहीं।",
+   "cuts": "auto"
+  },
+  {
+   "img": "D09_Z_ASK",
+   "text": "आपको कौन सा सपना आया था? लिखिए… अगली बार उसी का राज़।",
+   "cuts": "auto"
+  }
+ ],
+ "whoosh": "all",
+ "music": "none",
+ "detail_zoom": 1.05,
+ "push": 0.035,
+ "voice_fx": "highpass=f=70,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3000:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=2:attack=15:release=200:makeup=2"
+}
