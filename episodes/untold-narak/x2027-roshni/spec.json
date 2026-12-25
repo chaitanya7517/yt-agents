@@ -1,19 +1,19 @@
 {
  "clip": "clips/B_grandpa.mp4",
  "seam_x": 536,
- "hold_end": 2.2,
- "year_y": 205,
+ "hold_end": 3.0,
+ "year_y": 560,
  "closing_start": 9.3,
  "closing": [
   "जो रोशनी मिली…",
   "उसे आगे बढ़ाइए"
  ],
- "closing_y": 440,
+ "closing_y": 330,
  "mark_y": 1520,
  "music": "../s031-panchak-maut/audio/music.wav",
  "music_start": 0,
  "bell_at": 5.6,
- "cover_at": 8.6,
+ "cover_at": 9.0,
  "warm_from": 7.2,
  "warm_dur": 2.2
 }

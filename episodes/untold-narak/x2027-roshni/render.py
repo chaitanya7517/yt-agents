@@ -42,7 +42,7 @@ ass = [
     "[V4+ Styles]",
     "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, "
     "StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-    "Style: Y,Mukta ExtraLight,118,&H00FFFFFF,&H00FFFFFF,&H70000000,&H96000000,0,0,0,0,100,100,10,0,1,0.6,1.5,5,20,20,0,1",
+    "Style: Y,Mukta ExtraLight,132,&H00FFFFFF,&H00FFFFFF,&H70000000,&H96000000,0,0,0,0,100,100,10,0,1,0.6,1.5,5,20,20,0,1",
     "Style: C,Mukta Light,76,&H00FFFFFF,&H00FFFFFF,&H70000000,&H96000000,0,0,0,0,100,100,0,0,1,1.0,2.5,5,60,60,0,1",
     "Style: M,Mukta Light,40,&H00FFFFFF,&H00FFFFFF,&H64000000,&H96000000,0,0,0,0,100,100,6,0,1,0.8,1.5,5,40,40,0,1",
     "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
@@ -84,7 +84,7 @@ fc = [
     f"drawbox=x={SEAM-1}:y=0:w=2:h={H}:color=0xFFFFFF@0.95:t=fill[ln]",
     # darken the top a little so the thin years read, and the bottom for the closing line
     f"color=black:s={W}x{H}:d={total},format=rgba,geq=r=0:g=0:b=0:"
-    f"a='255*(0.42*clip((330-Y)/330,0,1)+0.55*clip((Y-{H-grad_h})/{grad_h},0,1))'[gr]",
+    f"a='255*(0.38*clip((700-Y)/700,0,1)+0.55*clip((Y-{H-grad_h})/{grad_h},0,1))'[gr]",
     f"[ln][gr]overlay=0:0:shortest=1,ass='{assp}':fontsdir='{fonts}':shaping=complex,"
     f"fade=t=in:st=0:d=0.25,fade=t=out:st={total-0.6:.2f}:d=0.6,format=yuv420p[v]",
     # music + bell
