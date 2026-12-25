@@ -62,3 +62,8 @@ our people leave at 12-16 s whatever the length, so fix the opening first. The f
 - Older Reels flat (p01 190, q01 24, q02 117, q03 127). YouTube total 510 views, 5 subscribers.
 - 24 Dec review of the "Rules from 17 Dec": only ONE Short (q04) was made under them (19-23 Dec lost to disk space), so they can not be judged yet.
   q04 vs the 4 older Reels: ~13x the views and +6 s watch, but 38% watch (target 50%) and 0.4% shares (target 1%). Keep the rules; new judge date = after 5 more Shorts.
+
+## Daily check - 25 Dec 2026, 09:00 IST (140 GB free; y02 made today)
+- q04 अकाल मृत्यु after 7 days: Instagram 2,500 views (+2), reach 2,085, avg watch 20.7 s (38%), 10 shares (0.4%), 17 saves. YouTube 9 views. Finished growing.
+- Older Reels flat (p01 190, q01 24, q02 117, q03 128). YouTube total 514 views, 5 subscribers.
+- y01 (first bright list reel) goes out 26 Dec 13:00: compare its saves and shares with q04.

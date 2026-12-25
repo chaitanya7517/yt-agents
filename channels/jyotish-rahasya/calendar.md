@@ -13,7 +13,7 @@ The daily run takes the first open row and ticks it. The end card of each Short 
 Bright, auspicious look (style.md "Direction from 24 Dec"). 30-45 s list reels, big numbered text, last line "Save करें, अपनों को भेजें".
 Every item = tradition/मान्यता said as such; facts and dates from research.md (panchang: Drik Panchang, New Delhi, "अपने शहर का समय अलग हो सकता है").
 - [ ] y01 साल ख़त्म होने से पहले घर से ये 5 चीज़ें निकाल दें (26 Dec)
-- [ ] y02 2027 किस ग्रह का साल है? अंक ज्योतिष: 2+0+2+7=11 -> 2 = चंद्र (27 Dec)
+- [ ] y02 2027 किस ग्रह का साल है? अंक ज्योतिष: 2+0+2+7=11 -> 2 = चंद्र (27 Dec) - VIDEO READY 25 Dec, QA PASS, waits for the owner's yes (episode y02-2027-chandra-saal)
 - [ ] y03 12 राशियों का 2027 का शुभ रंग - "अपनी राशि ढूंढो, अपनों को भेजो" (28 Dec)
 - [ ] y04 राशि के अनुसार नए साल का एक संकल्प (29 Dec)
 - [ ] y05 31 दिसंबर की रात क्या करें, क्या न करें (30 Dec)
