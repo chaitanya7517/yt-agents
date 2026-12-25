@@ -46,7 +46,7 @@ youtube:
   category_id: 26          # Howto & Style
   handle: "@fitxray3d"
 instagram:
-  username: ""
+  username: "fitxray3d"
   user_id: ""
   token_secret: IG_TOKEN_FITXRAY_3D
 
