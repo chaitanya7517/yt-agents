@@ -1,0 +1,18 @@
+{
+ "clip": "clips/H_felt_grandparents.mp4",
+ "seam_x": 554,
+ "speed": 0.85,
+ "hold_end": 3.2,
+ "end_zoom": 1.05,
+ "year_y": 520,
+ "closing_start": 9.6,
+ "closing": [
+  "जो 2027 में साथ नहीं आ सके…",
+  "उनका आशीर्वाद साथ आया"
+ ],
+ "closing_y": 700,
+ "mark_y": 200,
+ "music": "clips/M2_music.mp4",
+ "music_start": 2.0,
+ "cover_at": 6.4
+}
