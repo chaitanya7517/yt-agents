@@ -1,4 +1,4 @@
-# "सपनों का राज़" reels - plan (25 Dec 2026, owner's idea; status: PROPOSAL, waits for his yes to make no. 1)
+# "सपनों का राज़" reels - plan (25 Dec 2026, owner's idea; owner said yes; no. 1 = episode d01-sapne-mein-maut, 28.3 s, 25 shots, QA PASS 25 Dec, waits for his yes to post; proposed slot 26 Dec 19:00)
 
 ## What we copy from Narak s027 (323K views, 787 shares, 48 h, trial reel) - structure only
 33 s · 24 shots, one about every 1.4 s (wide -> close-up of the same moment) · ONE character from first to last frame · big face with feeling
