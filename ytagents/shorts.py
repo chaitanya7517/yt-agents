@@ -114,6 +114,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         if any(ln.get("src") for ln in d["lines"]):
             # source on screen (trust): small pill "गरुड़ पुराण, अध्याय 1, श्लोक 41" in the top safe box while that line runs
             hdr = hdr.replace("\n[Events]", f"Style: Src,{FONT},{int(d.get('src_size', 46))},&H00B8E6FF,&H000000FF,&H8C000000,&H8C000000,1,0,0,0,100,100,0,0,3,12,0,8,60,60,{int(d.get('src_margin', 270))},1\n\n[Events]")
+        if any(ln.get("big") for ln in d["lines"]):
+            # big label (e.g. rashi name "कर्क") in the top safe box from this line until the next "big" line or end_big
+            hdr = hdr.replace("\n[Events]", f"Style: Big,{FONT},{int(d.get('big_size', 150))},&H0000E5FF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,8,4,8,60,60,{int(d.get('big_margin', 300))},1\n\n[Events]")
         if d.get("mark_margin") is not None:
             hdr = re.sub(r"(Style: Mark,[^\n]*,)\d+(,1\n)", lambda m: f"{m.group(1)}{int(d['mark_margin'])}{m.group(2)}", hdr)
         out = [hdr]
@@ -123,6 +126,11 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             out.append(f"Dialogue: 3,{_ts(0)},{_ts(float(d.get('top_to', 2.5)))},Top,,0,0,0,,{{\\q0\\fad(0,200)}}{d['top_text']}\n")
         if mark:
             out.append(f"Dialogue: 0,{_ts(0)},{_ts(total + 0.6)},Mark,,0,0,0,,{mark}\n")
+        bigs = [i for i, ln in enumerate(d["lines"]) if ln.get("big")]
+        for j, i in enumerate(bigs):
+            stop = next((k for k in range(i + 1, len(d["lines"])) if d["lines"][k].get("big") or d["lines"][k].get("end_big")), None)
+            t1 = times[stop][0] if stop is not None else total
+            out.append(f"Dialogue: 3,{_ts(times[i][0])},{_ts(t1)},Big,,0,0,0,,{{\\fad(120,120)}}{d['lines'][i]['big']}\n")
         src_pre = d.get("src_prefix", "")
         for i, ln in enumerate(d["lines"]):
             if ln.get("src"):
