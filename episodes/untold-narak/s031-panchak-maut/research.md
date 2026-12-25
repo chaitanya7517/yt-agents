@@ -6,3 +6,10 @@ Source: Garuda Purana (Saroddhara), Wood & Subrahmanyam 1911, ch. X (mirror gpu1
    gives sesamum, gold, silver, a bronze vessel with ghee; "no harm befalls him; and the departed goes to the supreme condition".
 - "5 और मौतें" is the popular belief. This text says "another death" (one), it gives no number five. Say exactly that, not "it is all false".
 - No panchak dates in the reel (not checked). "डर नहीं, हरि का नाम" = our own words.
+
+## v2 research, 25 Dec 2026 (owner: research what to put, with voice, no music)
+- Viral check (YouTube outliers): Myth Verse "14 दिसंबर से राज पंचक, डरना मत" 353K = 5x its median. Angle that works: fear question -> "डरिए मत" + the remedy.
+- Tradition: FIVE effigies (kusha, or flour) burned with the body: patrika.com (Mrityu Panchak article), smartpuja.com (Panchak 2026).
+  The verse itself gives no number, so the script says "परंपरा में… पाँच" and keeps it apart from the verse lines.
+- Popular definition: the 5 last nakshatras Dhanishta-Revati, about 5 days (same sources; verse 25-27 agrees).
+- "रास्ता भी वहीं लिखा है" = v.28-33 (rites if the burning is done in this time). We do not advise how long to keep a body.

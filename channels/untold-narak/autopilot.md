@@ -5,7 +5,9 @@ video as a free extra. Posting needs NO owner approval (Narak autopilot exceptio
 
 ## ON HOLD (owner, 25 Dec 2026 09:30 IST) - read this first
 Owner: the trial reels get few views, the fast-cut transitions are not good; he wants short reels in the s029 theme (silent soft
-crossfades, thin written text, no whoosh) and wants to SEE A SAMPLE first. Until he says yes to the sample `s031-panchak-maut`:
+crossfades, thin written text, no whoosh) and wants to SEE A SAMPLE first.
+Correction (owner, 25 Dec ~11:00): NOT the silent music version - a regular reel with Puck VOICE, NO background music, soft crossfades
+(short.json `music: none`, `xfade: 0.45`, no `cuts`, no `whoosh`), topic researched first. v2 of s031 is that sample. Until he says yes to the sample `s031-panchak-maut`:
 - make runs: make and queue NOTHING (the 07:30 scorecard still runs). Post runs: queue is empty, skip the slot.
 - `s030-maut-ka-dard` and `s026-agla-janam-4` (old fast-cut style) are finished but held; do not put them back without the owner.
 After his yes: remove this block and write the new format below.
