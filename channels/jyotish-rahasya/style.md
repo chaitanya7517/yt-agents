@@ -2,11 +2,22 @@
 DRAFT for the pilot (14 Dec 2026). Not approved yet: the owner gives 2-3 reference videos, then the
 reference-style agent rewrites this and the owner approves.
 
+## Rules from 26 Dec 2026 (owner said yes 25 Dec 22:00; reasons: learnings.md "Review of the 8 Reels of 25 Dec"). They win over everything below
+1. TWO posts a day at most: 13:00 and 19:00 IST, on both apps. Never two within 3 hours, never two of the same format on one day.
+2. First picture: the face or the object CLOSE and big (fills at least half of the frame), something happening. No small standing figure, no empty sky.
+   Every reel gets its own first picture and its own first line; never reuse the opening of another reel.
+3. First spoken line: at most ~2.5 s, and it already gives something ("पर्स फटा है? 1 जनवरी से पहले बदल दीजिए।"). No "पिछली बार", no "ये वीडियो भेजिए" at the start.
+   First useful point by 3 s. The ask to save or send comes only at the end.
+4. Topics: mostly home objects and habits (what people see at home and send to family) and festivals (posted the day before). Rashi reels: at most 2 a week,
+   ONE rashi per reel, its name in the first second (spoken + on screen), one concrete thing for that rashi.
+5. Plain words: no "दसवें भाव", "उच्च राशि" or other jargon; no promise that fits every rashi.
+6. Check for each reel after 24 h: left in first 3 s (reels_skip_rate) under 45%, avg watch >= 40% of the length, shares >= 1%. Review after 10 reels, about 31 Dec.
+
 ## Main character (owner 25 Dec 2026): a MODERN man - राघव
 28-30, olive shirt, jeans, white sneakers, smartwatch, trimmed beard; city settings (apartment, cafe, office, rooftop). No kurta/village look.
 Sheet: the newest (modern) sheet in https://gemini.google.com/u/1/app/76ec5505ce555e35 . Voice stays Algenib (male).
 - Every reel stands alone: never mention an earlier or the next episode.
-- The hook must not name which rashis are covered; show each rashi name big on screen when its part starts (short.json "big"/"end_big").
+- (Replaced 26 Dec: a rashi reel names its one rashi in the first second.) Show the rashi name big on screen when its part starts (short.json "big"/"end_big").
 - Always positive wording. Reach the first useful point within ~3 s.
 
 ## Text on video (owner 24 Dec 2026 evening, wins over everything below): ONLY the spoken words as captions, Narak look
@@ -27,7 +38,7 @@ Four parts, all on this channel (research: competitors.md):
 - Still never: fear, paid/costly remedies, selling, "100% होगा". Upay only free and simple (दीपक, जल, दान, नाम-जप) and called परंपरा/मान्यता.
 
 ## Rules from 17 Dec 2026 (owner: "check what is wrong and implement it"; reasons in learnings.md). They win over anything older below.
-1. ONE post a day, 13:00 IST, both apps. Never a second one the same day, never late at night. No "भाग 1 / भाग 2": each Short stands alone.
+1. (Replaced 26 Dec: two posts a day, 13:00 and 19:00.) Never late at night. No "भाग 1 / भाग 2": each Short stands alone.
 2. Best kind of topic (viral research 16 Dec): something the viewer has SEEN or DONE at home (प्याज-लहसुन, शनिवार का तेल, रात में कुत्ते का रोना) and the graha/god story behind it.
    Hook text = that thing as a question, first picture = exactly that moment. Death customs belong to Narak, not here.
    Otherwise: a "क्यों" question about a god/graha everybody knows, or a habit at home (शनि, गणेश, हनुमान, चाँद, ग्रहण, शनिवार का तेल). Known name in the title,

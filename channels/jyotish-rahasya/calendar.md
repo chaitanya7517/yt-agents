@@ -11,7 +11,19 @@ The daily run takes the first open row and ticks it. The end card of each Short 
 
 ## YEAR-END SERIES (owner 24 Dec 2026: "saal ka ant, saal ki shuruaat - log share, save karenge") - FIRST, one per day at 13:00 IST
 Bright, auspicious look (style.md "Direction from 24 Dec"). 30-45 s list reels, big numbered text, last line "Save करें, अपनों को भेजें".
-Owner 25 Dec: "aaj 5-6 reels daalni hai, rukna nahi" - this series is approved to post the same day it is ready (IG + YT), till 1 Jan.
+**From 26 Dec: max 2 a day, 13:00 and 19:00 IST** (owner yes, 25 Dec 22:00; style.md "Rules from 26 Dec"). It replaces "5-6 a day". Plan, in this order:
+| Day | 13:00 | 19:00 |
+|---|---|---|
+| 26 Dec | y16 फटा पर्स (new; YouTube y01 also goes public 13:00) | y17 झाड़ू (new) |
+| 27 Dec | y02 (already scheduled) | y18 मुख्य द्वार (new) |
+| 28 Dec | y03 राशि के रंग | y19 रुकी घड़ी (new) |
+| 29 Dec | y20 तुलसी का सूखा पौधा (new) | one-rashi test: मेष (new) |
+| 30 Dec | y05 31 दिसंबर की रात | y10 शुक्रवार, लक्ष्मी जी |
+| 31 Dec | y06 आख़िरी दिन 3 काम | y07 1 जनवरी का समय |
+New rows: ONE object per reel, 20-30 s; what tradition says goes through research.md first and is called मान्यता; not found -> skip the row.
+Before posting y03, y05, y07, y10: remake the first line (now 4-6 s, must be ~2.5 s) and the first picture (close-up). y05 and y10 are already rendered: fix and render again.
+
+Owner 25 Dec (older): "aaj 5-6 reels daalni hai, rukna nahi" - this series is approved to post the same day it is ready (IG + YT), till 1 Jan.
 Every item = tradition/मान्यता said as such; facts and dates from research.md (panchang: Drik Panchang, New Delhi, "अपने शहर का समय अलग हो सकता है").
 - [x] y01 साल ख़त्म होने से पहले घर से ये 5 चीज़ें निकाल दें - IG posted 25 Dec 11:05 (normal; trial needs 1000 followers), YT public 26 Dec 13:00
 - [x] y09 नए साल से पहले घर से 5 और चीज़ें (भाग 2) - posted 25 Dec, YT xYn6BBYcJi8, IG DhXHXMSy9UX (first reel with राघव, owner: male lead from now)

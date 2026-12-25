@@ -7,7 +7,7 @@ description: Unattended daily production of ONE episode for ONE channel, up to a
 | Channel | Days | Start |
 |---|---|---|
 | untold-narak | every day | 07:30 make + 21:00 post (AUTOPILOT, see end) |
-| jyotish-rahasya | every day from 16 Dec 2026 | 08:00, posts 13:00 (owner approves, see end) |
+| jyotish-rahasya | every day from 16 Dec 2026 | 08:00, posts 13:00 and 19:00 (owner approves, see end) |
 | old-india (Mitti) | Mon, Wed, Fri | 14:30 |
 | dadi-ki-kahaniyan | Tue, Thu, Sat | 17:00 |
 | tinyverse-studio (Bino Kids) | every day from 21 Dec 2026 | 09:30, posts 17:30 (AUTOPILOT, own steps in channels/tinyverse-studio/workflow.md) |
@@ -94,11 +94,12 @@ Report to the owner in 5 lines.
 Steps 1-3 above apply, with these changes. Posting still needs the owner's yes for each video (CLAUDE.md), so no approve/publish in the run.
 - FIRST: `insta-stats jyotish-rahasya` + `stats jyotish-rahasya`; add one line per Short older than 24 h to the channel's learnings.md
   (views, avg watch % of its length, shares) and use it. On 24 Dec 2026 judge the new rules (targets are in learnings.md) and tell the owner.
-- style.md "Rules from 17 Dec 2026" win over everything below (length: see rule 3 there, known name + क्यों, short ending, one post a day).
-- PARKED calendar rows do not count as waiting. Two finished videos waiting for approval -> make no more, remind the owner.
-- Topic = first open row under NEXT in `channels/jyotish-rahasya/calendar.md`. Read style.md, voice.yaml, learnings.md, and use
+- style.md "Rules from 26 Dec 2026" win over everything below: two posts a day (13:00, 19:00), close-up first picture, first line ~2.5 s, own opening per reel.
+  Till 1 Jan the topics come from the table in calendar.md "YEAR-END SERIES" (today's two cells), then from NEXT. Under those: "Rules from 17 Dec".
+- PARKED calendar rows do not count as waiting. Four finished videos waiting for approval -> make no more, remind the owner.
+- Topic after the year-end table = first open row under NEXT in `channels/jyotish-rahasya/calendar.md`. Read style.md, voice.yaml, learnings.md, and use
   p01-rahu-ketu (short.json, prompts.json, release/meta.json) as the model.
-- Thriller with the graha as a CHARACTER, hook in second 1, twist near the end, facts only from research.md. Ending max 2.5 s:
+- Graha stories only (not home-object, festival or rashi reels): thriller with the graha as a CHARACTER, hook in second 1, twist near the end, facts only from research.md. Ending max 2.5 s:
   "ऐसी और कहानियों के लिए… लाइक और फ़ॉलो कीजिए"; next calendar row only on the end card. Length: style.md rule 3. Follow style.md "Pace and punch".
 - short.json keeps `"music": "none"`, `"xfade": 0.45` with per-line transitions (style.md "Transitions"), the s02 `voice_fx` (no echo), and `whoosh` on key cuts. Never add background music.
 - Gemini is the 55 account (/u/0/): image chat and voice chat links are in style.md and voice.yaml. New character -> character sheet first.
@@ -106,8 +107,8 @@ Steps 1-3 above apply, with these changes. Posting still needs the owner's yes f
   Chrome and a fresh tab (`gemini-web` -> "Saving files with nobody at the laptop"). Never ask the owner to click Save.
 - Line times: faster-whisper words + `audio.silences`, then `times_fixed`. Check every image, the transcript, loudness and end frames.
 - release/meta.json with title, description (sources + AI note), tags, insta_caption, pinned_comment, contains_synthetic_media true.
-- Commit text/json and push to main. Send the owner a small phone copy and ask for a yes to post at the next free 13:00 IST slot
-  (owner 15 Dec: start 08:00, one video a day, posted at 13:00; one video per slot).
-- After his yes in that chat: publish_at = 07:30:00Z (13:00 IST) of the next free day (today only if it is before 12:30 IST), `approve --by Chaitanya`,
-  `publish-short --only youtube --yes`, mp4 on the `reels` branch, and a one-time 13:00 task for the Reel + comments
+- Commit text/json and push to main. Send the owner a small phone copy and ask for a yes for each video, naming its slot: the next free 13:00 or 19:00 IST
+  (owner 25 Dec: two videos a day; one video per slot).
+- After his yes in that chat: publish_at = 07:30:00Z (13:00 IST) or 13:30:00Z (19:00 IST) of its slot (his yes must come 30 min before it, else the next free slot), `approve --by Chaitanya`,
+  `publish-short --only youtube --yes`, mp4 on the `reels` branch, and a one-time task at the same time for the Reel + comments
   (model: scheduled task `jyotish-p01-insta-7pm`). Then tick the row and commit published.json.
