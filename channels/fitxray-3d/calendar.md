@@ -12,7 +12,7 @@ D = Indian plate in 3D · E = myth busted · F = A vs B · W = warm-up / special
 | Post date | Day | Series | Topic / hook | Status |
 |---|---|---|---|---|
 | 2026-12-26 | Sat | W | Why your legs hurt after leg day (+3 fixes) | done a002 |
-| 2026-12-27 | Sun | A | "This is what happens inside your body on your first day at the gym" | |
+| 2026-12-27 | Sun | W | Skinny to strong in 2027: what your body can build by March (owner idea 25 Dec; "first day at gym" moves to pool) | a003 in progress |
 | 2026-12-28 | Mon | C | "Most people do squats like this. Look at the knees." | |
 | 2026-12-29 | Tue | A | "What 1 week without added sugar does inside you" (honest, research only) | |
 | 2026-12-30 | Wed | D | "This is 1 samosa inside you. This is 2 rotis." | |
