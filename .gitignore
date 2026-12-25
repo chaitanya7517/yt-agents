@@ -32,3 +32,8 @@ episodes/**/*.webm
 episodes/**/*.png
 episodes/**/*.webp
 *.part
+
+# toon engine test renders
+engine/toon/test/*.mp4
+engine/toon/test/film*
+engine/toon/test/parts/

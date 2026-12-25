@@ -74,7 +74,7 @@ def main(out):
     mix = np.tanh((vo + mu * .8 + fx) * 1.05); mix *= np.clip((DUR - t) / .25, 0, 1)
     with wave.open(str(out / "audio.wav"), "wb") as f: f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes((np.clip(mix, -1, 1) * 32000).astype(np.int16).tobytes())
     # word-by-word subtitle, one word at a time, pops in
-    st = "Style: W,Noto Sans Devanagari,150,&H00F4FBFF,&H0,&H0018122B,&H78000000,-1,0,0,0,100,100,0,0,1,11,5,2,40,40,430,1"
+    st = "Style: W,Noto Sans Devanagari,235,&H00F4FBFF,&H0,&H0018122B,&H78000000,-1,0,0,0,100,100,0,0,1,11,5,2,40,40,430,1"
     ev = []
     for i, (s, d, w) in enumerate(words):
         e = words[i + 1][0] if i + 1 < len(words) else min(s + d + .5, DUR); col = "{\\c&H2AC5FF&}" if any(k in w for k in ("रुको", "नकली", "कोड")) else ""
