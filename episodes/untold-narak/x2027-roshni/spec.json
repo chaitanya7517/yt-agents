@@ -14,5 +14,6 @@
  "mark_y": 200,
  "music": "clips/M2_music.mp4",
  "music_start": 2.0,
- "cover_at": 6.4
+ "cover_at": 6.4,
+ "watermark": false
 }

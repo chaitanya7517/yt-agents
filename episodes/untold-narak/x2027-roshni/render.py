@@ -55,7 +55,8 @@ cs = spec["closing_start"]
 for k, ln in enumerate(spec["closing"]):
     a = cs + 0.5 * k
     ass.append(f"Dialogue: 2,{ts(a)},{ts(total)},C,,0,0,0,,{{\\pos({W//2},{spec['closing_y'] + 100*k})\\fad(450,0)\\blur0.6}}{ln}")
-ass.append(f"Dialogue: 0,{ts(0)},{ts(total)},M,,0,0,0,,{{\\pos({W//2},{spec['mark_y']})\\alpha&H50&}}Untold Story of Narak")
+if spec.get("watermark", True):   # owner 25 Dec: no channel tag on the 2026|2027 reels
+    ass.append(f"Dialogue: 0,{ts(0)},{ts(total)},M,,0,0,0,,{{\\pos({W//2},{spec['mark_y']})\\alpha&H50&}}Untold Story of Narak")
 (build / "text.ass").write_text("\n".join(ass) + "\n", encoding="utf-8")
 
 fonts = (ROOT / "assets" / "fonts").relative_to(ROOT).as_posix()
