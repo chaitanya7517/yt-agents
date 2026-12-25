@@ -2,9 +2,12 @@
 DRAFT for the pilot (14 Dec 2026). Not approved yet: the owner gives 2-3 reference videos, then the
 reference-style agent rewrites this and the owner approves.
 
-## Main character (owner 25 Dec 2026): a MAN from now on - राघव (35, haldi-yellow kurta, white pyjama, maroon-border gamchha,
-small beard, tilak) + दादी. Sheet chat: https://gemini.google.com/u/1/app/76ec5505ce555e35 (Meera chat 9d834af4e736cb8a is retired).
-Voice stays Algenib (male).
+## Main character (owner 25 Dec 2026): a MODERN man - राघव
+28-30, olive shirt, jeans, white sneakers, smartwatch, trimmed beard; city settings (apartment, cafe, office, rooftop). No kurta/village look.
+Sheet: the newest (modern) sheet in https://gemini.google.com/u/1/app/76ec5505ce555e35 . Voice stays Algenib (male).
+- Every reel stands alone: never mention an earlier or the next episode.
+- The hook must not name which rashis are covered; show each rashi name big on screen when its part starts (short.json "big"/"end_big").
+- Always positive wording. Reach the first useful point within ~3 s.
 
 ## Text on video (owner 24 Dec 2026 evening, wins over everything below): ONLY the spoken words as captions, Narak look
 (short.json `"look": "clean"`, cap_size 90, cap_margin 540). No badge, no hook text, no end card, no channel name/watermark.
