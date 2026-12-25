@@ -1,19 +1,17 @@
 {
- "clip": "clips/B_grandpa.mp4",
- "seam_x": 536,
- "hold_end": 3.0,
- "year_y": 560,
- "closing_start": 9.3,
+ "clip": "clips/E_family_hug.mp4",
+ "seam_x": 553,
+ "hold_end": 4.0,
+ "end_zoom": 1.07,
+ "year_y": 300,
+ "closing_start": 10.2,
  "closing": [
-  "जो रोशनी मिली…",
-  "उसे आगे बढ़ाइए"
+  "माँ-पापा का आशीर्वाद…",
+  "हर नए साल की पहली रोशनी"
  ],
- "closing_y": 330,
- "mark_y": 1520,
- "music": "../s031-panchak-maut/audio/music.wav",
+ "closing_y": 445,
+ "mark_y": 200,
+ "music": "clips/M_music.mp4",
  "music_start": 0,
- "bell_at": 5.6,
- "cover_at": 9.0,
- "warm_from": 7.2,
- "warm_dur": 2.2
+ "cover_at": 8.8
 }

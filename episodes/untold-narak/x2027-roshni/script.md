@@ -1,16 +1,13 @@
 # x2027-roshni - 2026 | 2027 split-screen trial (owner, 25 Dec 2026) - Instagram ONLY
 
-Format taken from a viral year-end reel the owner sent (kosmosdesignlab, 2026|2027 split screen). Format only: our own
-characters and our own scene, nothing copied.
+v3 (owner rejected v1/v2 "diya dada": wants feel - maa, papa, beta walking, the two stop behind - and strong audio).
+Format from the viral year-end split reels (kosmosdesignlab, u.gumus1 ...): format only, our own family, nothing traced.
 
-- One Veo clip (Gemini Ultra, Create video, Portrait), 10 s, soft 3D clay miniature, locked camera:
-  LEFT half grey/dusty = 2026, RIGHT half warm/golden = 2027 (Veo put the edge at x=357/720 -> our line at x=536/1080).
-- Story: an old clay diya dada (white moustache) on the 2026 side passes his flame across the line to a tiny new diya on the
-  2027 side; it lights up and smiles; dada blesses it (hand on its head), turns warm and sits down content beside it.
-  Owner rule: nobody dies or crumbles - warm, hopeful. After the blessing the grey side warms up too (7.2-9.4 s).
-- Frame freezes 3.0 s at the end for the closing line "जो रोशनी मिली… / उसे आगे बढ़ाइए".
-- Years "2026" / "2027" in Mukta ExtraLight at the top; thin glowing line on the edge.
-- Sound: our s029 Gemini music (bansuri + santoor + tanpura) + one soft synthesized temple bell when the diya lights (5.6 s).
-  No voice. 13.0 s. Years at y=560 (top reels put them at ~30% height).
-- Other takes made (not used): A = grandmother diya (morphs from a pot into a woman mid-clip), C = mother cow + calf (clean, kept as
-  a backup idea in clips/).
+- One Veo clip (Gemini Ultra, Create video, Portrait), 10 s, Pixar-style 3D, locked wide side view:
+  LEFT = cold blue snowy night (2026), RIGHT = warm peach dawn (2027); Veo's edge at x=369/720 -> our line at x=553/1080.
+- Story: maa (saree), papa (kurta + shawl) and their son walk hand in hand; at the line the parents stop, the boy turns and
+  hugs maa, papa kneels and joins; maa puts a small lit diya in his hands; he walks into 2027, turns back; they smile and wave.
+- Last frame held 4 s with a slow push-in (seam stays fixed) + "माँ-पापा का आशीर्वाद… / हर नए साल की पहली रोशनी".
+- Audio: Gemini Create music, our own instrumental (bansuri + felt piano + tanpura, swell with drum hit + wordless choir at ~7 s
+  = the moment the boy crosses). No voice. 14.0 s.
+- Unused takes in clips/: D (tracking, tilak), F (clay family), A/B/C (diya / cow, v1).
