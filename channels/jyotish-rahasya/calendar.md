@@ -14,6 +14,7 @@ Bright, auspicious look (style.md "Direction from 24 Dec"). 30-45 s list reels, 
 Owner 25 Dec: "aaj 5-6 reels daalni hai, rukna nahi" - this series is approved to post the same day it is ready (IG + YT), till 1 Jan.
 Every item = tradition/मान्यता said as such; facts and dates from research.md (panchang: Drik Panchang, New Delhi, "अपने शहर का समय अलग हो सकता है").
 - [x] y01 साल ख़त्म होने से पहले घर से ये 5 चीज़ें निकाल दें - IG posted 25 Dec 11:05 (normal; trial needs 1000 followers), YT public 26 Dec 13:00
+- [x] y09 नए साल से पहले घर से 5 और चीज़ें (भाग 2) - posted 25 Dec, YT xYn6BBYcJi8, IG DhXHXMSy9UX (first reel with राघव, owner: male lead from now)
 - [ ] y02 2027 किस ग्रह का साल है? अंक ज्योतिष: 2+0+2+7=11 -> 2 = चंद्र (27 Dec) - VIDEO READY 25 Dec, QA PASS, owner said yes; scheduled 27 Dec 13:00 (YT Cw9h3HDlPrQ; IG by task jyotish-y02-insta-1pm; episode y02-2027-chandra-saal)
 - [ ] y03 12 राशियों का 2027 का शुभ रंग - "अपनी राशि ढूंढो, अपनों को भेजो" (28 Dec)
 - [x] y04 2027 के 4 संकल्प - "ये वीडियो ख़ुद को भेजें" (owner 25 Dec manifestation ask; replaced राशि संकल्प) - posted 25 Dec ~11:15 IST, YT 3nONC72oGIs, IG DhXCPtMBBTR

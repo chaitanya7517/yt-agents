@@ -1,0 +1,80 @@
+{
+ "look": "clean",
+ "cap_size": 90,
+ "cap_margin": 540,
+ "badge": "",
+ "end_text": "",
+ "top_text": "1 जनवरी 2027 शुभ समय",
+ "top_to": 3.3,
+ "top_size": 96,
+ "top_margin": 340,
+ "source": "Drik Panchang New Delhi, 1 Jan 2027 (research.md)",
+ "lines": [
+  {
+   "img": "Y07_HOOK",
+   "text": "1 जनवरी 2027 को कोई नया काम शुरू करना है? ये समय नोट कर लीजिए।",
+   "push": 0.2
+  },
+  {
+   "img": "Y07_BRAHMA",
+   "text": "ब्रह्म मुहूर्त… सुबह 5:25 से 6:19 तक। संकल्प और पूजा के लिए।",
+   "push": 0.12,
+   "xf": 0.4,
+   "trans": "wipe"
+  },
+  {
+   "img": "Y07_SUN",
+   "text": "सूर्योदय… सुबह 7:14 पर। सूरज को जल चढ़ाइए।",
+   "push": 0.12,
+   "xf": 0.4,
+   "trans": "circle"
+  },
+  {
+   "img": "Y07_RAHU",
+   "text": "राहुकाल… 11:07 से 12:25 तक। मान्यता है, इसमें नया काम शुरू न करें।",
+   "push": 0.12,
+   "xf": 0.4,
+   "trans": "wipe"
+  },
+  {
+   "img": "Y07_ABHI",
+   "text": "अभिजीत मुहूर्त… दोपहर 12:04 से 12:45 तक। यानी नया काम… 12:25 के बाद, और 12:45 से पहले।",
+   "push": 0.13,
+   "xf": 0.4,
+   "trans": "circle"
+  },
+  {
+   "img": "Y07_TITHI",
+   "text": "उस दिन पौष कृष्ण नवमी है… और चित्रा नक्षत्र।",
+   "push": 0.12,
+   "xf": 0.4,
+   "trans": "wipe"
+  },
+  {
+   "img": "Y07_CITY",
+   "text": "ये समय दिल्ली का है… आपके शहर में कुछ मिनट आगे-पीछे हो सकता है।",
+   "push": 0.12,
+   "xf": 0.4,
+   "trans": "circle"
+  },
+  {
+   "img": "Y07_END",
+   "text": "Save कीजिए… 1 जनवरी को काम आएगा।",
+   "push": 0.11,
+   "xf": 0.4,
+   "trans": "circle"
+  }
+ ],
+ "xfade": 0.45,
+ "whoosh": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "music": "none",
+ "voice_fx": "highpass=f=70,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3000:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=2:attack=15:release=200:makeup=2"
+}

@@ -1,0 +1,112 @@
+{
+ "look": "clean",
+ "cap_size": 90,
+ "cap_margin": 540,
+ "badge": "",
+ "end_text": "",
+ "top_text": "अपनी राशि का रंग",
+ "top_to": 3.3,
+ "top_size": 96,
+ "top_margin": 340,
+ "source": "Rashi lords (standard Jyotish) + graha colours tradition (research.md)",
+ "lines": [
+  {
+   "img": "Y03_HOOK",
+   "text": "अपनी राशि ढूँढिए… और नए साल के पहले दिन, इसी रंग का कुछ पहनिए।",
+   "push": 0.2
+  },
+  {
+   "img": "Y03_WHY",
+   "text": "हर राशि का एक स्वामी ग्रह है… और हर ग्रह का अपना रंग।",
+   "push": 0.12,
+   "xf": 0.4,
+   "trans": "wipe"
+  },
+  {
+   "img": "Y03_RED",
+   "text": "मेष और वृश्चिक… स्वामी मंगल… लाल रंग।",
+   "push": 0.12,
+   "xf": 0.4,
+   "trans": "circle"
+  },
+  {
+   "img": "Y03_WHITE",
+   "text": "वृषभ और तुला… स्वामी शुक्र… सफ़ेद और हल्का गुलाबी।",
+   "push": 0.12,
+   "xf": 0.4,
+   "trans": "wipe"
+  },
+  {
+   "img": "Y03_GREEN",
+   "text": "मिथुन और कन्या… स्वामी बुध… हरा रंग।",
+   "push": 0.12,
+   "xf": 0.4,
+   "trans": "circle"
+  },
+  {
+   "img": "Y03_MOON",
+   "text": "कर्क… स्वामी चंद्रमा… सफ़ेद, चाँदी जैसा।",
+   "push": 0.12,
+   "xf": 0.4,
+   "trans": "wipe"
+  },
+  {
+   "img": "Y03_SUN",
+   "text": "सिंह… स्वामी सूर्य… केसरिया और सुनहरा।",
+   "push": 0.12,
+   "xf": 0.4,
+   "trans": "circle"
+  },
+  {
+   "img": "Y03_YELLOW",
+   "text": "धनु और मीन… स्वामी गुरु… पीला रंग।",
+   "push": 0.12,
+   "xf": 0.4,
+   "trans": "wipe"
+  },
+  {
+   "img": "Y03_BLUE",
+   "text": "मकर और कुंभ… स्वामी शनि… गहरा नीला।",
+   "push": 0.12,
+   "xf": 0.4,
+   "trans": "circle"
+  },
+  {
+   "img": "Y03_TIP",
+   "text": "ये ज्योतिष की परंपरा है… कपड़ा न हो, तो रुमाल या धागा भी चलेगा।",
+   "push": 0.12,
+   "xf": 0.4,
+   "trans": "wipe"
+  },
+  {
+   "img": "Y03_ASK",
+   "text": "आपकी राशि क्या है? कमेंट में लिखिए।",
+   "push": 0.11,
+   "xf": 0.35,
+   "trans": "circle"
+  },
+  {
+   "img": "Y03_END",
+   "text": "Save कीजिए… और हर दोस्त को उसका रंग भेजिए।",
+   "push": 0.11,
+   "xf": 0.4,
+   "trans": "circle"
+  }
+ ],
+ "xfade": 0.45,
+ "whoosh": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "music": "none",
+ "voice_fx": "highpass=f=70,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3000:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=2:attack=15:release=200:makeup=2"
+}

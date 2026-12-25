@@ -2,6 +2,10 @@
 DRAFT for the pilot (14 Dec 2026). Not approved yet: the owner gives 2-3 reference videos, then the
 reference-style agent rewrites this and the owner approves.
 
+## Main character (owner 25 Dec 2026): a MAN from now on - राघव (35, haldi-yellow kurta, white pyjama, maroon-border gamchha,
+small beard, tilak) + दादी. Sheet chat: https://gemini.google.com/u/1/app/76ec5505ce555e35 (Meera chat 9d834af4e736cb8a is retired).
+Voice stays Algenib (male).
+
 ## Text on video (owner 24 Dec 2026 evening, wins over everything below): ONLY the spoken words as captions, Narak look
 (short.json `"look": "clean"`, cap_size 90, cap_margin 540). No badge, no hook text, no end card, no channel name/watermark.
 
