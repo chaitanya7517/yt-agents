@@ -16,7 +16,7 @@ pictures always; check every claim in research.md (if the text does not say it, 
 | P2 | मृत्यु के बाद 13 दिन आत्मा कहाँ रहती है? क्या परिवार को देखती है? | 18M, 14M | |
 | P3 | मृत्यु के बाद की पहली रात आत्मा क्या करती है? | 26M | |
 | P4 | गया में पिंडदान से ही मोक्ष क्यों? (गयासुर) | 39M, 22M | |
-| P5 | मृत्यु के समय आत्मा को कितना कष्ट होता है - किसे नहीं होता? | 18M | |
+| P5 | मृत्यु के समय आत्मा को कितना कष्ट होता है - किसे नहीं होता? | 18M | s030-maut-ka-dard (25 Dec) |
 | P6 | बच्चों की आत्मा के साथ क्या होता है? | 13M | |
 | P7 | शव को अकेला क्यों नहीं छोड़ा जाता? | 23M | |
 | P8 | मरने के बाद नया जन्म कब और कैसे मिलता है? | 22M | |
@@ -26,6 +26,7 @@ pictures always; check every claim in research.md (if the text does not say it, 
 | P12 | मरे हुए अपनों की 3 चीज़ें क्यों नहीं लेनी चाहिए? (check text!) | 17M | |
 | P13 | रावण मरने के बाद स्वर्ग गया या नर्क? | 12M | |
 | P14 | पितर नाराज़ हों तो क्या संकेत मिलते हैं - और क्या करें | (Insta comments) | |
+| P15 | **भाग 2 of the HIT s027 (make by 30 Dec):** घर लौटी आत्मा… आख़िर घर छोड़कर कब जाती है? (13वाँ दिन, अकेला सफ़र: ch. I v.55-60; new angle, not the s028 story) | s027 = 310K on our Instagram | |
 
 **Rows A1-A8 come first** (owner, 16 Dec 2026; why: learnings.md "Instagram research 16 Dec 2026"). Each one is a custom everybody has SEEN
 but cannot explain. Open with that custom as a question, never with a general claim. Where the text gives no reason, say so.

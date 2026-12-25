@@ -217,8 +217,26 @@
 
 ## Scorecard (autopilot, from 25 Dec 2026 - rules in autopilot.md)
 date | ep | views | avg watch s | watch % | shares | saves | follows | grade
+(25 Dec 2026, 09:00: first scorecard run. Median of the last 14 reels 48 h+ = 3088 views. The two Mokshada posts of 19 Dec are listed by time: posted.txt has no link, so which one is the trial is not sure.)
+2026-12-16 | s017-kapde-kya-karen | 19604 | 26.1 | 52 | 425 | 85 | ? | HIT
+2026-12-17 | s018-mundan-kyon | 2978 | 18.6 | 41 | 20 | 5 | ? | OK
+2026-12-18 | s019-pret-sudev | 5182 | 28.5 | 28 | 47 | 26 | ? | OK
+2026-12-19 | s023-agla-janam-1 | 770 | 10.4 | 33 | 6 | 2 | ? | FLOP
+2026-12-19 | sharab reel (caption: शराब पीने वाले के साथ…) | 1584 | 16.1 | ? | 114 | 4 | ? | OK
+2026-12-19 | e01-mokshada-ekadashi / e01t-trial (13:03 UTC post) | 37806 | 12.8 | ? | 625 | 133 | ? | HIT
+2026-12-19 | e01-mokshada-ekadashi / e01t-trial (15:26 UTC post) | 2501 | 7.6 | ? | 14 | 8 | ? | OK
+2026-12-20 | e02-ekadashi-chawal | 58969 | 13.1 | 29 | 729 | 73 | ? | HIT
+2026-12-20 | e03-som-pradosh | 3197 | 12.0 | 24 | 22 | 15 | ? | OK
+2026-12-21 | e04-mangalwar-baal | 1432 | 10.4 | 22 | 27 | 0 | ? | FLOP
+2026-12-22 | e05-annapurna-jayanti | 13929 | 12.8 | 43 | 68 | 17 | ? | HIT
+2026-12-22 | e06-datta-jayanti | 2976 | 8.4 | 23 | 14 | 7 | ? | OK
 2026-12-23 | s027-ghar-lautti-aatma | 124807 | 17.2 | ? | 424 | 100 | ? | HIT (trial reel, 21:00-22:38 slot)
+  s027 update 25 Dec 09:00 (34 h): 310042 views, avg watch 17.7 s = 53%, 762 shares, 266 saves, 175 comments - HIT, still growing.
 
 ## Experiments (max one rule change per week; judged after 7 days)
 - 25 Dec 2026: NEW FORMAT starts (question hook, complete 60-90 s answer, source on screen, remedy, premium cover,
   trial SS_PERFORMANCE, 21:00 IST). Judge on 1 Jan 2027 against the Dec median (about 2,000 views).
+- 25 Dec 2026, PROPOSAL (no rule change yet, Sunday review decides): watch % was under 40 in 4 of the last 5 festival reels
+  (e02 29, e03 24, e04 22, e06 23; e05 43 with fast cuts). That is the hook rule (3 of 7), but all of them are the Dadaji format that
+  was stopped on 23 Dec. s027 (Narak theme, "आपकी आत्मा" hook, fast cuts) has 53%. So: keep the s027 hook shape and judge the
+  60-90 s answer format (s028, s030) first; note their length makes watch % lower, so compare watch seconds too.

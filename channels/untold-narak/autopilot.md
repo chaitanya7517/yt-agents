@@ -16,7 +16,7 @@ the real limit is making quality reels in Gemini web (images, voice, Veo) - if G
 never lower the quality. Test for 7 days (25-31 Dec): compare views per reel and total views with the 1-a-day week;
 the Sunday review of 3 Jan decides 3, 2 or 4 a day. Empty queue at a post slot = skip that slot (no rushed reel).
 The Sunday review also compares the three slots (13:00 / 18:00 / 21:00) instead of the old 13:30 time test.
-Backlog: `s026-agla-janam-4` (35 s, made 23 Dec, never posted, no QA yet) - QA it, add cover + trial meta, queue it if PASS.
+Backlog: none (`s026-agla-janam-4` fixed, QA PASS and queued on 25 Dec).
 
 ## Fixed dates (a reel made for one date)
 A reel listed here is posted at 21:00 on that date INSTEAD of the first queue line (the queue waits one day).
