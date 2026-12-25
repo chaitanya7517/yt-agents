@@ -104,3 +104,23 @@ Retro Fitness https://athletechnews.com/retro-fitness-bets-on-retention-with-3-m
 Les Mills https://www.lesmills.com/br/articles/how-your-club-can-smash-the-new-year-sales-rush ·
 ManyChat https://manychat.com/blog/success-stories/golds-gym/ · CreatorFlow https://creatorflow.so/blog/instagram-funnel-fitness-coaches/ ·
 ReplyRush https://www.replyrush.com/post/instagram-automation-fitness
+
+## 7. Exercise-tutorial content on Instagram (owner question, 25 Dec 2026)
+
+Direction: be the beginner's mentor (plan, form, food). Follower numbers are third-party estimates and differ by date.
+
+| Account | What they post | Size (est.) | Lesson for us |
+|---|---|---|---|
+| Muscle & Motion (@muscleandmotion) | 3D anatomy model doing the exercise, target muscle in red, right vs wrong form; app with 1200+ exercises | 1.5M-4.2M IG (company pages) | Closest to our idea, and anatomy-exact. Ours must be just as exact but more modern, with a voice and one beginner step per reel |
+| Squat University (@squat_university, Dr Aaron Horschig, physical therapist) | Real person: one fault, why it hurts, the fix/drill | ~3.6M IG, 6.8M YouTube | Gold standard for "exact": one fault + reason + fix, from a physical therapist |
+| Jeff Nippard / Built With Science (Jeremy Ethier) | Studies on screen, exercise rankings, simple 3D/graphic muscle overlays | millions | Every claim backed by a study; we do the same through research.md |
+| Andrew Kwong (@deltabolic) | Form breakdowns, physio | ~2.5M | Short, single-move cues |
+| India: Vikram Singh Fitness, Guru Mann, Shivoham | Hindi/English, science-minded, form plus mobility | large | Hindi gap: few do exact 3D form in simple language |
+
+What gets saved (creator-marketing blogs, not Instagram data): right-vs-wrong side by side; one exercise + one cue per reel;
+follow-along routines with sets/reps on screen; 15-30 s; hook in the first 1-3 s; "3 exercises for X" carousels.
+
+Accuracy rules for our 3D form reels:
+- Each form cue must come from a source in research.md: NSCA/ACSM guidance, a physical-therapy text or a peer-reviewed paper (EMG studies for "which muscle works"). No cue from creators alone.
+- Before voice, check the 3D render against the cue (knee path, bar path, spine angle). If the Veo clip shows wrong form, remake it. Never post wrong form.
+- Only say "this muscle works most" when an EMG or hypertrophy study shows it; otherwise say "main muscles".
