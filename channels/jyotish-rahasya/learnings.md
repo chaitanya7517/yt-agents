@@ -67,3 +67,15 @@ our people leave at 12-16 s whatever the length, so fix the opening first. The f
 - q04 अकाल मृत्यु after 7 days: Instagram 2,500 views (+2), reach 2,085, avg watch 20.7 s (38%), 10 shares (0.4%), 17 saves. YouTube 9 views. Finished growing.
 - Older Reels flat (p01 190, q01 24, q02 117, q03 128). YouTube total 514 views, 5 subscribers.
 - y01 (first bright list reel) goes out 26 Dec 13:00: compare its saves and shares with q04.
+
+## Review of the 8 Reels of 25 Dec 2026 (read 21:55 IST, 7-11 h after posting: early numbers)
+Instagram: views | left in first 3 s (reels_skip_rate) | avg watch / length | shares
+- y09 5 और चीज़ें: 2,707 | 42% | 12.7 / 36 s (35%) | 58 (2.1%), 20 saves. Best Reel so far; first one over the 1% share target.
+- y11 मेष-वृषभ-मिथुन: 930 | 47% | 16.2 / 49 s (33%) | 0. Rashi names in the hook text, posted alone.
+- y12 109 | 70% | 5.7 / 36 s | 0; y13 382 | 67% | 7.9 / 37 s | 0; y14 426 | 59% | 7.3 / 34 s | 0. No rashi names in the hook, posted within 10 min of each other.
+- y15 संकष्टी: 424 | 56% | 8.6 / 45 s | 14 (3.3%). y01: 220 | 46% | 14.8 / 45 s | 2. y04 ख़ुद को भेजें: 46 | 65% | 7.8 / 52 s | 0.
+- YouTube: 7-41 views each. No trial reels on this page (needs 1,000 followers).
+Seen in the frames: y11-y14 open on the same picture (small figure on a night rooftop, half of the frame empty sky), same first line and hook; hook text small.
+Seen in the scripts: y12-y14 use jargon ("गुरु दसवें भाव में") and general promises; y15 opens with a 5.3 s sentence; y04 asks for a send before giving anything.
+Likely causes (not proved, several things changed at once): 4 Reels in 30 min (14:46-15:16); hook without rashi names; same opening. y01 and y04 also went out 3 min apart.
+Reliable so far: home-object list = shared; rashi reels = 0 shares in 1,847 views.
