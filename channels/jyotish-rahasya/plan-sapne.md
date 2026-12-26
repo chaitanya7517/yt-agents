@@ -25,6 +25,8 @@ Length 25-33 s, 18-24 shots, calm blue-violet night -> gold light; wonder, never
 ## Order (owner 25 Dec: ten common dreams, same format, tell the benefit; make them overnight, he looks in the morning)
 Texts, prompts and post texts: `sapne/series.py`; verses: `sapne/sources.md`.
 1 d01 own death · 2 d02 snake bite · 3 d03 a loved one dies · 4 d04 weeping · 5 d05 teeth fall · 6 d06 falling · 7 d07 river/sea · 8 d08 dead parents · 9 d09 god/Shivling · 10 d10 elephant/cow
+Status 26 Dec 11:00: all ten built, QA PASS. d02 posted 26 Dec 09:43; d01 26 Dec 19:00; d03 27 Dec 19:00; d04-d10 wait for the owner's yes.
+Proposed, one a day at 19:00: 28 Dec d08 parents, 29 Dec d09 god, 30 Dec d05 teeth, then from 1 Jan d07 water, d06 falling, d10 elephant, d04 weeping (31 Dec stays for the year-end reels).
 Last line of every reel asks for the viewer's dream; dreams from the comments become the next reels (only with a verse in the sources).
 
 ## No. 1 draft (~30 s). Top text: "सपने में अपनी मौत देखी?"
