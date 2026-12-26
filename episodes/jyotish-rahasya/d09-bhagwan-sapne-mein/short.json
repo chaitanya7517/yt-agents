@@ -66,5 +66,47 @@
  "music": "none",
  "detail_zoom": 1.05,
  "push": 0.035,
- "voice_fx": "highpass=f=70,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3000:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=2:attack=15:release=200:makeup=2"
+ "voice_fx": "highpass=f=70,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3000:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=2:attack=15:release=200:makeup=2",
+ "times_fixed": [
+  [
+   0,
+   2.32
+  ],
+  [
+   2.43,
+   4.1
+  ],
+  [
+   4.26,
+   8.45
+  ],
+  [
+   8.61,
+   11.03
+  ],
+  [
+   11.21,
+   13.47
+  ],
+  [
+   13.64,
+   15.52
+  ],
+  [
+   15.7,
+   18.62
+  ],
+  [
+   18.72,
+   20.32
+  ],
+  [
+   20.47,
+   22.48
+  ],
+  [
+   22.59,
+   25.96
+  ]
+ ]
 }
