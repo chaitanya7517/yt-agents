@@ -247,3 +247,9 @@ date | ep | views | avg watch s | watch % | shares | saves | follows | grade
   remedy list at the end, 31% avg watch. s028 (same topic as s027, 25 lines lecture) got 703.
 - 6 trial reels on 25 Dec (5 shawl + panchak) competed with each other.
 - Lesson: keep the s027 recipe (30-35 s, motion every line, family emotion, payoff at the end). Test: s032 = भाग 2 with the same recipe.
+
+## 26 Dec 2026 - hook test s034 (compare with s033, same topic, posted the same day)
+- 10:00 numbers: s032 (11 h) 1.7k views, skip 33%, 49% watched, 1 share; s031 (21 h) 4.5k, skip 44%, 31% watched, 34 shares.
+- s033 gives the answer in line 1 ("86,000 योजन"). s034 opens a question at 0 s and answers it at 25 s, then gives a reason for the
+  comment line (ch. VIII: Yama tells his servants not to bring the one who meditates on Hari). Compare skip rate, watch % and shares after 24-48 h.
+- Owner: the comment ask must follow from the story, never a bare "कमेंट में लिखिए".
