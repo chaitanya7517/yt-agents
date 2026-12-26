@@ -14,8 +14,9 @@ Bright, auspicious look (style.md "Direction from 24 Dec"). 30-45 s list reels, 
 **From 26 Dec: max 2 a day, 13:00 and 19:00 IST** (owner yes, 25 Dec 22:00; style.md "Rules from 26 Dec"). It replaces "5-6 a day". Plan, in this order:
 | Day | 13:00 | 19:00 |
 |---|---|---|
-| 26 Dec | y16 फटा पर्स (new; YouTube y01 also goes public 13:00) | y17 झाड़ू (new) |
-| 27 Dec | y02 (already scheduled) | y18 मुख्य द्वार (new) |
+| 26 Dec | d02 सपने में साँप (posted ~09:43, owner: now; YouTube y01 also goes public 13:00) | d01 सपने में अपनी मौत |
+| 27 Dec | y02 (already scheduled) | d03 सपने में किसी अपने की मौत (YT scheduled, IG task) |
+| later | dream reels d04-d10 (being made) and y16 पर्स, y17 झाड़ू, y18 मुख्य द्वार take the free slots | |
 | 28 Dec | y03 राशि के रंग | y19 रुकी घड़ी (new) |
 | 29 Dec | y20 तुलसी का सूखा पौधा (new) | one-rashi test: मेष (new) |
 | 30 Dec | y05 31 दिसंबर की रात | y10 शुक्रवार, लक्ष्मी जी |
