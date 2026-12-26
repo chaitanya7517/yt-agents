@@ -1,0 +1,22 @@
+{
+  "instagram": {
+    "media_id": "18353109892254172",
+    "url": "https://www.instagram.com/reel/DhZfdLVBuxf/",
+    "trial": "MANUAL",
+    "comment": "18142127146654746"
+  },
+  "youtube": {
+    "video_id": "mg_uZ2G8iG4",
+    "url": "https://youtube.com/shorts/mg_uZ2G8iG4",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "public",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "madeForKids": false,
+      "selfDeclaredMadeForKids": false
+    },
+    "at": "2026-12-26T04:28:07+00:00"
+  }
+}

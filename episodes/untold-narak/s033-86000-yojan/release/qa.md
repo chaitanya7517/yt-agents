@@ -5,3 +5,4 @@
 - New: numbered stop labels on top ("पड़ाव 1…6", "86,000 योजन", "रोज़ 247 योजन") via short.json "big".
 - Voice: Puck (chat f333ef4985df1398), tightened x1.24, 40.3 s; line 12 shortened to "कमेंट में जय श्री हरि लिखिए।". -16.3 LUFS, 1080x1920, 40.4 s.
 - Verdict: PASS. Owner: post as Instagram Trial Reel + YouTube.
+- Posted 26 Dec 2026 09:58 IST (planned 07:00, task started late): Instagram TRIAL https://www.instagram.com/reel/DhZfdLVBuxf/ (media 18353109892254172, comment 18142127146654746) + YouTube https://youtube.com/shorts/mg_uZ2G8iG4
